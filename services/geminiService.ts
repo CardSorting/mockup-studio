@@ -49,22 +49,26 @@ export const generateMockup = async (
         : "photorealistic, good lighting, clear details";
 
     // Construct a strong prompt for the mockup use case
-    const basePrompt = "You are a professional product photographer. Create a high-quality, photorealistic product mockup. The product is a physical 4x6 inch photo print of the input image provided.";
+    const basePrompt = "Act as a world-class commercial photographer. Your goal is to produce a hyper-realistic e-commerce mockup of a physical 4x6 inch photo print based on the input image.";
     
     const instructionPrompt = userInstruction 
-      ? `Scene Description: ${userInstruction}` 
-      : "Scene Description: Placed on a clean white surface with soft studio lighting and a slight shadow.";
+      ? `Scene Environment: ${userInstruction}` 
+      : "Scene Environment: Placed on a minimal white surface with soft, high-end studio lighting.";
 
     const fullPrompt = `
       ${basePrompt}
       ${instructionPrompt}
       
-      Technical Requirements:
-      - Quality: ${qualityKeywords}
-      - Object: Ensure the photo print looks like a physical object with slight thickness and realistic paper texture.
-      - Lighting: Realistic shadows and reflections consistent with the scene.
-      - Perspective: Physically accurate perspective matching the surface.
-      - Content: Do not significantly alter the content of the photo print itself (the person/object in the photo). Focus on presenting it as a physical object (gloss/matte finish) in the described environment.
+      VISUAL REQUIREMENTS:
+      - PHYSICAL MATERIALITY: The print must appear as high-quality photo paper (approx 250gsm). It should have visible thickness at the edges and a subtle natural curl to demonstrate weight and reality.
+      - TEXTURE & FINISH: Apply a realistic semi-gloss or lustre finish. The lighting should reveal the subtle grain of the paper texture through specular highlights.
+      - LIGHTING: Use complex, multi-source studio lighting or realistic natural light (depending on the scene). Shadows should be soft, diffuse, and grounded with accurate ambient occlusion where the paper meets the surface.
+      - PERSPECTIVE: The print must sit naturally in the 3D space of the scene, obeying all laws of perspective and depth of field.
+      - QUALITY: ${qualityKeywords}
+      
+      IMPORTANT:
+      - The input image constitutes the "ink" on the paper. Preserve its content fidelity but affect it with the lighting and texture of the scene.
+      - Ensure the final output looks like a photograph of a physical object, not a digital composite.
     `;
 
     const response = await ai.models.generateContent({
