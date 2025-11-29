@@ -4,7 +4,7 @@ import { Button } from './components/Button';
 import { Spinner } from './components/Spinner';
 import { generateMockup } from './services/geminiService';
 import { presetFactory } from './services/PresetFactory';
-import { AppState } from './types';
+import { AppState, PresetCategory } from './types';
 
 function App() {
   const [appState, setAppState] = useState<AppState>(AppState.IDLE);
@@ -17,10 +17,18 @@ function App() {
 
   // State for presets and prompts
   const [selectedPresetId, setSelectedPresetId] = useState<string>(presets[0]?.id || 'studio');
+  const [activeCategory, setActiveCategory] = useState<PresetCategory | 'All'>('All');
   const [customPrompt, setCustomPrompt] = useState<string>('');
   const [error, setError] = useState<string | null>(null);
   
   const fileInputRef = useRef<HTMLInputElement>(null);
+
+  const categories: (PresetCategory | 'All')[] = ['All', 'Studio', 'Lifestyle', 'Nature', 'Urban', 'Vintage'];
+
+  const filteredPresets = useMemo(() => {
+    if (activeCategory === 'All') return presets;
+    return presets.filter(p => p.category === activeCategory);
+  }, [presets, activeCategory]);
 
   const handleFileChange = (event: React.ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0];
@@ -95,6 +103,7 @@ function App() {
     setGeneratedImageUrl(null);
     setCustomPrompt('');
     setSelectedPresetId(presets[0]?.id || 'studio');
+    setActiveCategory('All');
     setError(null);
     if (fileInputRef.current) {
       fileInputRef.current.value = '';
@@ -201,13 +210,30 @@ function App() {
                   </p>
                 </div>
 
+                {/* Categories Tabs */}
+                <div className="mb-4">
+                  <div className="flex space-x-2 overflow-x-auto pb-2 scrollbar-hide">
+                    {categories.map((category) => (
+                      <button
+                        key={category}
+                        onClick={() => setActiveCategory(category)}
+                        className={`
+                          px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-colors duration-200
+                          ${activeCategory === category 
+                            ? 'bg-indigo-600 text-white shadow-sm' 
+                            : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}
+                        `}
+                      >
+                        {category}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+
                 {/* Presets Grid */}
                 <div className="mb-6">
-                  <label className="block text-sm font-medium text-slate-700 mb-3">
-                    Select Style
-                  </label>
                   <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                    {presets.map((preset) => (
+                    {filteredPresets.map((preset) => (
                       <button
                         key={preset.id}
                         onClick={() => setSelectedPresetId(preset.id)}

@@ -16,10 +16,13 @@ export interface ImageDimension {
   height: number;
 }
 
+export type PresetCategory = 'Studio' | 'Lifestyle' | 'Nature' | 'Urban' | 'Vintage';
+
 export interface MockupPreset {
   id: string;
   icon: string;
   label: string;
   description: string;
   prompt: string;
+  category: PresetCategory;
 }
