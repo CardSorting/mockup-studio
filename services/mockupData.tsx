@@ -249,6 +249,28 @@ const Icons = {
        <circle cx="11" cy="11" r="2" fill="currentColor" />
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 20l-3-3" opacity="0.5"/>
     </svg>
+  ),
+  EnamelPin: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2l3 6 6 1-4.5 4 1.5 6-6-3.5L6 19l1.5-6-4.5-4 6-1 3-6z" />
+       <circle cx="12" cy="12" r="1" fill="currentColor" />
+    </svg>
+  ),
+  CapsuleToy: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 12h18" />
+       <circle cx="12" cy="12" r="3" strokeWidth={1.5} opacity="0.5"/>
+    </svg>
+  ),
+  AnimeFigure: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4a2 2 0 100 4 2 2 0 000-4z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8v7" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 10l3-1 3 1" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 15l2 4 2-4" />
+       <ellipse cx="12" cy="20" rx="6" ry="2" strokeWidth={1.5} />
+    </svg>
   )
 };
 
@@ -448,6 +470,15 @@ export const MOCKUP_ITEMS: MockupItem[] = [
     category: 'Accessories'
   },
   {
+    id: 'enamel_pin',
+    label: 'Enamel Pin',
+    description: 'Hard enamel metal lapel pin.',
+    formatSpec: 'hard enamel metal lapel pin',
+    subjectNoun: 'enamel pin',
+    icon: <Icons.EnamelPin />,
+    category: 'Accessories'
+  },
+  {
     id: 'keychain',
     label: 'Keychain',
     description: 'Clear acrylic charm keychain.',
@@ -567,12 +598,30 @@ export const MOCKUP_ITEMS: MockupItem[] = [
     category: 'Home'
   },
   {
+    id: 'anime_figure',
+    label: 'Scale Figure',
+    description: 'PVC scale anime character figure.',
+    formatSpec: 'PVC anime character scale figure',
+    subjectNoun: 'anime figure',
+    icon: <Icons.AnimeFigure />,
+    category: 'Home'
+  },
+  {
     id: 'plush',
     label: 'Chibi Plush',
     description: 'Soft stuffed chibi character plush toy.',
     formatSpec: 'soft stuffed chibi plush toy character',
     subjectNoun: 'plush toy',
     icon: <Icons.Plush />,
+    category: 'Home'
+  },
+  {
+    id: 'capsule_toy',
+    label: 'Gachapon',
+    description: 'Plastic capsule toy figure.',
+    formatSpec: 'gachapon capsule toy figure',
+    subjectNoun: 'capsule toy',
+    icon: <Icons.CapsuleToy />,
     category: 'Home'
   },
   {
