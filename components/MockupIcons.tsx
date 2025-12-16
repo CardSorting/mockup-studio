@@ -299,5 +299,65 @@ export const Icons = {
       <rect x="6" y="6" width="12" height="12" rx="3" strokeWidth={1.5} />
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 2v4M15 2v4M9 18v4M15 18v4" />
     </svg>
+  ),
+  Beanie: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 10a6 6 0 0112 0v4H6v-4z" />
+      <rect x="5" y="14" width="14" height="6" rx="1" strokeWidth={1.5} />
+    </svg>
+  ),
+  DrawstringBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 6l1-3h8l1 3v14a2 2 0 01-2 2H9a2 2 0 01-2-2V6z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 6V3m8 3V3" />
+    </svg>
+  ),
+  Backpack: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 8a4 4 0 014-4h4a4 4 0 014 4v12a2 2 0 01-2 2H8a2 2 0 01-2-2V8z" />
+      <rect x="8" y="14" width="8" height="6" rx="1" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 10a2 2 0 00-2 2v4a2 2 0 002 2" />
+    </svg>
+  ),
+  Tumbler: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 5l2 16h8l2-16H6z" />
+      <ellipse cx="12" cy="5" rx="6" ry="1.5" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 5v-3" />
+    </svg>
+  ),
+  WaterBottle: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="9" y="2" width="6" height="3" strokeWidth={1.5} rx="1" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 6h10v15a2 2 0 01-2 2H9a2 2 0 01-2-2V6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 12h10" opacity="0.5"/>
+    </svg>
+  ),
+  Coaster: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" opacity="0.5" />
+    </svg>
+  ),
+  Headband: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="9" width="16" height="6" rx="3" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 9v6" opacity="0.5" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 9v6" opacity="0.5" />
+    </svg>
+  ),
+  Cap: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 14c0-4 3-8 6-8s6 4 6 8H6z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M18 14h3c1 0 1 2 0 2h-4" />
+      <circle cx="12" cy="6" r="0.5" fill="currentColor" />
+    </svg>
+  ),
+  TruckerHat: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 14c0-4 3-8 6-8s6 4 6 8H6z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M18 14h3c1 0 1 2 0 2h-4" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 10h6" strokeDasharray="1 1" opacity="0.7" />
+    </svg>
   )
 };

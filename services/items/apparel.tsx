@@ -65,5 +65,41 @@ export const apparelItems: MockupItem[] = [
     subjectNoun: 'apron',
     icon: <Icons.Apron />,
     category: 'Apparel'
+  },
+  {
+    id: 'beanie',
+    label: 'Beanie',
+    description: 'Knit cuff beanie cap.',
+    formatSpec: 'knit cuff beanie cap with embroidered logo patch',
+    subjectNoun: 'beanie cap',
+    icon: <Icons.Beanie />,
+    category: 'Apparel'
+  },
+  {
+    id: 'baseball_cap',
+    label: 'Baseball Cap',
+    description: 'Cotton twill dad hat.',
+    formatSpec: 'cotton twill baseball cap "dad hat"',
+    subjectNoun: 'baseball cap',
+    icon: <Icons.Cap />,
+    category: 'Apparel'
+  },
+  {
+    id: 'trucker_hat',
+    label: 'Trucker Hat',
+    description: 'Foam front mesh back trucker hat.',
+    formatSpec: 'foam front mesh back trucker hat',
+    subjectNoun: 'trucker hat',
+    icon: <Icons.TruckerHat />,
+    category: 'Apparel'
+  },
+  {
+    id: 'sports_headband',
+    label: 'Headband',
+    description: 'Athletic sports headband.',
+    formatSpec: 'elastic athletic sports headband',
+    subjectNoun: 'sports headband',
+    icon: <Icons.Headband />,
+    category: 'Apparel'
   }
 ];

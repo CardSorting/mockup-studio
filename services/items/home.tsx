@@ -13,6 +13,33 @@ export const homeItems: MockupItem[] = [
     category: 'Home'
   },
   {
+    id: 'tumbler',
+    label: 'Tumbler',
+    description: 'Stainless steel travel tumbler.',
+    formatSpec: 'stainless steel travel tumbler with straw',
+    subjectNoun: 'tumbler',
+    icon: <Icons.Tumbler />,
+    category: 'Home'
+  },
+  {
+    id: 'water_bottle',
+    label: 'Water Bottle',
+    description: 'Aluminum sports water bottle.',
+    formatSpec: 'aluminum sports water bottle',
+    subjectNoun: 'water bottle',
+    icon: <Icons.WaterBottle />,
+    category: 'Home'
+  },
+  {
+    id: 'coaster',
+    label: 'Coaster',
+    description: 'Round cork drink coaster.',
+    formatSpec: 'round cork drink coaster',
+    subjectNoun: 'cork coaster',
+    icon: <Icons.Coaster />,
+    category: 'Home'
+  },
+  {
     id: 'glass_cup',
     label: 'Glass Cup',
     description: '16oz can-shaped glass cup.',

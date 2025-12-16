@@ -13,6 +13,24 @@ export const accessoriesItems: MockupItem[] = [
     category: 'Accessories'
   },
   {
+    id: 'drawstring_backpack',
+    label: 'Drawstring Bag',
+    description: 'Polyester cinch drawstring backpack.',
+    formatSpec: 'polyester cinch drawstring backpack',
+    subjectNoun: 'drawstring bag',
+    icon: <Icons.DrawstringBag />,
+    category: 'Accessories'
+  },
+  {
+    id: 'backpack',
+    label: 'Backpack',
+    description: 'Classic school backpack.',
+    formatSpec: 'classic canvas school backpack',
+    subjectNoun: 'backpack',
+    icon: <Icons.Backpack />,
+    category: 'Accessories'
+  },
+  {
     id: 'jet_tag',
     label: 'Jet Tag',
     description: 'Embroidered fabric keychain flight tag.',
