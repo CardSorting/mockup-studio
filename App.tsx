@@ -70,7 +70,19 @@ const Icons = {
        <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
        <circle cx="12" cy="12" r="3" strokeWidth={1.5} />
     </svg>
-  )
+  ),
+  Mousepad: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="3" y="4" width="18" height="16" rx="2" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 10a2 2 0 110-4 2 2 0 010 4z" />
+    </svg>
+  ),
+  Playmat: () => (
+     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <rect x="2" y="5" width="20" height="14" rx="2" strokeWidth={1.5} />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 5v14M17 5v14" />
+     </svg>
+  ),
 };
 
 // Define available physical formats
@@ -130,6 +142,22 @@ const MOCKUP_ITEMS: MockupItem[] = [
     formatSpec: '11oz white ceramic coffee mug',
     subjectNoun: 'coffee mug',
     icon: <Icons.Mug />
+  },
+  {
+    id: 'mousepad',
+    label: 'Mousepad',
+    description: 'Standard 9x8 inch fabric mousepad.',
+    formatSpec: 'standard rectangular fabric mousepad',
+    subjectNoun: 'mousepad',
+    icon: <Icons.Mousepad />
+  },
+  {
+    id: 'playmat',
+    label: 'Playmat',
+    description: 'Large 24x14 inch desk/game mat.',
+    formatSpec: '24x14 inch desk playmat',
+    subjectNoun: 'playmat',
+    icon: <Icons.Playmat />
   },
   {
     id: 'phonecase',
