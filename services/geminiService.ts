@@ -22,6 +22,7 @@ export const fileToGenerativePart = async (file: File): Promise<{ inlineData: { 
 
 export interface MockupOptions {
   quality?: 'standard' | 'high' | 'ultra';
+  format?: string;
 }
 
 export const generateMockup = async (
@@ -48,8 +49,11 @@ export const generateMockup = async (
         ? "4k resolution, highly detailed, sharp focus, professional studio quality"
         : "photorealistic, good lighting, clear details";
 
+    // Default to 4x6 if no format specified
+    const targetFormat = options.format || "4x6 inch photo print";
+
     // Construct a strong prompt for the mockup use case
-    const basePrompt = "Act as a world-class commercial photographer. Your goal is to produce a hyper-realistic e-commerce mockup of a physical 4x6 inch photo print based on the input image.";
+    const basePrompt = `Act as a world-class commercial photographer. Your goal is to produce a hyper-realistic e-commerce mockup of a physical ${targetFormat} based on the input image.`;
     
     const instructionPrompt = userInstruction 
       ? `Scene Environment: ${userInstruction}` 
@@ -60,14 +64,14 @@ export const generateMockup = async (
       ${instructionPrompt}
       
       VISUAL REQUIREMENTS:
-      - PHYSICAL MATERIALITY: The print must appear as high-quality photo paper (approx 250gsm). It should have visible thickness at the edges and a subtle natural curl to demonstrate weight and reality.
-      - TEXTURE & FINISH: Apply a realistic semi-gloss or lustre finish. The lighting should reveal the subtle grain of the paper texture through specular highlights.
-      - LIGHTING: Use complex, multi-source studio lighting or realistic natural light (depending on the scene). Shadows should be soft, diffuse, and grounded with accurate ambient occlusion where the paper meets the surface.
-      - PERSPECTIVE: The print must sit naturally in the 3D space of the scene, obeying all laws of perspective and depth of field.
+      - PHYSICAL MATERIALITY: The object must appear as a high-quality physical print (appropriate for a ${targetFormat}). It should have visible thickness at the edges and natural interaction with the surface.
+      - TEXTURE & FINISH: Apply a realistic semi-gloss, matte, or lustre finish appropriate for the medium. The lighting should reveal the subtle grain or texture through specular highlights.
+      - LIGHTING: Use complex, multi-source studio lighting or realistic natural light (depending on the scene). Shadows should be soft, diffuse, and grounded with accurate ambient occlusion.
+      - PERSPECTIVE: The object must sit naturally in the 3D space of the scene, obeying all laws of perspective and depth of field.
       - QUALITY: ${qualityKeywords}
       
       IMPORTANT:
-      - The input image constitutes the "ink" on the paper. Preserve its content fidelity but affect it with the lighting and texture of the scene.
+      - The input image constitutes the "ink" or "design" on the physical object. Preserve its content fidelity but affect it with the lighting and texture of the scene.
       - Ensure the final output looks like a photograph of a physical object, not a digital composite.
     `;
 

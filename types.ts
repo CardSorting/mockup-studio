@@ -1,3 +1,4 @@
+
 export interface GeneratedImageResult {
   imageUrl: string | null;
   error?: string;
@@ -25,4 +26,14 @@ export interface MockupPreset {
   description: string;
   prompt: string;
   category: PresetCategory;
+}
+
+export interface MockupItem {
+  id: string;
+  label: string;
+  description: string;
+  // The string passed to the AI to define the physical object's format (e.g. "4x6 inch photo print")
+  formatSpec: string;
+  // The noun used in scene descriptions (e.g. "photo print" or "trading card")
+  subjectNoun: string; 
 }
