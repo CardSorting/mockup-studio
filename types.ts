@@ -1,3 +1,4 @@
+import React from 'react';
 
 export interface GeneratedImageResult {
   imageUrl: string | null;
@@ -36,4 +37,6 @@ export interface MockupItem {
   formatSpec: string;
   // The noun used in scene descriptions (e.g. "photo print" or "trading card")
   subjectNoun: string; 
+  // Icon for UI
+  icon: React.ReactNode;
 }
