@@ -1,278 +1,6 @@
 import React from 'react';
 import { MockupItem } from '../types';
-
-// Icons for Mockup Items
-const Icons = {
-  Print: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-    </svg>
-  ),
-  Card: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <rect x="5" y="4" width="14" height="16" rx="1" strokeWidth={1.5} />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 9h6M9 13h6M9 17h4" />
-    </svg>
-  ),
-  TShirt: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a2 2 0 01-2 2h-2zM17 21a4 4 0 01-4-4V5a2 2 0 002-2h4a2 2 0 012 2v12a2 2 0 01-2 2h-2z" />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 7h18M9 3v4M15 3v4" /> 
-       {/* Simplified shirt shape */}
-       <path d="M16 2H8C6 2 5 3 5 5v14c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V5c0-2-1-3-3-3z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
-       <path d="M12 2v4" strokeWidth={1.5} />
-    </svg>
-  ),
-  SimpleShirt: () => (
-     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 2H8a2 2 0 00-2 2v16a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2z" /> 
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 2l-4 4v4l4-2M16 2l4 4v4l-4-2" />
-     </svg>
-  ),
-  Hoodie: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 2H8a2 2 0 00-2 2v16a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2z" />
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2v6m-3-3h6" />
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 14h8" />
-    </svg>
-  ),
-  Sweatshirt: () => (
-     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 7l-3-3H7L4 7v11a2 2 0 002 2h12a2 2 0 002-2V7z" />
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 4v3M16 4v3" />
-     </svg>
-  ),
-  Tote: () => (
-     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 9v11a2 2 0 002 2h8a2 2 0 002-2V9M6 9h12M9 9V5a3 3 0 016 0v4" />
-     </svg>
-  ),
-  Mug: () => (
-     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 5h10v11a3 3 0 01-3 3H9a3 3 0 01-3-3V5z" />
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 8h2a2 2 0 012 2v2a2 2 0 01-2 2h-2" />
-     </svg>
-  ),
-  Phone: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <rect x="7" y="2" width="10" height="20" rx="2" strokeWidth={1.5} />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M11 18h2" />
-    </svg>
-  ),
-  Pin: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
-       <circle cx="12" cy="12" r="3" strokeWidth={1.5} />
-    </svg>
-  ),
-  Mousepad: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <rect x="3" y="4" width="18" height="16" rx="2" strokeWidth={1.5} />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 10a2 2 0 110-4 2 2 0 010 4z" />
-    </svg>
-  ),
-  Playmat: () => (
-     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <rect x="2" y="5" width="20" height="14" rx="2" strokeWidth={1.5} />
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 5v14M17 5v14" />
-     </svg>
-  ),
-  Blanket: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" />
-    </svg>
-  ),
-  Notebook: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-    </svg>
-  ),
-  Candle: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 11v8a2 2 0 002 2h6a2 2 0 002-2v-8m-10 0V9a2 2 0 012-2h6a2 2 0 012 2v2m-10 0h10" />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 5V3m0 0a2 2 0 01-2-2m2 2a2 2 0 002-2" />
-    </svg>
-  ),
-  BabyOnePiece: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2C10 2 9 3 9 4v2H6a2 2 0 00-2 2v5c0 3 2 5 2 7 0 1.5 1 2 2 2h8c1 0 2-.5 2-2 0-2 2-4 2-7V8a2 2 0 00-2-2h-3V4c0-1-1-2-3-2z" />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 22v-3c0-1 1-2 3-2s3 1 3 2v3" />
-    </svg>
-  ),
-  Sticker: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 5h-6a4 4 0 00-4 4v6a4 4 0 004 4h6a4 4 0 004-4v-6a4 4 0 00-4-4z" />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 5l-5 5" />
-    </svg>
-  ),
-  JetTag: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 21H8a2 2 0 01-2-2V5a2 2 0 012-2h8a2 2 0 012 2v14a2 2 0 01-2 2z" transform="rotate(90 12 12)" />
-       <circle cx="7" cy="12" r="1.5" strokeWidth={1.5} />
-    </svg>
-  ),
-  Flag: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 21v-8a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 21V3" />
-    </svg>
-  ),
-  Banner: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <rect x="2" y="6" width="20" height="10" rx="1" strokeWidth={1.5} />
-      <circle cx="3.5" cy="7.5" r="0.5" fill="currentColor" />
-      <circle cx="20.5" cy="7.5" r="0.5" fill="currentColor" />
-      <circle cx="3.5" cy="14.5" r="0.5" fill="currentColor" />
-      <circle cx="20.5" cy="14.5" r="0.5" fill="currentColor" />
-    </svg>
-  ),
-  Poster: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <rect x="5" y="3" width="14" height="18" rx="0" strokeWidth={1.5} />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 3v2M15 3v2" />
-    </svg>
-  ),
-  Cutout: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4a4 4 0 100 8 4 4 0 000-8z" />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 12v9" />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 21h8" />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 16l-2 5M15 16l2 5" />
-    </svg>
-  ),
-  Plush: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4a3 3 0 00-3 3v1a1 1 0 01-1 1H7a3 3 0 00-3 3v4a3 3 0 003 3h10a3 3 0 003-3v-4a3 3 0 00-3-3h-1a1 1 0 01-1-1V7a3 3 0 00-3-3z" />
-      <circle cx="10" cy="10" r="1" fill="currentColor" />
-      <circle cx="14" cy="10" r="1" fill="currentColor" />
-    </svg>
-  ),
-  BodyPillow: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <rect x="7" y="2" width="10" height="20" rx="4" strokeWidth={1.5} />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 18a2 2 0 100-4 2 2 0 000 4z" />
-    </svg>
-  ),
-  Car: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 10l2-3h10l2 3v8a2 2 0 01-2 2H7a2 2 0 01-2-2v-8z" />
-      <circle cx="7" cy="15" r="1.5" strokeWidth={1.5} />
-      <circle cx="17" cy="15" r="1.5" strokeWidth={1.5} />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 10h14" />
-    </svg>
-  ),
-  Keychain: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8a4 4 0 100 8 4 4 0 000-8z" />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v4" />
-      <circle cx="12" cy="3" r="1.5" strokeWidth={1.5} />
-    </svg>
-  ),
-  Bookmark: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 2h10v20l-5-4-5 4V2z" />
-    </svg>
-  ),
-  Pants: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 3h12l-1 10 2 9h-5l-2-6-2 6H5l2-9-1-10z" />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 5h12" />
-    </svg>
-  ),
-  Socks: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 3h4c1 0 2 1 2 2v8c0 2 1 3 3 3h2c1 0 2 1 2 2v2c0 1-1 2-2 2H8c-2 0-4-2-4-4V5c0-1 1-2 2-2z" />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 7h4" />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 11h4" />
-    </svg>
-  ),
-  Koozie: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 6h10v14a2 2 0 01-2 2H9a2 2 0 01-2-2V6z" />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 6a2 2 0 012-2h6a2 2 0 012 2" />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4V2" />
-    </svg>
-  ),
-  Apron: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 22V10l3-5h4l3 5v12H7z" />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 5H7a2 2 0 00-2 2" />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M14 5h3a2 2 0 002 2" />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 14h4" />
-    </svg>
-  ),
-  Lighter: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <rect x="7" y="9" width="10" height="13" rx="1" strokeWidth={1.5} />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 9V7a2 2 0 012-2h6a2 2 0 012 2v2" />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 5V3" />
-    </svg>
-  ),
-  LipBalm: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <rect x="9" y="4" width="6" height="16" rx="2" strokeWidth={1.5} />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 15h6" />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 8h6" />
-    </svg>
-  ),
-  GlassCup: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 5v14a2 2 0 002 2h6a2 2 0 002-2V5" />
-      <ellipse cx="12" cy="5" rx="5" ry="2" strokeWidth={1.5} />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 12H8" opacity="0.5"/>
-    </svg>
-  ),
-  StressBall: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <circle cx="12" cy="12" r="8" strokeWidth={1.5} />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8c-2 0-3 2-3 4s2 4 4 4" opacity="0.5"/>
-    </svg>
-  ),
-  Lanyard: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 20v-5c0-4 2-8 4-8s4 4 4 8v5" />
-       <rect x="10" y="20" width="4" height="2" strokeWidth={1.5} />
-    </svg>
-  ),
-  Album: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <rect x="3" y="3" width="18" height="18" rx="1" strokeWidth={1.5} />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 3v18" />
-       <circle cx="13" cy="12" r="5" strokeWidth={1.5} opacity="0.6"/>
-       <circle cx="13" cy="12" r="1.5" fill="currentColor" />
-    </svg>
-  ),
-  Vinyl: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <rect x="2" y="2" width="18" height="18" strokeWidth={1.5} />
-       <circle cx="11" cy="11" r="7" strokeWidth={1.5} />
-       <circle cx="11" cy="11" r="2" fill="currentColor" />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 20l-3-3" opacity="0.5"/>
-    </svg>
-  ),
-  EnamelPin: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2l3 6 6 1-4.5 4 1.5 6-6-3.5L6 19l1.5-6-4.5-4 6-1 3-6z" />
-       <circle cx="12" cy="12" r="1" fill="currentColor" />
-    </svg>
-  ),
-  CapsuleToy: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 12h18" />
-       <circle cx="12" cy="12" r="3" strokeWidth={1.5} opacity="0.5"/>
-    </svg>
-  ),
-  AnimeFigure: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4a2 2 0 100 4 2 2 0 000-4z" />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8v7" />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 10l3-1 3 1" />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 15l2 4 2-4" />
-       <ellipse cx="12" cy="20" rx="6" ry="2" strokeWidth={1.5} />
-    </svg>
-  )
-};
+import { Icons } from '../components/MockupIcons';
 
 export const MOCKUP_ITEMS: MockupItem[] = [
   // Prints
@@ -301,6 +29,15 @@ export const MOCKUP_ITEMS: MockupItem[] = [
     formatSpec: 'spiral bound notebook',
     subjectNoun: 'notebook',
     icon: <Icons.Notebook />,
+    category: 'Print'
+  },
+  {
+    id: 'greeting_card',
+    label: 'Greeting Card',
+    description: 'Folded 5x7 greeting card.',
+    formatSpec: 'folded 5x7 greeting card',
+    subjectNoun: 'greeting card',
+    icon: <Icons.GreetingCard />,
     category: 'Print'
   },
   {
@@ -337,6 +74,15 @@ export const MOCKUP_ITEMS: MockupItem[] = [
     formatSpec: 'large vertical wall poster',
     subjectNoun: 'wall poster',
     icon: <Icons.Poster />,
+    category: 'Print'
+  },
+  {
+    id: 'canvas_print',
+    label: 'Canvas Print',
+    description: 'Wrapped canvas wall art.',
+    formatSpec: 'stretched canvas wall art print',
+    subjectNoun: 'canvas print',
+    icon: <Icons.Canvas />,
     category: 'Print'
   },
   {
@@ -461,6 +207,15 @@ export const MOCKUP_ITEMS: MockupItem[] = [
     category: 'Accessories'
   },
   {
+    id: 'smartwatch',
+    label: 'Smartwatch',
+    description: 'Digital smartwatch screen interface.',
+    formatSpec: 'smartwatch screen wallpaper interface',
+    subjectNoun: 'smartwatch',
+    icon: <Icons.Smartwatch />,
+    category: 'Accessories'
+  },
+  {
     id: 'pin_button',
     label: 'Pin',
     description: 'Round glossy metal pin button.',
@@ -479,12 +234,30 @@ export const MOCKUP_ITEMS: MockupItem[] = [
     category: 'Accessories'
   },
   {
+    id: 'challenge_coin',
+    label: 'Challenge Coin',
+    description: 'Metal challenge coin with relief detail.',
+    formatSpec: 'metal challenge coin with 3D relief',
+    subjectNoun: 'challenge coin',
+    icon: <Icons.ChallengeCoin />,
+    category: 'Accessories'
+  },
+  {
     id: 'keychain',
     label: 'Keychain',
     description: 'Clear acrylic charm keychain.',
     formatSpec: 'clear acrylic keychain charm with metal ring',
     subjectNoun: 'acrylic keychain',
     icon: <Icons.Keychain />,
+    category: 'Accessories'
+  },
+  {
+    id: 'guitar_pick',
+    label: 'Guitar Pick',
+    description: 'Standard celluloid guitar pick.',
+    formatSpec: 'custom printed guitar pick',
+    subjectNoun: 'guitar pick',
+    icon: <Icons.GuitarPick />,
     category: 'Accessories'
   },
   {
