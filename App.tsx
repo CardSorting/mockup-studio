@@ -98,6 +98,24 @@ const Icons = {
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 11v8a2 2 0 002 2h6a2 2 0 002-2v-8m-10 0V9a2 2 0 012-2h6a2 2 0 012 2v2m-10 0h10" />
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 5V3m0 0a2 2 0 01-2-2m2 2a2 2 0 002-2" />
     </svg>
+  ),
+  BabyOnePiece: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2C10 2 9 3 9 4v2H6a2 2 0 00-2 2v5c0 3 2 5 2 7 0 1.5 1 2 2 2h8c1 0 2-.5 2-2 0-2 2-4 2-7V8a2 2 0 00-2-2h-3V4c0-1-1-2-3-2z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 22v-3c0-1 1-2 3-2s3 1 3 2v3" />
+    </svg>
+  ),
+  Sticker: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 5h-6a4 4 0 00-4 4v6a4 4 0 004 4h6a4 4 0 004-4v-6a4 4 0 00-4-4z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 5l-5 5" />
+    </svg>
+  ),
+  JetTag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 21H8a2 2 0 01-2-2V5a2 2 0 012-2h8a2 2 0 012 2v14a2 2 0 01-2 2z" transform="rotate(90 12 12)" />
+       <circle cx="7" cy="12" r="1.5" strokeWidth={1.5} />
+    </svg>
   )
 };
 
@@ -144,6 +162,14 @@ const MOCKUP_ITEMS: MockupItem[] = [
     icon: <Icons.Hoodie />
   },
   {
+    id: 'baby_jumper',
+    label: 'Baby Jumper',
+    description: 'Soft cotton baby one-piece bodysuit.',
+    formatSpec: 'white cotton baby one-piece bodysuit',
+    subjectNoun: 'baby bodysuit',
+    icon: <Icons.BabyOnePiece />
+  },
+  {
     id: 'tote',
     label: 'Tote Bag',
     description: 'Natural beige cotton canvas tote bag.',
@@ -182,6 +208,22 @@ const MOCKUP_ITEMS: MockupItem[] = [
     formatSpec: 'soft plush fleece throw blanket',
     subjectNoun: 'fleece blanket',
     icon: <Icons.Blanket />
+  },
+  {
+    id: 'sticker',
+    label: 'Sticker',
+    description: 'Die-cut vinyl sticker decal.',
+    formatSpec: 'die-cut vinyl sticker',
+    subjectNoun: 'vinyl sticker',
+    icon: <Icons.Sticker />
+  },
+  {
+    id: 'jet_tag',
+    label: 'Jet Tag',
+    description: 'Embroidered fabric keychain flight tag.',
+    formatSpec: 'embroidered fabric flight tag keychain',
+    subjectNoun: 'jet tag keychain',
+    icon: <Icons.JetTag />
   },
   {
     id: 'notebook',
