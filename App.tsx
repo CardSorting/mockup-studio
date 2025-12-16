@@ -83,6 +83,22 @@ const Icons = {
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 5v14M17 5v14" />
      </svg>
   ),
+  Blanket: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" />
+    </svg>
+  ),
+  Notebook: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+    </svg>
+  ),
+  Candle: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 11v8a2 2 0 002 2h6a2 2 0 002-2v-8m-10 0V9a2 2 0 012-2h6a2 2 0 012 2v2m-10 0h10" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 5V3m0 0a2 2 0 01-2-2m2 2a2 2 0 002-2" />
+    </svg>
+  )
 };
 
 // Define available physical formats
@@ -158,6 +174,30 @@ const MOCKUP_ITEMS: MockupItem[] = [
     formatSpec: '24x14 inch desk playmat',
     subjectNoun: 'playmat',
     icon: <Icons.Playmat />
+  },
+  {
+    id: 'blanket',
+    label: 'Blanket',
+    description: 'Soft plush fleece throw blanket.',
+    formatSpec: 'soft plush fleece throw blanket',
+    subjectNoun: 'fleece blanket',
+    icon: <Icons.Blanket />
+  },
+  {
+    id: 'notebook',
+    label: 'Notebook',
+    description: 'Spiral bound notebook.',
+    formatSpec: 'spiral bound notebook',
+    subjectNoun: 'notebook',
+    icon: <Icons.Notebook />
+  },
+  {
+    id: 'candle',
+    label: 'Candle',
+    description: 'Glass jar soy wax candle.',
+    formatSpec: 'glass jar scented candle',
+    subjectNoun: 'candle jar',
+    icon: <Icons.Candle />
   },
   {
     id: 'phonecase',
