@@ -1,0 +1,114 @@
+import React from 'react';
+import { MockupItem } from '../../types';
+import { Icons } from '../../components/MockupIcons';
+
+export const homeItems: MockupItem[] = [
+  {
+    id: 'mug',
+    label: 'Mug',
+    description: '11oz white ceramic coffee mug.',
+    formatSpec: '11oz white ceramic coffee mug',
+    subjectNoun: 'coffee mug',
+    icon: <Icons.Mug />,
+    category: 'Home'
+  },
+  {
+    id: 'glass_cup',
+    label: 'Glass Cup',
+    description: '16oz can-shaped glass cup.',
+    formatSpec: '16oz can-shaped glass cup',
+    subjectNoun: 'glass cup',
+    icon: <Icons.GlassCup />,
+    category: 'Home'
+  },
+  {
+    id: 'mousepad',
+    label: 'Mousepad',
+    description: 'Standard 9x8 inch fabric mousepad.',
+    formatSpec: 'standard rectangular fabric mousepad',
+    subjectNoun: 'mousepad',
+    icon: <Icons.Mousepad />,
+    category: 'Home'
+  },
+  {
+    id: 'playmat',
+    label: 'Playmat',
+    description: 'Large 24x14 inch desk/game mat.',
+    formatSpec: '24x14 inch desk playmat',
+    subjectNoun: 'playmat',
+    icon: <Icons.Playmat />,
+    category: 'Home'
+  },
+  {
+    id: 'blanket',
+    label: 'Blanket',
+    description: 'Soft plush fleece throw blanket.',
+    formatSpec: 'soft plush fleece throw blanket',
+    subjectNoun: 'fleece blanket',
+    icon: <Icons.Blanket />,
+    category: 'Home'
+  },
+  {
+    id: 'candle',
+    label: 'Candle',
+    description: 'Glass jar soy wax candle.',
+    formatSpec: 'glass jar scented candle',
+    subjectNoun: 'candle jar',
+    icon: <Icons.Candle />,
+    category: 'Home'
+  },
+  {
+    id: 'cutout',
+    label: 'Cutout',
+    description: 'Life-size cardboard cutout standee.',
+    formatSpec: 'life-size freestanding cardboard cutout standee',
+    subjectNoun: 'cardboard cutout',
+    icon: <Icons.Cutout />,
+    category: 'Home'
+  },
+  {
+    id: 'anime_figure',
+    label: 'Scale Figure',
+    description: 'PVC scale anime character figure.',
+    formatSpec: 'PVC anime character scale figure',
+    subjectNoun: 'anime figure',
+    icon: <Icons.AnimeFigure />,
+    category: 'Home'
+  },
+  {
+    id: 'plush',
+    label: 'Chibi Plush',
+    description: 'Soft stuffed chibi character plush toy.',
+    formatSpec: 'soft stuffed chibi plush toy character',
+    subjectNoun: 'plush toy',
+    icon: <Icons.Plush />,
+    category: 'Home'
+  },
+  {
+    id: 'capsule_toy',
+    label: 'Gachapon',
+    description: 'Plastic capsule toy figure.',
+    formatSpec: 'gachapon capsule toy figure',
+    subjectNoun: 'capsule toy',
+    icon: <Icons.CapsuleToy />,
+    category: 'Home'
+  },
+  {
+    id: 'body_pillow',
+    label: 'Body Pillow',
+    description: 'Long Dakimakura body pillow.',
+    formatSpec: 'long dakimakura body pillow',
+    subjectNoun: 'body pillow',
+    icon: <Icons.BodyPillow />,
+    category: 'Home'
+  },
+  {
+    id: 'koozie',
+    label: 'Koozie',
+    description: 'Foam can cooler sleeve.',
+    formatSpec: 'foam drink koozie can cooler',
+    subjectNoun: 'koozie',
+    icon: <Icons.Koozie />,
+    category: 'Home'
+  }
+];
