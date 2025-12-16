@@ -1,263 +1,11 @@
-
 import React, { useState, useRef, useMemo } from 'react';
 import { Header } from './components/Header';
 import { Button } from './components/Button';
 import { Spinner } from './components/Spinner';
 import { generateMockup } from './services/geminiService';
 import { presetFactory } from './services/PresetFactory';
-import { AppState, PresetCategory, MockupItem } from './types';
-
-// Icons for Mockup Items
-const Icons = {
-  Print: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-    </svg>
-  ),
-  Card: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <rect x="5" y="4" width="14" height="16" rx="1" strokeWidth={1.5} />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 9h6M9 13h6M9 17h4" />
-    </svg>
-  ),
-  TShirt: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a2 2 0 01-2 2h-2zM17 21a4 4 0 01-4-4V5a2 2 0 002-2h4a2 2 0 012 2v12a2 2 0 01-2 2h-2z" />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 7h18M9 3v4M15 3v4" /> 
-       {/* Simplified shirt shape */}
-       <path d="M16 2H8C6 2 5 3 5 5v14c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V5c0-2-1-3-3-3z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
-       <path d="M12 2v4" strokeWidth={1.5} />
-    </svg>
-  ),
-  SimpleShirt: () => (
-     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 2H8a2 2 0 00-2 2v16a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2z" /> 
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 2l-4 4v4l4-2M16 2l4 4v4l-4-2" />
-     </svg>
-  ),
-  Hoodie: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 2H8a2 2 0 00-2 2v16a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2z" />
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2v6m-3-3h6" />
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 14h8" />
-    </svg>
-  ),
-  Sweatshirt: () => (
-     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 7l-3-3H7L4 7v11a2 2 0 002 2h12a2 2 0 002-2V7z" />
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 4v3M16 4v3" />
-     </svg>
-  ),
-  Tote: () => (
-     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 9v11a2 2 0 002 2h8a2 2 0 002-2V9M6 9h12M9 9V5a3 3 0 016 0v4" />
-     </svg>
-  ),
-  Mug: () => (
-     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 5h10v11a3 3 0 01-3 3H9a3 3 0 01-3-3V5z" />
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 8h2a2 2 0 012 2v2a2 2 0 01-2 2h-2" />
-     </svg>
-  ),
-  Phone: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <rect x="7" y="2" width="10" height="20" rx="2" strokeWidth={1.5} />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M11 18h2" />
-    </svg>
-  ),
-  Pin: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
-       <circle cx="12" cy="12" r="3" strokeWidth={1.5} />
-    </svg>
-  ),
-  Mousepad: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <rect x="3" y="4" width="18" height="16" rx="2" strokeWidth={1.5} />
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 10a2 2 0 110-4 2 2 0 010 4z" />
-    </svg>
-  ),
-  Playmat: () => (
-     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <rect x="2" y="5" width="20" height="14" rx="2" strokeWidth={1.5} />
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 5v14M17 5v14" />
-     </svg>
-  ),
-  Blanket: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" />
-    </svg>
-  ),
-  Notebook: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-    </svg>
-  ),
-  Candle: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 11v8a2 2 0 002 2h6a2 2 0 002-2v-8m-10 0V9a2 2 0 012-2h6a2 2 0 012 2v2m-10 0h10" />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 5V3m0 0a2 2 0 01-2-2m2 2a2 2 0 002-2" />
-    </svg>
-  ),
-  BabyOnePiece: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2C10 2 9 3 9 4v2H6a2 2 0 00-2 2v5c0 3 2 5 2 7 0 1.5 1 2 2 2h8c1 0 2-.5 2-2 0-2 2-4 2-7V8a2 2 0 00-2-2h-3V4c0-1-1-2-3-2z" />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 22v-3c0-1 1-2 3-2s3 1 3 2v3" />
-    </svg>
-  ),
-  Sticker: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 5h-6a4 4 0 00-4 4v6a4 4 0 004 4h6a4 4 0 004-4v-6a4 4 0 00-4-4z" />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 5l-5 5" />
-    </svg>
-  ),
-  JetTag: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 21H8a2 2 0 01-2-2V5a2 2 0 012-2h8a2 2 0 012 2v14a2 2 0 01-2 2z" transform="rotate(90 12 12)" />
-       <circle cx="7" cy="12" r="1.5" strokeWidth={1.5} />
-    </svg>
-  )
-};
-
-// Define available physical formats
-const MOCKUP_ITEMS: MockupItem[] = [
-  {
-    id: 'print_4x6',
-    label: '4x6 Print',
-    description: 'Standard postcard size photo print.',
-    formatSpec: '4x6 inch photo print',
-    subjectNoun: 'photo print',
-    icon: <Icons.Print />
-  },
-  {
-    id: 'atc_card',
-    label: 'Trade Card',
-    description: '2.5 x 3.5 inch collectible card.',
-    formatSpec: '2.5 x 3.5 inch Artist Trading Card (ATC)',
-    subjectNoun: 'trading card',
-    icon: <Icons.Card />
-  },
-  {
-    id: 'tshirt',
-    label: 'T-Shirt',
-    description: 'Classic white cotton crew neck t-shirt.',
-    formatSpec: 'white cotton crew neck t-shirt',
-    subjectNoun: 't-shirt',
-    icon: <Icons.SimpleShirt />
-  },
-  {
-    id: 'sweatshirt',
-    label: 'Sweatshirt',
-    description: 'Heavyweight cotton crewneck sweatshirt.',
-    formatSpec: 'heavyweight cotton crewneck sweatshirt',
-    subjectNoun: 'sweatshirt',
-    icon: <Icons.Sweatshirt />
-  },
-  {
-    id: 'hoodie',
-    label: 'Hoodie',
-    description: 'Comfortable fleece pullover hoodie.',
-    formatSpec: 'fleece pullover hoodie',
-    subjectNoun: 'hoodie',
-    icon: <Icons.Hoodie />
-  },
-  {
-    id: 'baby_jumper',
-    label: 'Baby Jumper',
-    description: 'Soft cotton baby one-piece bodysuit.',
-    formatSpec: 'white cotton baby one-piece bodysuit',
-    subjectNoun: 'baby bodysuit',
-    icon: <Icons.BabyOnePiece />
-  },
-  {
-    id: 'tote',
-    label: 'Tote Bag',
-    description: 'Natural beige cotton canvas tote bag.',
-    formatSpec: 'natural cotton canvas tote bag',
-    subjectNoun: 'tote bag',
-    icon: <Icons.Tote />
-  },
-  {
-    id: 'mug',
-    label: 'Mug',
-    description: '11oz white ceramic coffee mug.',
-    formatSpec: '11oz white ceramic coffee mug',
-    subjectNoun: 'coffee mug',
-    icon: <Icons.Mug />
-  },
-  {
-    id: 'mousepad',
-    label: 'Mousepad',
-    description: 'Standard 9x8 inch fabric mousepad.',
-    formatSpec: 'standard rectangular fabric mousepad',
-    subjectNoun: 'mousepad',
-    icon: <Icons.Mousepad />
-  },
-  {
-    id: 'playmat',
-    label: 'Playmat',
-    description: 'Large 24x14 inch desk/game mat.',
-    formatSpec: '24x14 inch desk playmat',
-    subjectNoun: 'playmat',
-    icon: <Icons.Playmat />
-  },
-  {
-    id: 'blanket',
-    label: 'Blanket',
-    description: 'Soft plush fleece throw blanket.',
-    formatSpec: 'soft plush fleece throw blanket',
-    subjectNoun: 'fleece blanket',
-    icon: <Icons.Blanket />
-  },
-  {
-    id: 'sticker',
-    label: 'Sticker',
-    description: 'Die-cut vinyl sticker decal.',
-    formatSpec: 'die-cut vinyl sticker',
-    subjectNoun: 'vinyl sticker',
-    icon: <Icons.Sticker />
-  },
-  {
-    id: 'jet_tag',
-    label: 'Jet Tag',
-    description: 'Embroidered fabric keychain flight tag.',
-    formatSpec: 'embroidered fabric flight tag keychain',
-    subjectNoun: 'jet tag keychain',
-    icon: <Icons.JetTag />
-  },
-  {
-    id: 'notebook',
-    label: 'Notebook',
-    description: 'Spiral bound notebook.',
-    formatSpec: 'spiral bound notebook',
-    subjectNoun: 'notebook',
-    icon: <Icons.Notebook />
-  },
-  {
-    id: 'candle',
-    label: 'Candle',
-    description: 'Glass jar soy wax candle.',
-    formatSpec: 'glass jar scented candle',
-    subjectNoun: 'candle jar',
-    icon: <Icons.Candle />
-  },
-  {
-    id: 'phonecase',
-    label: 'Case',
-    description: 'Glossy hard shell smartphone case.',
-    formatSpec: 'smartphone case',
-    subjectNoun: 'phone case',
-    icon: <Icons.Phone />
-  },
-  {
-    id: 'pin_button',
-    label: 'Pin',
-    description: 'Round glossy metal pin button.',
-    formatSpec: 'round glossy pinback button',
-    subjectNoun: 'pin button',
-    icon: <Icons.Pin />
-  }
-];
+import { MOCKUP_ITEMS } from './services/mockupData';
+import { AppState, PresetCategory, MockupCategory, MockupItem } from './types';
 
 function App() {
   const [appState, setAppState] = useState<AppState>(AppState.IDLE);
@@ -272,18 +20,28 @@ function App() {
   // State for config
   const [selectedItemId, setSelectedItemId] = useState<string>(MOCKUP_ITEMS[0].id);
   const [selectedPresetId, setSelectedPresetId] = useState<string>(presets[0]?.id || 'studio');
+  
+  // Category States
   const [activeCategory, setActiveCategory] = useState<PresetCategory | 'All'>('All');
+  const [activeProductCategory, setActiveProductCategory] = useState<MockupCategory | 'All'>('All');
+
   const [customPrompt, setCustomPrompt] = useState<string>('');
   const [error, setError] = useState<string | null>(null);
   
   const fileInputRef = useRef<HTMLInputElement>(null);
 
-  const categories: (PresetCategory | 'All')[] = ['All', 'Studio', 'Lifestyle', 'Nature', 'Urban', 'Vintage'];
+  const presetCategories: (PresetCategory | 'All')[] = ['All', 'Studio', 'Lifestyle', 'Nature', 'Urban', 'Vintage'];
+  const productCategories: (MockupCategory | 'All')[] = ['All', 'Print', 'Apparel', 'Accessories', 'Home'];
 
   const filteredPresets = useMemo(() => {
     if (activeCategory === 'All') return presets;
     return presets.filter(p => p.category === activeCategory);
   }, [presets, activeCategory]);
+
+  const filteredItems = useMemo(() => {
+    if (activeProductCategory === 'All') return MOCKUP_ITEMS;
+    return MOCKUP_ITEMS.filter(item => item.category === activeProductCategory);
+  }, [activeProductCategory]);
 
   const selectedItem = MOCKUP_ITEMS.find(i => i.id === selectedItemId) || MOCKUP_ITEMS[0];
   const selectedPreset = presets.find(p => p.id === selectedPresetId);
@@ -375,6 +133,7 @@ function App() {
     setCustomPrompt('');
     setSelectedPresetId(presets[0]?.id || 'studio');
     setActiveCategory('All');
+    setActiveProductCategory('All');
     setError(null);
     setIsDragging(false);
     if (fileInputRef.current) {
@@ -511,15 +270,32 @@ function App() {
               
               <div className="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
                 
-                {/* 1. Item Type Selector - Compact Grid */}
+                {/* 1. Item Type Selector */}
                 <section className="mb-10">
-                    <div className="flex justify-between items-baseline mb-4">
-                        <label className="text-sm font-bold text-slate-900">Product</label>
-                        <span className="text-xs text-slate-500 truncate ml-4 max-w-[200px]">{selectedItem.description}</span>
+                    <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 gap-3">
+                         <label className="text-sm font-bold text-slate-900">Product</label>
+                         
+                         {/* Product Category Filter */}
+                         <div className="flex space-x-1 overflow-x-auto pb-1 max-w-full no-scrollbar">
+                            {productCategories.map((category) => (
+                            <button
+                                key={category}
+                                onClick={() => setActiveProductCategory(category)}
+                                className={`
+                                px-3 py-1 rounded-full text-[10px] uppercase font-bold tracking-wide transition-colors whitespace-nowrap
+                                ${activeProductCategory === category 
+                                    ? 'bg-indigo-600 text-white' 
+                                    : 'bg-slate-100 text-slate-500 hover:bg-slate-200'}
+                                `}
+                            >
+                                {category}
+                            </button>
+                            ))}
+                        </div>
                     </div>
                     
                     <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-3">
-                        {MOCKUP_ITEMS.map((item) => (
+                        {filteredItems.map((item) => (
                             <button
                                 key={item.id}
                                 onClick={() => setSelectedItemId(item.id)}
@@ -541,13 +317,14 @@ function App() {
                     </div>
                 </section>
 
-                {/* 2. Scene Selector - Tabs + Compact Grid */}
+                {/* 2. Scene Selector */}
                 <section className="mb-10">
                      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 gap-3">
                          <label className="text-sm font-bold text-slate-900">Environment</label>
                          
+                         {/* Preset Category Filter */}
                          <div className="flex space-x-1 overflow-x-auto pb-1 max-w-full no-scrollbar">
-                            {categories.map((category) => (
+                            {presetCategories.map((category) => (
                             <button
                                 key={category}
                                 onClick={() => setActiveCategory(category)}

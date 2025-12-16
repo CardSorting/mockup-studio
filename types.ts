@@ -19,6 +19,7 @@ export interface ImageDimension {
 }
 
 export type PresetCategory = 'Studio' | 'Lifestyle' | 'Nature' | 'Urban' | 'Vintage';
+export type MockupCategory = 'Apparel' | 'Print' | 'Home' | 'Accessories';
 
 export interface MockupPreset {
   id: string;
@@ -39,4 +40,5 @@ export interface MockupItem {
   subjectNoun: string; 
   // Icon for UI
   icon: React.ReactNode;
+  category: MockupCategory;
 }
