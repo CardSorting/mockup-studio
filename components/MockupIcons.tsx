@@ -375,5 +375,12 @@ export const Icons = {
        <rect x="8" y="21" width="8" height="2" strokeWidth={1.5} />
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 11v2" />
     </svg>
+  ),
+  EmbroideryPatch: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
+       <circle cx="12" cy="12" r="7" strokeWidth={1.5} strokeDasharray="2 2" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8l3 3-3 3-3-3 3-3z" />
+    </svg>
   )
 };

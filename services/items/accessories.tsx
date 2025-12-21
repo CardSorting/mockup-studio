@@ -139,6 +139,15 @@ export const accessoriesItems: MockupItem[] = [
     category: 'Accessories'
   },
   {
+    id: 'embroidery_patch',
+    label: 'Embroidery Patch',
+    description: 'Iron-on embroidered fabric patch.',
+    formatSpec: 'iron-on embroidered fabric patch with visible stitching texture',
+    subjectNoun: 'embroidered patch',
+    icon: <Icons.EmbroideryPatch />,
+    category: 'Accessories'
+  },
+  {
     id: 'stress_ball',
     label: 'Stress Ball',
     description: 'Round foam stress reliever.',
