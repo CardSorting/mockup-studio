@@ -395,9 +395,9 @@ function App() {
                       <img 
                         src={previewUrl} 
                         alt="Preview" 
-                        className={`max-w-full max-h-[400px] object-contain transition-all duration-700 ${appState === AppState.GENERATING ? 'opacity-50 blur-sm' : ''}`} 
+                        className={`max-w-full max-h-[400px] object-contain transition-all duration-700 ${(appState as AppState) === AppState.GENERATING ? 'opacity-50 blur-sm' : ''}`} 
                       />
-                      {appState === AppState.GENERATING && (
+                      {(appState as AppState) === AppState.GENERATING && (
                         <div className="absolute inset-0 flex items-center justify-center">
                            <Spinner size="md" />
                         </div>
@@ -442,7 +442,7 @@ function App() {
                             <button
                                 key={item.id}
                                 onClick={() => setSelectedItemId(item.id)}
-                                disabled={appState === AppState.GENERATING}
+                                disabled={(appState as AppState) === AppState.GENERATING}
                                 className={`
                                     flex flex-col items-center justify-center p-3 rounded-xl border transition-all duration-200 aspect-square
                                     ${selectedItemId === item.id 
@@ -489,7 +489,7 @@ function App() {
                         <button
                             key={preset.id}
                             onClick={() => setSelectedPresetId(preset.id)}
-                            disabled={appState === AppState.GENERATING}
+                            disabled={(appState as AppState) === AppState.GENERATING}
                             className={`
                             flex flex-col items-center p-3 rounded-xl border text-center transition-all duration-200
                             ${selectedPresetId === preset.id 
@@ -522,14 +522,14 @@ function App() {
                         placeholder="Add specific details (e.g., 'warm lighting', 'add a pencil')..."
                         value={customPrompt}
                         onChange={(e) => setCustomPrompt(e.target.value)}
-                        disabled={appState === AppState.GENERATING}
+                        disabled={(appState as AppState) === AppState.GENERATING}
                     />
                   </div>
                 </section>
 
                 {/* Action Button */}
                 <div className="pt-4 border-t border-slate-100">
-                   {appState === AppState.GENERATING ? (
+                   {(appState as AppState) === AppState.GENERATING ? (
                       <div className="w-full bg-slate-50 rounded-lg p-4 flex items-center justify-center space-x-3 h-12">
                         <span className="text-indigo-600 text-sm font-medium animate-pulse">Processing...</span>
                       </div>
@@ -537,7 +537,7 @@ function App() {
                     <div className="flex gap-4">
                       <Button 
                         onClick={handleGenerate} 
-                        isLoading={appState === AppState.GENERATING}
+                        isLoading={(appState as AppState) === AppState.GENERATING}
                         className="flex-1 h-12 bg-slate-900 hover:bg-slate-800 text-white rounded-lg shadow-lg shadow-slate-200 transition-all transform active:scale-[0.98]"
                       >
                         Generate Selected Mockup
@@ -546,7 +546,7 @@ function App() {
                       <Button 
                         onClick={handleBulkGenerate} 
                         variant="secondary"
-                        isLoading={appState === AppState.GENERATING}
+                        isLoading={(appState as AppState) === AppState.GENERATING}
                         className="flex-1 h-12 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 border border-indigo-200 rounded-lg transition-all"
                         title="Generate all mockups with random backdrops"
                       >
