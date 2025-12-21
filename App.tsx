@@ -1,11 +1,12 @@
-import React, { useState, useRef, useMemo } from 'react';
+import React, { useState, useRef, useMemo, useEffect } from 'react';
 import { Header } from './components/Header';
 import { Button } from './components/Button';
 import { Spinner } from './components/Spinner';
 import { generateMockup } from './services/geminiService';
+import { bulkService } from './services/bulkService';
 import { presetFactory } from './services/PresetFactory';
 import { MOCKUP_ITEMS } from './services/mockupData';
-import { AppState, PresetCategory, MockupCategory, MockupItem } from './types';
+import { AppState, PresetCategory, MockupCategory, BulkProgress } from './types';
 
 function App() {
   const [appState, setAppState] = useState<AppState>(AppState.IDLE);
@@ -14,6 +15,10 @@ function App() {
   const [generatedImageUrl, setGeneratedImageUrl] = useState<string | null>(null);
   const [isDragging, setIsDragging] = useState(false);
   
+  // Bulk State
+  const [bulkProgress, setBulkProgress] = useState<BulkProgress | null>(null);
+  const [zipBlob, setZipBlob] = useState<Blob | null>(null);
+
   // Retrieve presets from the factory
   const presets = useMemo(() => presetFactory.getPresets(), []);
 
@@ -45,6 +50,13 @@ function App() {
 
   const selectedItem = MOCKUP_ITEMS.find(i => i.id === selectedItemId) || MOCKUP_ITEMS[0];
   const selectedPreset = presets.find(p => p.id === selectedPresetId);
+
+  // Effect to clean up object URLs to prevent memory leaks
+  useEffect(() => {
+    return () => {
+      if (previewUrl) URL.revokeObjectURL(previewUrl);
+    };
+  }, [previewUrl]);
 
   const handleFileChange = (event: React.ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0];
@@ -125,11 +137,44 @@ function App() {
     }
   };
 
+  const handleBulkGenerate = async () => {
+    if (!selectedFile) return;
+    setAppState(AppState.BULK_GENERATING);
+    setError(null);
+    setBulkProgress(null);
+
+    try {
+      const resultZip = await bulkService.generateAll(selectedFile, (progress) => {
+        setBulkProgress(prev => {
+          // Keep the previous preview if the new one is undefined (e.g. during a pause or error)
+          // unless explicitly processing a new item
+          return {
+            ...progress,
+            lastImagePreview: progress.lastImagePreview || prev?.lastImagePreview
+          };
+        });
+      });
+
+      if (resultZip) {
+        setZipBlob(resultZip);
+        setAppState(AppState.BULK_RESULT);
+      } else {
+        throw new Error("No mockups were generated successfully.");
+      }
+    } catch (err: any) {
+      console.error(err);
+      setError("Bulk generation failed. Please try again or use single generation.");
+      setAppState(AppState.PREVIEW);
+    }
+  };
+
   const handleReset = () => {
     setAppState(AppState.IDLE);
     setSelectedFile(null);
     setPreviewUrl(null);
     setGeneratedImageUrl(null);
+    setZipBlob(null);
+    setBulkProgress(null);
     setCustomPrompt('');
     setSelectedPresetId(presets[0]?.id || 'studio');
     setActiveCategory('All');
@@ -144,7 +189,22 @@ function App() {
   const handleTryAnother = () => {
     setAppState(AppState.PREVIEW);
     setGeneratedImageUrl(null);
+    setZipBlob(null);
+    setBulkProgress(null);
     setError(null);
+  };
+
+  const downloadZip = () => {
+    if (zipBlob) {
+      const url = URL.createObjectURL(zipBlob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `mockups-bundle-${Date.now()}.zip`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
   };
 
   return (
@@ -233,7 +293,90 @@ function App() {
           </div>
         )}
 
-        {/* State: PREVIEW & GENERATING */}
+        {/* State: BULK GENERATING */}
+        {appState === AppState.BULK_GENERATING && bulkProgress && (
+           <div className="max-w-2xl mx-auto w-full mt-12 animate-slide-up">
+              <div className="bg-white rounded-2xl shadow-lg border border-slate-200 p-8 text-center">
+                 <div className="mb-6 flex justify-center">
+                    <div className="relative">
+                        {/* Live Buffer Preview */}
+                        {bulkProgress.lastImagePreview ? (
+                            <div className="w-32 h-32 rounded-lg overflow-hidden shadow-md bg-white border border-slate-100 animate-fade-in relative">
+                                <img src={bulkProgress.lastImagePreview} className="w-full h-full object-cover opacity-80" alt="Processing" />
+                                <div className="absolute inset-0 flex items-center justify-center bg-black/10">
+                                   <Spinner size="md" />
+                                </div>
+                            </div>
+                        ) : (
+                            <div className="p-4 bg-indigo-50 rounded-full">
+                               <Spinner size="lg" />
+                            </div>
+                        )}
+                    </div>
+                 </div>
+                 <h2 className="text-2xl font-bold text-slate-900 mb-2">Generating Bulk Collection</h2>
+                 <p className="text-slate-500 mb-8">Creating {bulkProgress.total} unique product mockups with randomized backdrops.</p>
+
+                 <div className="mb-2 flex justify-between text-sm font-medium">
+                    <span className="text-indigo-600">Processing: {bulkProgress.currentLabel}</span>
+                    <span className="text-slate-400">{bulkProgress.current} / {bulkProgress.total}</span>
+                 </div>
+                 
+                 <div className="w-full bg-slate-100 rounded-full h-4 mb-6 overflow-hidden">
+                    <div 
+                      className="bg-indigo-600 h-4 rounded-full transition-all duration-500 ease-out"
+                      style={{ width: `${(bulkProgress.current / bulkProgress.total) * 100}%` }}
+                    />
+                 </div>
+
+                 <div className="grid grid-cols-6 gap-2 opacity-50">
+                    {Array.from({length: 6}).map((_, i) => (
+                       <div key={i} className={`h-12 rounded-lg transition-colors duration-500 ${i < (bulkProgress.current % 6) ? 'bg-indigo-200' : 'bg-slate-50'}`}></div>
+                    ))}
+                 </div>
+              </div>
+           </div>
+        )}
+
+        {/* State: BULK RESULT */}
+        {appState === AppState.BULK_RESULT && (
+           <div className="max-w-4xl mx-auto w-full mt-12 animate-slide-up">
+              <div className="bg-white rounded-2xl shadow-xl border border-slate-200 p-10 text-center">
+                 <div className="mb-6 flex justify-center">
+                    <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center text-green-600">
+                       <svg xmlns="http://www.w3.org/2000/svg" className="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                       </svg>
+                    </div>
+                 </div>
+                 <h2 className="text-3xl font-extrabold text-slate-900 mb-4">Collection Ready!</h2>
+                 <p className="text-lg text-slate-500 mb-8">
+                   Successfully generated {bulkProgress?.successCount} out of {bulkProgress?.total} mockups.
+                 </p>
+
+                 <div className="flex flex-col sm:flex-row justify-center gap-4">
+                    <Button 
+                       onClick={downloadZip}
+                       className="px-8 py-4 text-lg bg-indigo-600 hover:bg-indigo-700 shadow-lg hover:shadow-xl transform hover:-translate-y-1"
+                    >
+                       <svg className="w-6 h-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                       </svg>
+                       Download Collection ZIP
+                    </Button>
+                    <Button 
+                       variant="outline" 
+                       onClick={handleReset}
+                       className="px-8 py-4 text-lg"
+                    >
+                       Create New
+                    </Button>
+                 </div>
+              </div>
+           </div>
+        )}
+
+        {/* State: PREVIEW & GENERATING (Single) */}
         {(appState === AppState.PREVIEW || appState === AppState.GENERATING) && (
           <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 mt-4 animate-slide-up">
             
@@ -391,13 +534,25 @@ function App() {
                         <span className="text-indigo-600 text-sm font-medium animate-pulse">Processing...</span>
                       </div>
                    ) : (
-                    <Button 
-                      onClick={handleGenerate} 
-                      isLoading={appState === AppState.GENERATING}
-                      className="w-full h-12 bg-slate-900 hover:bg-slate-800 text-white rounded-lg shadow-lg shadow-slate-200 transition-all transform active:scale-[0.98]"
-                    >
-                      Generate Mockup
-                    </Button>
+                    <div className="flex gap-4">
+                      <Button 
+                        onClick={handleGenerate} 
+                        isLoading={appState === AppState.GENERATING}
+                        className="flex-1 h-12 bg-slate-900 hover:bg-slate-800 text-white rounded-lg shadow-lg shadow-slate-200 transition-all transform active:scale-[0.98]"
+                      >
+                        Generate Selected Mockup
+                      </Button>
+                      
+                      <Button 
+                        onClick={handleBulkGenerate} 
+                        variant="secondary"
+                        isLoading={appState === AppState.GENERATING}
+                        className="flex-1 h-12 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 border border-indigo-200 rounded-lg transition-all"
+                        title="Generate all mockups with random backdrops"
+                      >
+                        ⚡ Generate All (Bulk)
+                      </Button>
+                    </div>
                    )}
                 </div>
               </div>
@@ -405,7 +560,7 @@ function App() {
           </div>
         )}
 
-        {/* State: RESULT */}
+        {/* State: RESULT (Single) */}
         {appState === AppState.RESULT && (
           <div className="max-w-6xl mx-auto mt-6 space-y-8 animate-slide-up pb-12">
              <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-slate-200 pb-6">

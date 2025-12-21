@@ -359,5 +359,21 @@ export const Icons = {
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M18 14h3c1 0 1 2 0 2h-4" />
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 10h6" strokeDasharray="1 1" opacity="0.7" />
     </svg>
+  ),
+  YogaMat: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <ellipse cx="6" cy="12" rx="3" ry="6" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 6h12" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 18h12" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M18 6c1.657 0 3 2.686 3 6s-1.343 6-3 6" />
+    </svg>
+  ),
+  Bobblehead: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="7" r="4" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 13l-1 4 2 5h4l2-5-1-4" />
+       <rect x="8" y="21" width="8" height="2" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 11v2" />
+    </svg>
   )
 };

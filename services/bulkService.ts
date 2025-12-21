@@ -1,0 +1,111 @@
+import JSZip from 'jszip';
+import { generateMockup } from './geminiService';
+import { presetFactory } from './PresetFactory';
+import { MOCKUP_ITEMS } from './mockupData';
+import { BulkProgress } from '../types';
+
+export class BulkService {
+  private isCancelled = false;
+
+  public cancel() {
+    this.isCancelled = true;
+  }
+
+  public async generateAll(
+    file: File, 
+    onProgress: (progress: BulkProgress) => void
+  ): Promise<Blob | null> {
+    this.isCancelled = false;
+    const items = MOCKUP_ITEMS;
+    const presets = presetFactory.getPresets();
+    
+    // 1. Initialize Buffer (Zip) immediately to avoid double storage in an array
+    const zip = new JSZip();
+    
+    let processed = 0;
+    let success = 0;
+
+    for (const item of items) {
+      if (this.isCancelled) break;
+
+      onProgress({
+        total: items.length,
+        current: processed + 1,
+        currentLabel: item.label,
+        successCount: success,
+        lastImagePreview: undefined 
+      });
+
+      try {
+        // Pick a random preset
+        const randomPreset = presets[Math.floor(Math.random() * presets.length)];
+        
+        // Interpolate prompt
+        const scenePromptTemplate = randomPreset.prompt;
+        const interpolatedScenePrompt = scenePromptTemplate.replace(/{subject}/g, item.subjectNoun);
+
+        // Memory Affordance 1: Yield to event loop before heavy lifting
+        await new Promise(r => setTimeout(r, 100));
+        
+        const base64DataUrl = await generateMockup(file, interpolatedScenePrompt, {
+          quality: 'standard', // Optimize for speed/memory
+          format: item.formatSpec
+        });
+
+        // Clean base64 string for ZIP (remove data:image/png;base64, prefix)
+        const base64Data = base64DataUrl.split(',')[1];
+        const extension = base64DataUrl.substring(base64DataUrl.indexOf('/') + 1, base64DataUrl.indexOf(';'));
+        const filename = `${item.label.replace(/\s+/g, '_')}_${randomPreset.label.replace(/\s+/g, '_')}_${Date.now()}.${extension}`;
+
+        // 2. Add directly to buffer
+        zip.file(filename, base64Data, { base64: true });
+        
+        success++;
+
+        // Update progress with preview
+        onProgress({
+          total: items.length,
+          current: processed + 1, // Keep current index
+          currentLabel: item.label,
+          successCount: success,
+          lastImagePreview: base64DataUrl // Transient preview
+        });
+
+      } catch (error) {
+        console.error(`Failed to generate ${item.label}:`, error);
+        // Continue to next item even if this one failed
+      }
+
+      processed++;
+
+      // Memory Affordance 2: Significant pause to allow GC and browser UI rendering to catch up
+      // preventing "Aw Snap" or frozen UI on low-memory devices.
+      await new Promise(r => setTimeout(r, 500));
+    }
+
+    if (success === 0) {
+      return null;
+    }
+
+    onProgress({
+      total: items.length,
+      current: processed,
+      currentLabel: 'Compressing archive...',
+      successCount: success,
+      lastImagePreview: undefined
+    });
+
+    // 3. Finalize Buffer
+    const zipBlob = await zip.generateAsync({ 
+      type: 'blob',
+      compression: "DEFLATE",
+      compressionOptions: {
+          level: 6 // Balanced compression
+      }
+    });
+    
+    return zipBlob;
+  }
+}
+
+export const bulkService = new BulkService();

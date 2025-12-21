@@ -10,7 +10,9 @@ export enum AppState {
   PREVIEW = 'PREVIEW',
   GENERATING = 'GENERATING',
   RESULT = 'RESULT',
-  ERROR = 'ERROR'
+  ERROR = 'ERROR',
+  BULK_GENERATING = 'BULK_GENERATING',
+  BULK_RESULT = 'BULK_RESULT'
 }
 
 export interface ImageDimension {
@@ -41,4 +43,14 @@ export interface MockupItem {
   // Icon for UI
   icon: React.ReactNode;
   category: MockupCategory;
+}
+
+export interface BulkProgress {
+  total: number;
+  current: number;
+  currentLabel: string;
+  successCount: number;
+  // Memory optimization: Do not store full history of base64 strings here.
+  // Only pass the most recent one for transient preview.
+  lastImagePreview?: string;
 }

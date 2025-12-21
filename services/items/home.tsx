@@ -67,6 +67,15 @@ export const homeItems: MockupItem[] = [
     category: 'Home'
   },
   {
+    id: 'yoga_mat',
+    label: 'Yoga Mat',
+    description: 'Rolled foam yoga exercise mat.',
+    formatSpec: 'rolled foam yoga exercise mat',
+    subjectNoun: 'yoga mat',
+    icon: <Icons.YogaMat />,
+    category: 'Home'
+  },
+  {
     id: 'blanket',
     label: 'Blanket',
     description: 'Soft plush fleece throw blanket.',
@@ -91,6 +100,15 @@ export const homeItems: MockupItem[] = [
     formatSpec: 'life-size freestanding cardboard cutout standee',
     subjectNoun: 'cardboard cutout',
     icon: <Icons.Cutout />,
+    category: 'Home'
+  },
+  {
+    id: 'bobblehead',
+    label: 'Bobblehead',
+    description: 'Custom baseball player bobblehead figure.',
+    formatSpec: 'baseball player bobblehead figure',
+    subjectNoun: 'bobblehead figure',
+    icon: <Icons.Bobblehead />,
     category: 'Home'
   },
   {
