@@ -69,6 +69,7 @@ export const generateMockup = async (
          - If cloth: The design must fold and wrinkle with the fabric.
          - If cylindrical (mug/can): The design must curve realistically around the form.
          - If glossy: Reflections must sit ON TOP of the design.
+         - If embroidery: The design must be rendered as realistic raised thread stitching with texture and depth.
       3. MATERIAL TEXTURE: The design must inherit the surface texture of the substrate (e.g., the grain of paper, the weave of canvas, the gloss of ceramic). It should not look like a flat digital overlay.
       
       VISUAL REQUIREMENTS:

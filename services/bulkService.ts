@@ -2,7 +2,7 @@ import JSZip from 'jszip';
 import { generateMockup } from './geminiService';
 import { presetFactory } from './PresetFactory';
 import { MOCKUP_ITEMS } from './mockupData';
-import { BulkProgress } from '../types';
+import { BulkProgress, MockupItem } from '../types';
 
 export class BulkService {
   private isCancelled = false;
@@ -11,15 +11,12 @@ export class BulkService {
     this.isCancelled = true;
   }
 
-  public async generateAll(
-    file: File, 
+  private async processItems(
+    items: MockupItem[],
+    file: File,
     onProgress: (progress: BulkProgress) => void
   ): Promise<Blob | null> {
-    this.isCancelled = false;
-    const items = MOCKUP_ITEMS;
     const presets = presetFactory.getPresets();
-    
-    // 1. Initialize Buffer (Zip) immediately to avoid double storage in an array
     const zip = new JSZip();
     
     let processed = 0;
@@ -79,7 +76,6 @@ export class BulkService {
       processed++;
 
       // Memory Affordance 2: Significant pause to allow GC and browser UI rendering to catch up
-      // preventing "Aw Snap" or frozen UI on low-memory devices.
       await new Promise(r => setTimeout(r, 500));
     }
 
@@ -105,6 +101,26 @@ export class BulkService {
     });
     
     return zipBlob;
+  }
+
+  public async generateAll(
+    file: File, 
+    onProgress: (progress: BulkProgress) => void
+  ): Promise<Blob | null> {
+    this.isCancelled = false;
+    return this.processItems(MOCKUP_ITEMS, file, onProgress);
+  }
+
+  public async generateRandomSubset(
+    file: File, 
+    count: number,
+    onProgress: (progress: BulkProgress) => void
+  ): Promise<Blob | null> {
+    this.isCancelled = false;
+    // Shuffle and slice
+    const shuffled = [...MOCKUP_ITEMS].sort(() => 0.5 - Math.random());
+    const selected = shuffled.slice(0, Math.min(count, shuffled.length));
+    return this.processItems(selected, file, onProgress);
   }
 }
 

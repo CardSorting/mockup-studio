@@ -87,6 +87,8 @@ function App() {
     e.preventDefault();
     e.stopPropagation();
     setIsDragging(false);
+    const file = e.dataTransfer.files?.[0];
+    validateAndSetFile(file);
   };
 
   const handleDragOver = (e: React.DragEvent) => {
@@ -164,6 +166,35 @@ function App() {
     } catch (err: any) {
       console.error(err);
       setError("Bulk generation failed. Please try again or use single generation.");
+      setAppState(AppState.PREVIEW);
+    }
+  };
+
+  const handleSurpriseMe = async () => {
+    if (!selectedFile) return;
+    setAppState(AppState.BULK_GENERATING);
+    setError(null);
+    setBulkProgress(null);
+
+    try {
+      const resultZip = await bulkService.generateRandomSubset(selectedFile, 3, (progress) => {
+        setBulkProgress(prev => {
+          return {
+            ...progress,
+            lastImagePreview: progress.lastImagePreview || prev?.lastImagePreview
+          };
+        });
+      });
+
+      if (resultZip) {
+        setZipBlob(resultZip);
+        setAppState(AppState.BULK_RESULT);
+      } else {
+        throw new Error("No mockups were generated successfully.");
+      }
+    } catch (err: any) {
+      console.error(err);
+      setError("Surprise generation failed. Please try again.");
       setAppState(AppState.PREVIEW);
     }
   };
@@ -314,8 +345,8 @@ function App() {
                         )}
                     </div>
                  </div>
-                 <h2 className="text-2xl font-bold text-slate-900 mb-2">Generating Bulk Collection</h2>
-                 <p className="text-slate-500 mb-8">Creating {bulkProgress.total} unique product mockups with randomized backdrops.</p>
+                 <h2 className="text-2xl font-bold text-slate-900 mb-2">Generating Collection</h2>
+                 <p className="text-slate-500 mb-8">Creating {bulkProgress.total} unique product mockups.</p>
 
                  <div className="mb-2 flex justify-between text-sm font-medium">
                     <span className="text-indigo-600">Processing: {bulkProgress.currentLabel}</span>
@@ -534,23 +565,33 @@ function App() {
                         <span className="text-indigo-600 text-sm font-medium animate-pulse">Processing...</span>
                       </div>
                    ) : (
-                    <div className="flex gap-4">
+                    <div className="flex flex-col sm:flex-row gap-4">
                       <Button 
                         onClick={handleGenerate} 
                         isLoading={(appState as AppState) === AppState.GENERATING}
-                        className="flex-1 h-12 bg-slate-900 hover:bg-slate-800 text-white rounded-lg shadow-lg shadow-slate-200 transition-all transform active:scale-[0.98]"
+                        className="flex-[2] h-12 bg-slate-900 hover:bg-slate-800 text-white rounded-lg shadow-lg shadow-slate-200 transition-all transform active:scale-[0.98]"
                       >
-                        Generate Selected Mockup
+                        Generate Selected
                       </Button>
                       
+                      <Button 
+                        onClick={handleSurpriseMe} 
+                        variant="secondary"
+                        isLoading={(appState as AppState) === AppState.GENERATING}
+                        className="flex-1 h-12 bg-purple-100 text-purple-700 hover:bg-purple-200 border border-purple-200 rounded-lg transition-all"
+                        title="Generate 3 random mockups"
+                      >
+                        🎲 Surprise (3)
+                      </Button>
+
                       <Button 
                         onClick={handleBulkGenerate} 
                         variant="secondary"
                         isLoading={(appState as AppState) === AppState.GENERATING}
                         className="flex-1 h-12 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 border border-indigo-200 rounded-lg transition-all"
-                        title="Generate all mockups with random backdrops"
+                        title="Generate all mockups"
                       >
-                        ⚡ Generate All (Bulk)
+                        ⚡ Bulk (All)
                       </Button>
                     </div>
                    )}
