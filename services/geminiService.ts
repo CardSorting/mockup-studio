@@ -44,16 +44,16 @@ export const generateMockup = async (
 
     // Determine quality keywords based on options
     const qualityKeywords = options.quality === 'ultra' 
-      ? "8k resolution, ultra-sharp details, macro photography textures, ray-traced lighting, cinematic quality"
+      ? "8k resolution, ultra-sharp details, macro photography textures, ray-traced lighting, cinematic quality, phase one camera"
       : options.quality === 'high'
-        ? "4k resolution, highly detailed, sharp focus, professional studio quality"
+        ? "4k resolution, highly detailed, sharp focus, professional studio quality, product photography"
         : "photorealistic, good lighting, clear details";
 
     // Default to 4x6 if no format specified
     const targetFormat = options.format || "4x6 inch photo print";
 
     // Construct a strong prompt for the mockup use case
-    const basePrompt = `Act as a world-class commercial photographer. Your goal is to produce a hyper-realistic e-commerce mockup of a physical ${targetFormat} based on the input image.`;
+    const basePrompt = `Act as a world-class commercial product photographer. Your goal is to produce a hyper-realistic e-commerce mockup of a physical ${targetFormat} featuring the provided design.`;
     
     const instructionPrompt = userInstruction 
       ? `Scene Environment: ${userInstruction}` 
@@ -63,16 +63,20 @@ export const generateMockup = async (
       ${basePrompt}
       ${instructionPrompt}
       
-      VISUAL REQUIREMENTS:
-      - PHYSICAL MATERIALITY: The object must appear as a high-quality physical print (appropriate for a ${targetFormat}). It should have visible thickness at the edges and natural interaction with the surface.
-      - TEXTURE & FINISH: Apply a realistic semi-gloss, matte, or lustre finish appropriate for the medium. The lighting should reveal the subtle grain or texture through specular highlights.
-      - LIGHTING: Use complex, multi-source studio lighting or realistic natural light (depending on the scene). Shadows should be soft, diffuse, and grounded with accurate ambient occlusion.
-      - PERSPECTIVE: The object must sit naturally in the 3D space of the scene, obeying all laws of perspective and depth of field.
-      - QUALITY: ${qualityKeywords}
+      CRITICAL INSTRUCTIONS FOR IMAGE APPLICATION:
+      1. SURFACE INTEGRATION: The input image is the DESIGN that must be printed/applied onto the ${targetFormat}. It is NOT a photo of the product; it is the source graphic.
+      2. GEOMETRIC WRAPPING: You must perfectly warp and wrap the design to match the curvature, folds, and perspective of the physical object. 
+         - If cloth: The design must fold and wrinkle with the fabric.
+         - If cylindrical (mug/can): The design must curve realistically around the form.
+         - If glossy: Reflections must sit ON TOP of the design.
+      3. MATERIAL TEXTURE: The design must inherit the surface texture of the substrate (e.g., the grain of paper, the weave of canvas, the gloss of ceramic). It should not look like a flat digital overlay.
       
-      IMPORTANT:
-      - The input image constitutes the "ink" or "design" on the physical object. Preserve its content fidelity but affect it with the lighting and texture of the scene.
-      - Ensure the final output looks like a photograph of a physical object, not a digital composite.
+      VISUAL REQUIREMENTS:
+      - LIGHTING: Use complex, multi-source studio lighting. Shadows should be soft, diffuse, and physically accurate (ambient occlusion).
+      - DEPTH: The object must sit naturally in the 3D space. Use subtle depth of field to focus on the product.
+      - REALISM: ${qualityKeywords}
+      
+      Output only the final product image.
     `;
 
     const response = await ai.models.generateContent({
