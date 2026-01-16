@@ -36,7 +36,7 @@ function App() {
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const presetCategories: (PresetCategory | 'All')[] = ['All', 'Studio', 'Lifestyle', 'Nature', 'Urban', 'Vintage'];
-  const productCategories: (MockupCategory | 'All')[] = ['All', 'Print', 'Apparel', 'Accessories', 'Home'];
+  const productCategories: (MockupCategory | 'All')[] = ['All', 'Packaging', 'Print', 'Apparel', 'Accessories', 'Home'];
 
   const filteredPresets = useMemo(() => {
     if (activeCategory === 'All') return presets;
