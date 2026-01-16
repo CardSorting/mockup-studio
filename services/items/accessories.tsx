@@ -223,7 +223,7 @@ export const accessoriesItems: MockupItem[] = [
     id: 'bluetooth_speaker',
     label: 'Speaker',
     description: 'Portable Bluetooth speaker.',
-    formatSpec: 'portable bluetooth speaker',
+    formatSpec: 'portable bluetooth speaker with mesh grille',
     subjectNoun: 'bluetooth speaker',
     icon: <Icons.Speaker />,
     category: 'Accessories'
@@ -232,7 +232,7 @@ export const accessoriesItems: MockupItem[] = [
     id: 'phone_grip',
     label: 'Phone Grip',
     description: 'Collapsible phone grip holder.',
-    formatSpec: 'collapsible phone grip socket attached to a phone',
+    formatSpec: 'round pop-up phone grip socket attached to a smartphone',
     subjectNoun: 'phone grip',
     icon: <Icons.PhoneGrip />,
     category: 'Accessories'
@@ -250,7 +250,7 @@ export const accessoriesItems: MockupItem[] = [
     id: 'lunch_bag',
     label: 'Lunch Bag',
     description: 'Insulated lunch cooler bag.',
-    formatSpec: 'insulated lunch cooler bag',
+    formatSpec: 'insulated cooler lunch bag',
     subjectNoun: 'lunch bag',
     icon: <Icons.LunchBag />,
     category: 'Accessories'
