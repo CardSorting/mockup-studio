@@ -21,7 +21,7 @@ export interface ImageDimension {
 }
 
 export type PresetCategory = 'Studio' | 'Lifestyle' | 'Nature' | 'Urban' | 'Vintage';
-export type MockupCategory = 'Apparel' | 'Print' | 'Home' | 'Accessories' | 'Packaging';
+export type MockupCategory = 'Apparel' | 'Print' | 'Home' | 'Accessories' | 'Packaging' | 'Media';
 
 export interface MockupPreset {
   id: string;

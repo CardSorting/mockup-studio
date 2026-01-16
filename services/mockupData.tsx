@@ -5,6 +5,7 @@ import { accessoriesItems } from './items/accessories';
 import { homeItems } from './items/home';
 import { packagingItems } from './items/packaging';
 import { corporateItems } from './items/corporate';
+import { mediaItems } from './items/media';
 
 export const MOCKUP_ITEMS: MockupItem[] = [
   ...packagingItems,
@@ -12,5 +13,6 @@ export const MOCKUP_ITEMS: MockupItem[] = [
   ...apparelItems,
   ...accessoriesItems,
   ...corporateItems,
-  ...homeItems
+  ...homeItems,
+  ...mediaItems
 ];

@@ -758,5 +758,97 @@ export const Icons = {
        <path d="M12 4v16" strokeWidth={1.5} opacity="0.3" />
        <path d="M4 14l6 6" strokeWidth={1.5} />
     </svg>
+  ),
+  ProteinTub: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M7 6h10v14a2 2 0 01-2 2H9a2 2 0 01-2-2V6z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M6 4h12v2H6z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M6 8h12" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" opacity="0.3" />
+    </svg>
+  ),
+  SpoutPouch: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M12 2v3" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M7 6h10l1 14H6L7 6z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="10" y="2" width="4" height="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  PaperTube: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <ellipse cx="12" cy="5" rx="5" ry="2" strokeWidth={1.5} />
+      <path d="M7 5v14c0 1.1 2.24 2 5 2s5-.9 5-2V5" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M7 10c0 1.1 2.24 2 5 2s5-.9 5-2" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" opacity="0.5" />
+    </svg>
+  ),
+  MailerBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M4 8l8-4 8 4-8 4-8-4z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M4 8v8l8 4 8-4V8" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M12 12v8" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  ),
+  BurgerBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M4 9h16l-2 10H6L4 9z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M4 9l8-5 8 5" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  ),
+  SoapBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="8" width="16" height="8" rx="1" strokeWidth={1.5} />
+      <path d="M8 8V6a2 2 0 012-2h4a2 2 0 012 2v2" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  ),
+  VHS: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="3" y="5" width="18" height="14" rx="1" strokeWidth={1.5} />
+      <circle cx="8" cy="12" r="3" strokeWidth={1.5} opacity="0.5" />
+      <circle cx="16" cy="12" r="3" strokeWidth={1.5} opacity="0.5" />
+      <path d="M3 15h18" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" opacity="0.3" />
+    </svg>
+  ),
+  Cassette: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M4 6h16v10l-2 2H6l-2-2V6z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx="8" cy="11" r="1.5" strokeWidth={1.5} />
+      <circle cx="16" cy="11" r="1.5" strokeWidth={1.5} />
+      <rect x="9" y="15" width="6" height="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  SprayPaint: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="7" y="8" width="10" height="14" rx="1" strokeWidth={1.5} />
+      <path d="M7 8l5-4 5 4" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="11" y="2" width="2" height="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  PaintTube: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M9 19h6l-1-12H10L9 19z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M7 22h10" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="10" y="3" width="4" height="4" rx="1" strokeWidth={1.5} />
+    </svg>
+  ),
+  Sketchbook: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="4" width="16" height="16" rx="1" strokeWidth={1.5} />
+      <path d="M12 4v16" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M8 4v2m0 2v2m0 2v2m0 2v2" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" opacity="0.5" />
+    </svg>
+  ),
+  CDCase: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="4" width="16" height="16" rx="1" strokeWidth={1.5} />
+       <circle cx="12" cy="12" r="3" strokeWidth={1.5} opacity="0.3" />
+       <path d="M4 6h1" strokeWidth={1.5} />
+    </svg>
+  ),
+  Watercolor: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="6" width="16" height="12" rx="2" strokeWidth={1.5} />
+       <circle cx="8" cy="12" r="2" strokeWidth={1.5} opacity="0.5" />
+       <circle cx="16" cy="12" r="2" strokeWidth={1.5} opacity="0.5" />
+       <path d="M12 6v12" strokeWidth={1.5} />
+    </svg>
   )
 };

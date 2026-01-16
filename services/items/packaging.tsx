@@ -4,6 +4,69 @@ import { Icons } from '../../components/MockupIcons';
 
 export const packagingItems: MockupItem[] = [
   {
+    id: 'protein_tub',
+    label: 'Protein Tub',
+    description: 'Large plastic supplement tub.',
+    formatSpec: 'large black plastic protein powder supplement tub',
+    subjectNoun: 'supplement tub',
+    icon: <Icons.ProteinTub />,
+    category: 'Packaging'
+  },
+  {
+    id: 'standup_pouch',
+    label: 'Stand-up Pouch',
+    description: 'Resealable stand-up food pouch.',
+    formatSpec: 'matte stand-up resealable food pouch',
+    subjectNoun: 'food pouch',
+    icon: <Icons.CoffeeBag />, // Reusing similar shape or update if needed
+    category: 'Packaging'
+  },
+  {
+    id: 'spout_pouch',
+    label: 'Spout Pouch',
+    description: 'Liquid spout squeeze pouch.',
+    formatSpec: 'plastic spout squeeze pouch packaging',
+    subjectNoun: 'spout pouch',
+    icon: <Icons.SpoutPouch />,
+    category: 'Packaging'
+  },
+  {
+    id: 'paper_tube',
+    label: 'Paper Tube',
+    description: 'Cylindrical cardboard packaging tube.',
+    formatSpec: 'cylindrical cardboard paper tube packaging',
+    subjectNoun: 'paper tube',
+    icon: <Icons.PaperTube />,
+    category: 'Packaging'
+  },
+  {
+    id: 'mailer_box',
+    label: 'Mailer Box',
+    description: 'E-commerce subscription mailer box.',
+    formatSpec: 'open cardboard subscription mailer box',
+    subjectNoun: 'mailer box',
+    icon: <Icons.MailerBox />,
+    category: 'Packaging'
+  },
+  {
+    id: 'burger_box',
+    label: 'Burger Box',
+    description: 'Paperboard clamshell burger box.',
+    formatSpec: 'closed paperboard clam-shell burger box',
+    subjectNoun: 'burger box',
+    icon: <Icons.BurgerBox />,
+    category: 'Packaging'
+  },
+  {
+    id: 'soap_box',
+    label: 'Soap Bar Box',
+    description: 'Small rectangular soap box.',
+    formatSpec: 'small rectangular paperboard soap bar box',
+    subjectNoun: 'soap box',
+    icon: <Icons.SoapBox />,
+    category: 'Packaging'
+  },
+  {
     id: 'cereal_box',
     label: 'Cereal Box',
     description: 'Standard cardboard cereal box.',

@@ -200,23 +200,5 @@ export const printItems: MockupItem[] = [
     subjectNoun: 'bookmark',
     icon: <Icons.Bookmark />,
     category: 'Print'
-  },
-  {
-    id: 'album_cover',
-    label: 'Album Cover',
-    description: 'Standard CD jewel case album cover.',
-    formatSpec: 'music album CD jewel case',
-    subjectNoun: 'album cover',
-    icon: <Icons.Album />,
-    category: 'Print'
-  },
-  {
-    id: 'vinyl_record',
-    label: 'Vinyl Record',
-    description: '12-inch vinyl record LP sleeve.',
-    formatSpec: '12-inch vinyl record LP sleeve',
-    subjectNoun: 'vinyl record',
-    icon: <Icons.Vinyl />,
-    category: 'Print'
   }
 ];
