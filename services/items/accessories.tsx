@@ -209,5 +209,77 @@ export const accessoriesItems: MockupItem[] = [
     subjectNoun: 'stress ball',
     icon: <Icons.StressBall />,
     category: 'Accessories'
+  },
+  {
+    id: 'wireless_charger',
+    label: 'Wireless Charger',
+    description: 'Qi charging pad.',
+    formatSpec: 'round wireless charging pad',
+    subjectNoun: 'wireless charger',
+    icon: <Icons.WirelessCharger />,
+    category: 'Accessories'
+  },
+  {
+    id: 'bluetooth_speaker',
+    label: 'Speaker',
+    description: 'Portable Bluetooth speaker.',
+    formatSpec: 'portable bluetooth speaker',
+    subjectNoun: 'bluetooth speaker',
+    icon: <Icons.Speaker />,
+    category: 'Accessories'
+  },
+  {
+    id: 'phone_grip',
+    label: 'Phone Grip',
+    description: 'Collapsible phone grip holder.',
+    formatSpec: 'collapsible phone grip socket attached to a phone',
+    subjectNoun: 'phone grip',
+    icon: <Icons.PhoneGrip />,
+    category: 'Accessories'
+  },
+  {
+    id: 'sticky_notes',
+    label: 'Sticky Notes',
+    description: '3x3 sticky note pad.',
+    formatSpec: 'pad of sticky notes',
+    subjectNoun: 'sticky notes',
+    icon: <Icons.StickyNotes />,
+    category: 'Accessories'
+  },
+  {
+    id: 'lunch_bag',
+    label: 'Lunch Bag',
+    description: 'Insulated lunch cooler bag.',
+    formatSpec: 'insulated lunch cooler bag',
+    subjectNoun: 'lunch bag',
+    icon: <Icons.LunchBag />,
+    category: 'Accessories'
+  },
+  {
+    id: 'fanny_pack',
+    label: 'Fanny Pack',
+    description: 'Nylon waist bag fanny pack.',
+    formatSpec: 'nylon fanny pack waist bag',
+    subjectNoun: 'fanny pack',
+    icon: <Icons.FannyPack />,
+    category: 'Accessories'
+  },
+  {
+    id: 'duffle_bag',
+    label: 'Duffle Bag',
+    description: 'Sports gym duffle bag.',
+    formatSpec: 'cylindrical sports duffle bag',
+    subjectNoun: 'duffle bag',
+    icon: <Icons.DuffleBag />,
+    category: 'Accessories'
+  },
+  {
+    id: 'mouse',
+    label: 'Mouse',
+    description: 'Wireless computer mouse.',
+    formatSpec: 'wireless computer mouse',
+    subjectNoun: 'computer mouse',
+    icon: <Icons.Mouse />,
+    category: 'Accessories'
   }
 ];

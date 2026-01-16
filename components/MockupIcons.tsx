@@ -655,5 +655,58 @@ export const Icons = {
     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v16m0 0a2 2 0 01-2 2h0m2-18a8 8 0 00-8 8h16a8 8 0 00-8-8z" />
     </svg>
+  ),
+  WirelessCharger: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="12" cy="12" r="7" strokeWidth={1.5} />
+      <path d="M13 10V7l-4 5h3v3l4-5h-3z" fill="currentColor" />
+    </svg>
+  ),
+  Speaker: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="6" width="16" height="12" rx="2" strokeWidth={1.5} />
+      <circle cx="8" cy="12" r="2" strokeWidth={1.5} />
+      <circle cx="16" cy="12" r="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  PhoneGrip: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="12" cy="12" r="6" strokeWidth={1.5} />
+      <circle cx="12" cy="12" r="3" strokeWidth={1.5} />
+    </svg>
+  ),
+  StickyNotes: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="5" y="5" width="14" height="14" rx="1" strokeWidth={1.5} />
+      <path d="M14 19l5-5v5h-5z" fill="currentColor" opacity="0.2" />
+    </svg>
+  ),
+  LunchBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M5 8h14v12a2 2 0 01-2 2H7a2 2 0 01-2-2V8z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+       <path d="M5 8l2-4h10l2 4" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+       <path d="M9 4v-1a1 1 0 011-1h4a1 1 0 011 1v1" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  ),
+  FannyPack: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M4 8h16l-2 10H6L4 8z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M4 8c0-2 2-4 8-4s8 2 8 4" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="10" y="9" width="4" height="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  DuffleBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="6" width="16" height="12" rx="4" strokeWidth={1.5} />
+       <path d="M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+       <path d="M8 6v12M16 6v12" strokeWidth={1.5} strokeDasharray="2 2" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  ),
+  Mouse: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M12 2C8 2 5 6 5 11v5c0 4 3 7 7 7s7-3 7-7v-5c0-5-3-9-7-9z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+       <path d="M12 2v7" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+       <path d="M5 9h14" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
   )
 };
