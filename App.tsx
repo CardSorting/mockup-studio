@@ -29,6 +29,7 @@ function App() {
   // Category States
   const [activeCategory, setActiveCategory] = useState<PresetCategory | 'All'>('All');
   const [activeProductCategory, setActiveProductCategory] = useState<MockupCategory | 'All'>('All');
+  const [searchQuery, setSearchQuery] = useState<string>('');
 
   const [customPrompt, setCustomPrompt] = useState<string>('');
   const [error, setError] = useState<string | null>(null);
@@ -38,15 +39,77 @@ function App() {
   const presetCategories: (PresetCategory | 'All')[] = ['All', 'Studio', 'Lifestyle', 'Nature', 'Urban', 'Vintage'];
   const productCategories: (MockupCategory | 'All')[] = ['All', 'Packaging', 'Print', 'Apparel', 'Accessories', 'Home'];
 
+  // Icons for Categories
+  const categoryIcons = {
+    All: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+      </svg>
+    ),
+    Packaging: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+      </svg>
+    ),
+    Print: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+      </svg>
+    ),
+    Apparel: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 2H8C6 2 5 3 5 5v14c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V5c0-2-1-3-3-3z" />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 2v4" />
+      </svg>
+    ),
+    Accessories: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+      </svg>
+    ),
+    Home: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+      </svg>
+    )
+  };
+
   const filteredPresets = useMemo(() => {
     if (activeCategory === 'All') return presets;
     return presets.filter(p => p.category === activeCategory);
   }, [presets, activeCategory]);
 
   const filteredItems = useMemo(() => {
-    if (activeProductCategory === 'All') return MOCKUP_ITEMS;
-    return MOCKUP_ITEMS.filter(item => item.category === activeProductCategory);
-  }, [activeProductCategory]);
+    let items = MOCKUP_ITEMS;
+    
+    // Filter by category
+    if (activeProductCategory !== 'All') {
+      items = items.filter(item => item.category === activeProductCategory);
+    }
+
+    // Filter by search query
+    if (searchQuery.trim()) {
+      const q = searchQuery.toLowerCase();
+      items = items.filter(item => 
+        item.label.toLowerCase().includes(q) || 
+        item.subjectNoun.toLowerCase().includes(q) ||
+        item.description.toLowerCase().includes(q)
+      );
+    }
+    
+    return items;
+  }, [activeProductCategory, searchQuery]);
+
+  // Calculate counts for badges
+  const categoryCounts = useMemo(() => {
+    const counts: Record<string, number> = { All: MOCKUP_ITEMS.length };
+    productCategories.forEach(cat => {
+      if (cat !== 'All') {
+        counts[cat] = MOCKUP_ITEMS.filter(i => i.category === cat).length;
+      }
+    });
+    return counts;
+  }, []);
 
   const selectedItem = MOCKUP_ITEMS.find(i => i.id === selectedItemId) || MOCKUP_ITEMS[0];
   const selectedPreset = presets.find(p => p.id === selectedPresetId);
@@ -210,6 +273,7 @@ function App() {
     setSelectedPresetId(presets[0]?.id || 'studio');
     setActiveCategory('All');
     setActiveProductCategory('All');
+    setSearchQuery('');
     setError(null);
     setIsDragging(false);
     if (fileInputRef.current) {
@@ -446,55 +510,95 @@ function App() {
                 
                 {/* 1. Item Type Selector */}
                 <section className="mb-10">
-                    <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 gap-3">
-                         <label className="text-sm font-bold text-slate-900">Product</label>
-                         
-                         {/* Product Category Filter */}
-                         <div className="flex space-x-1 overflow-x-auto pb-1 max-w-full no-scrollbar">
+                    <div className="flex flex-col gap-6 mb-6">
+                        <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                             <h2 className="text-lg font-bold text-slate-900 flex items-center gap-2">
+                                <span className="w-1 h-6 bg-indigo-600 rounded-full"></span>
+                                Select Product
+                             </h2>
+                             
+                             {/* Search Bar */}
+                             <div className="relative w-full sm:w-64 group">
+                                <input 
+                                  type="text" 
+                                  placeholder="Search products..." 
+                                  value={searchQuery}
+                                  onChange={(e) => setSearchQuery(e.target.value)}
+                                  className="w-full pl-10 pr-4 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all placeholder:text-slate-400"
+                                />
+                                <svg className="absolute left-3 top-2.5 h-4 w-4 text-slate-400 group-focus-within:text-indigo-500 transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                                </svg>
+                             </div>
+                        </div>
+                        
+                        {/* Improved Product Category Filters */}
+                        <div className="flex flex-wrap gap-2">
                             {productCategories.map((category) => (
                             <button
                                 key={category}
                                 onClick={() => setActiveProductCategory(category)}
                                 className={`
-                                px-3 py-1 rounded-full text-[10px] uppercase font-bold tracking-wide transition-colors whitespace-nowrap
+                                flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold transition-all duration-200 border
                                 ${activeProductCategory === category 
-                                    ? 'bg-indigo-600 text-white' 
-                                    : 'bg-slate-100 text-slate-500 hover:bg-slate-200'}
+                                    ? 'bg-indigo-600 border-indigo-600 text-white shadow-md shadow-indigo-200' 
+                                    : 'bg-white border-slate-200 text-slate-600 hover:border-indigo-300 hover:bg-slate-50 hover:text-slate-900'}
                                 `}
                             >
-                                {category}
+                                <span className={`${activeProductCategory === category ? 'text-indigo-200' : 'text-slate-400'}`}>
+                                  {categoryIcons[category as keyof typeof categoryIcons]}
+                                </span>
+                                <span>{category}</span>
+                                <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-bold ${activeProductCategory === category ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-500'}`}>
+                                   {categoryCounts[category] || 0}
+                                </span>
                             </button>
                             ))}
                         </div>
                     </div>
                     
-                    <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-3">
-                        {filteredItems.map((item) => (
+                    <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-3 max-h-[420px] overflow-y-auto pr-2 custom-scrollbar">
+                      {filteredItems.length > 0 ? (
+                        filteredItems.map((item) => (
                             <button
                                 key={item.id}
                                 onClick={() => setSelectedItemId(item.id)}
                                 disabled={(appState as AppState) === AppState.GENERATING}
                                 className={`
-                                    flex flex-col items-center justify-center p-3 rounded-xl border transition-all duration-200 aspect-square
+                                    flex flex-col items-center justify-center p-3 rounded-xl border transition-all duration-200 aspect-square group relative
                                     ${selectedItemId === item.id 
-                                        ? 'border-indigo-600 bg-indigo-50 text-indigo-700 ring-1 ring-indigo-600 shadow-sm' 
-                                        : 'border-slate-100 bg-white text-slate-500 hover:border-slate-300 hover:bg-slate-50'}
+                                        ? 'border-indigo-600 bg-indigo-50 text-indigo-700 ring-2 ring-indigo-600 ring-offset-2 shadow-md z-10' 
+                                        : 'border-slate-100 bg-white text-slate-500 hover:border-indigo-200 hover:bg-slate-50 hover:shadow-sm'}
                                 `}
                                 title={item.description}
                             >
-                                <div className={`${selectedItemId === item.id ? 'text-indigo-600' : 'text-slate-400'} mb-2`}>
+                                <div className={`${selectedItemId === item.id ? 'text-indigo-600 scale-110' : 'text-slate-400 group-hover:text-indigo-500 group-hover:scale-105'} mb-2 transition-transform duration-200`}>
                                     {item.icon}
                                 </div>
-                                <span className="text-[11px] font-semibold text-center leading-tight">{item.label}</span>
+                                <span className="text-[11px] font-semibold text-center leading-tight line-clamp-2">{item.label}</span>
                             </button>
-                        ))}
+                        ))
+                      ) : (
+                        <div className="col-span-full py-12 text-center text-slate-400 flex flex-col items-center bg-slate-50 rounded-xl border border-dashed border-slate-200">
+                           <svg className="w-12 h-12 mb-3 opacity-20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                           </svg>
+                           <p className="font-medium">No products found</p>
+                           <p className="text-xs mt-1">Try adjusting your search or category filter.</p>
+                        </div>
+                      )}
                     </div>
                 </section>
 
                 {/* 2. Scene Selector */}
                 <section className="mb-10">
-                     <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 gap-3">
-                         <label className="text-sm font-bold text-slate-900">Environment</label>
+                     <div className="flex flex-col gap-6 mb-6">
+                         <div className="flex justify-between items-center">
+                           <h2 className="text-lg font-bold text-slate-900 flex items-center gap-2">
+                              <span className="w-1 h-6 bg-indigo-600 rounded-full"></span>
+                              Select Environment
+                           </h2>
+                         </div>
                          
                          {/* Preset Category Filter */}
                          <div className="flex space-x-1 overflow-x-auto pb-1 max-w-full no-scrollbar">
@@ -503,10 +607,10 @@ function App() {
                                 key={category}
                                 onClick={() => setActiveCategory(category)}
                                 className={`
-                                px-3 py-1 rounded-full text-[10px] uppercase font-bold tracking-wide transition-colors whitespace-nowrap
+                                px-4 py-2 rounded-full text-xs uppercase font-bold tracking-wide transition-all whitespace-nowrap border
                                 ${activeCategory === category 
-                                    ? 'bg-slate-900 text-white' 
-                                    : 'bg-slate-100 text-slate-500 hover:bg-slate-200'}
+                                    ? 'bg-slate-900 border-slate-900 text-white shadow-md' 
+                                    : 'bg-white border-slate-200 text-slate-500 hover:bg-slate-50 hover:border-slate-300'}
                                 `}
                             >
                                 {category}
@@ -524,33 +628,38 @@ function App() {
                             className={`
                             flex flex-col items-center p-3 rounded-xl border text-center transition-all duration-200
                             ${selectedPresetId === preset.id 
-                                ? 'border-indigo-600 bg-indigo-50 ring-1 ring-indigo-600 shadow-sm' 
-                                : 'border-slate-100 bg-white hover:border-slate-300 hover:bg-slate-50'}
+                                ? 'border-indigo-600 bg-indigo-50 ring-2 ring-indigo-600 ring-offset-1 shadow-sm' 
+                                : 'border-slate-100 bg-white hover:border-indigo-200 hover:bg-slate-50 hover:shadow-sm'}
                             `}
                         >
-                            <span className="text-2xl mb-1">{preset.icon}</span>
+                            <span className="text-2xl mb-1 transform transition-transform group-hover:scale-110">{preset.icon}</span>
                             <span className={`text-xs font-bold ${selectedPresetId === preset.id ? 'text-indigo-900' : 'text-slate-700'}`}>
                             {preset.label}
                             </span>
                         </button>
                         ))}
                     </div>
-                    <p className="mt-3 text-xs text-slate-500 italic">
-                        {selectedPreset?.description}
-                    </p>
+                    {selectedPreset && (
+                      <div className="mt-4 p-3 bg-indigo-50/50 rounded-lg border border-indigo-100 text-xs text-indigo-800 flex items-start gap-2">
+                        <svg className="w-4 h-4 text-indigo-500 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        {selectedPreset.description}
+                      </div>
+                    )}
                 </section>
 
                 {/* 3. Custom Instruction - Minimal */}
                 <section className="mb-8">
                   <label htmlFor="customPrompt" className="block text-sm font-bold text-slate-900 mb-2">
-                    Custom Details
+                    Custom Details <span className="text-slate-400 font-normal ml-1">(Optional)</span>
                   </label>
-                  <div className="relative">
+                  <div className="relative group">
                     <input
                         type="text"
                         id="customPrompt"
-                        className="w-full text-sm border-b border-slate-300 bg-transparent py-2 focus:border-indigo-600 focus:outline-none transition-colors placeholder:text-slate-300"
-                        placeholder="Add specific details (e.g., 'warm lighting', 'add a pencil')..."
+                        className="w-full text-sm border-b border-slate-300 bg-transparent py-2 focus:border-indigo-600 focus:outline-none transition-colors placeholder:text-slate-300 group-hover:border-slate-400"
+                        placeholder="E.g., 'warm lighting', 'add a pencil next to it'..."
                         value={customPrompt}
                         onChange={(e) => setCustomPrompt(e.target.value)}
                         disabled={(appState as AppState) === AppState.GENERATING}
