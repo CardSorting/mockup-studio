@@ -26,6 +26,14 @@ export const Icons = {
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 2l-4 4v4l4-2M16 2l4 4v4l-4-2" />
      </svg>
   ),
+  Polo: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 2H8a2 2 0 00-2 2v16a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2v5" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 2l-3 3v4l3-1M16 2l3 3v4l-3-1" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 2h4" strokeOpacity="0.5" />
+    </svg>
+  ),
   Hoodie: () => (
     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 2H8a2 2 0 00-2 2v16a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2z" />
@@ -66,6 +74,13 @@ export const Icons = {
     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
       <rect x="3" y="4" width="18" height="16" rx="2" strokeWidth={1.5} />
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 10a2 2 0 110-4 2 2 0 010 4z" />
+    </svg>
+  ),
+  DeskMat: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="2" y="6" width="20" height="12" rx="2" strokeWidth={1.5} />
+      <rect x="4" y="8" width="8" height="8" rx="1" strokeWidth={1.5} opacity="0.3" />
+      <rect x="14" y="9" width="6" height="6" rx="1" strokeWidth={1.5} opacity="0.3" />
     </svg>
   ),
   Playmat: () => (
@@ -598,6 +613,47 @@ export const Icons = {
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 10h16" />
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 2v4" />
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 2v4" />
+    </svg>
+  ),
+  Pen: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
+    </svg>
+  ),
+  LaptopSleeve: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="3" y="5" width="18" height="14" rx="2" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 10h18" />
+       <circle cx="12" cy="10" r="1.5" strokeWidth={1.5} fill="currentColor" />
+    </svg>
+  ),
+  USB: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="9" y="8" width="6" height="12" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 4h4v4h-4z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M11 6v1" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 6v1" />
+    </svg>
+  ),
+  PowerBank: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="6" y="4" width="12" height="16" rx="2" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 17h4" />
+       <circle cx="8" cy="7" r="1" fill="currentColor" />
+       <circle cx="11" cy="7" r="1" fill="currentColor" />
+       <circle cx="14" cy="7" r="1" fill="currentColor" />
+    </svg>
+  ),
+  BadgeReel: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="7" r="4" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 11v6" />
+       <rect x="10" y="17" width="4" height="4" rx="1" strokeWidth={1.5} />
+    </svg>
+  ),
+  Umbrella: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v16m0 0a2 2 0 01-2 2h0m2-18a8 8 0 00-8 8h16a8 8 0 00-8-8z" />
     </svg>
   )
 };

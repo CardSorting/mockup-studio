@@ -13,6 +13,15 @@ export const accessoriesItems: MockupItem[] = [
     category: 'Accessories'
   },
   {
+    id: 'pen',
+    label: 'Pen',
+    description: 'Ballpoint pen with logo imprint.',
+    formatSpec: 'promotional ballpoint pen with printed logo',
+    subjectNoun: 'ballpoint pen',
+    icon: <Icons.Pen />,
+    category: 'Accessories'
+  },
+  {
     id: 'drawstring_backpack',
     label: 'Drawstring Bag',
     description: 'Polyester cinch drawstring backpack.',
@@ -31,6 +40,33 @@ export const accessoriesItems: MockupItem[] = [
     category: 'Accessories'
   },
   {
+    id: 'laptop_sleeve',
+    label: 'Laptop Sleeve',
+    description: 'Neoprene laptop protective sleeve.',
+    formatSpec: 'neoprene laptop sleeve',
+    subjectNoun: 'laptop sleeve',
+    icon: <Icons.LaptopSleeve />,
+    category: 'Accessories'
+  },
+  {
+    id: 'usb_drive',
+    label: 'USB Drive',
+    description: 'Swivel flash drive.',
+    formatSpec: 'swivel USB flash drive with printed logo',
+    subjectNoun: 'USB drive',
+    icon: <Icons.USB />,
+    category: 'Accessories'
+  },
+  {
+    id: 'power_bank',
+    label: 'Power Bank',
+    description: 'Portable battery charger.',
+    formatSpec: 'portable power bank charger with printed logo',
+    subjectNoun: 'power bank',
+    icon: <Icons.PowerBank />,
+    category: 'Accessories'
+  },
+  {
     id: 'jet_tag',
     label: 'Jet Tag',
     description: 'Embroidered fabric keychain flight tag.',
@@ -46,6 +82,15 @@ export const accessoriesItems: MockupItem[] = [
     formatSpec: 'smartphone case',
     subjectNoun: 'phone case',
     icon: <Icons.Phone />,
+    category: 'Accessories'
+  },
+  {
+    id: 'badge_reel',
+    label: 'Badge Reel',
+    description: 'Retractable ID badge holder.',
+    formatSpec: 'retractable ID badge reel',
+    subjectNoun: 'badge reel',
+    icon: <Icons.BadgeReel />,
     category: 'Accessories'
   },
   {
@@ -109,6 +154,15 @@ export const accessoriesItems: MockupItem[] = [
     formatSpec: 'vinyl vehicle wrap on a modern sedan',
     subjectNoun: 'car wrap',
     icon: <Icons.Car />,
+    category: 'Accessories'
+  },
+  {
+    id: 'umbrella',
+    label: 'Umbrella',
+    description: 'Compact travel umbrella.',
+    formatSpec: 'compact travel umbrella with printed logo',
+    subjectNoun: 'umbrella',
+    icon: <Icons.Umbrella />,
     category: 'Accessories'
   },
   {

@@ -58,6 +58,15 @@ export const homeItems: MockupItem[] = [
     category: 'Home'
   },
   {
+    id: 'desk_mat',
+    label: 'Desk Mat',
+    description: 'Large extended desk mousepad.',
+    formatSpec: 'large extended desk mat mousepad',
+    subjectNoun: 'desk mat',
+    icon: <Icons.DeskMat />,
+    category: 'Home'
+  },
+  {
     id: 'playmat',
     label: 'Playmat',
     description: 'Large 24x14 inch desk/game mat.',

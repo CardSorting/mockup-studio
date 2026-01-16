@@ -13,6 +13,15 @@ export const apparelItems: MockupItem[] = [
     category: 'Apparel'
   },
   {
+    id: 'polo_shirt',
+    label: 'Polo Shirt',
+    description: 'Classic pique cotton polo shirt.',
+    formatSpec: 'embroidered pique cotton polo shirt',
+    subjectNoun: 'polo shirt',
+    icon: <Icons.Polo />,
+    category: 'Apparel'
+  },
+  {
     id: 'sweatshirt',
     label: 'Sweatshirt',
     description: 'Heavyweight cotton crewneck sweatshirt.',
