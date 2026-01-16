@@ -708,5 +708,55 @@ export const Icons = {
        <path d="M12 2v7" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
        <path d="M5 9h14" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
     </svg>
+  ),
+  EarbudsCase: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="5" y="6" width="14" height="12" rx="4" strokeWidth={1.5} />
+      <path d="M5 12h14" strokeWidth={1.5} />
+      <circle cx="12" cy="15" r="0.5" fill="currentColor" />
+    </svg>
+  ),
+  DeskCalendar: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M5 21h14l-2-14H7L5 21z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+       <path d="M8 5V3m8 2V3" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+       <path d="M7 10h10" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" opacity="0.3" />
+    </svg>
+  ),
+  IDBadge: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="7" y="5" width="10" height="14" rx="1" strokeWidth={1.5} />
+       <path d="M10 5V3a1 1 0 011-1h2a1 1 0 011 1v2" strokeWidth={1.5} />
+       <circle cx="12" cy="10" r="2" strokeWidth={1.5} opacity="0.3" />
+       <path d="M9 15h6" strokeWidth={1.5} opacity="0.3" />
+    </svg>
+  ),
+  CampMug: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M5 8h11v9a2 2 0 01-2 2H7a2 2 0 01-2-2V8z" strokeWidth={1.5} />
+       <path d="M16 10h2a2 2 0 012 2v2a2 2 0 01-2 2h-2" strokeWidth={1.5} />
+       <path d="M5 8h11" strokeWidth={3} strokeOpacity="0.1" />
+    </svg>
+  ),
+  TechPouch: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="6" width="16" height="12" rx="2" strokeWidth={1.5} />
+       <path d="M4 10h16" strokeWidth={1.5} />
+       <path d="M18 10v2" strokeWidth={1.5} />
+    </svg>
+  ),
+  AcrylicBlock: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M6 4h12v16H6z" strokeWidth={1.5} />
+       <path d="M18 4l2 2v16l-2-2" strokeWidth={1.5} />
+       <path d="M6 20l2 2h12" strokeWidth={1.5} />
+    </svg>
+  ),
+  PresentationFolder: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="4" width="16" height="16" rx="1" strokeWidth={1.5} />
+       <path d="M12 4v16" strokeWidth={1.5} opacity="0.3" />
+       <path d="M4 14l6 6" strokeWidth={1.5} />
+    </svg>
   )
 };

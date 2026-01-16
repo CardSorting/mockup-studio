@@ -4,11 +4,13 @@ import { apparelItems } from './items/apparel';
 import { accessoriesItems } from './items/accessories';
 import { homeItems } from './items/home';
 import { packagingItems } from './items/packaging';
+import { corporateItems } from './items/corporate';
 
 export const MOCKUP_ITEMS: MockupItem[] = [
   ...packagingItems,
   ...printItems,
   ...apparelItems,
   ...accessoriesItems,
+  ...corporateItems,
   ...homeItems
 ];

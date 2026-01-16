@@ -55,6 +55,15 @@ class PresetFactory {
     });
 
     this.registerPreset({
+      id: 'conference',
+      icon: '🏢',
+      label: 'Conference Room',
+      description: 'Professional corporate meeting table.',
+      prompt: 'Place the {subject} on a polished mahogany conference table. Blurred background of a modern glass-walled meeting room. Professional corporate atmosphere.',
+      category: 'Studio'
+    });
+
+    this.registerPreset({
       id: 'collector_felt',
       icon: '💎',
       label: 'Collector Display',
