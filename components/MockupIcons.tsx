@@ -19,6 +19,7 @@ import { AnimeIcons } from './icons/AnimeIcons';
 import { BathroomIcons } from './icons/BathroomIcons';
 import { BedroomIcons } from './icons/BedroomIcons';
 import { PetIcons } from './icons/PetIcons';
+import { ToolIcons } from './icons/ToolIcons';
 
 export const Icons = {
   ...ApparelIcons,
@@ -40,5 +41,6 @@ export const Icons = {
   ...AnimeIcons,
   ...BathroomIcons,
   ...BedroomIcons,
-  ...PetIcons
+  ...PetIcons,
+  ...ToolIcons
 };

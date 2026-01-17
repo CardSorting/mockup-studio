@@ -20,6 +20,7 @@ import { animeItems } from './items/anime';
 import { bathroomItems } from './items/bathroom';
 import { bedroomItems } from './items/bedroom';
 import { petItems } from './items/pets';
+import { toolItems } from './items/tools';
 
 export const MOCKUP_ITEMS: MockupItem[] = [
   ...packagingItems,
@@ -31,6 +32,7 @@ export const MOCKUP_ITEMS: MockupItem[] = [
   ...bathroomItems,
   ...bedroomItems,
   ...petItems,
+  ...toolItems,
   ...mediaItems,
   ...toysItems,
   ...sportsItems,
