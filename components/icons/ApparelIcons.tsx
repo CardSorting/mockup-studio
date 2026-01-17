@@ -15,6 +15,21 @@ export const ApparelIcons = {
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 2l-4 4v4l4-2M16 2l4 4v4l-4-2" />
      </svg>
   ),
+  VintageTee: () => (
+     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 2H8a2 2 0 00-2 2v16a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2z" /> 
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 2l-4 4v4l4-2M16 2l4 4v4l-4-2" />
+        <path d="M9 10h6" strokeWidth={1.5} strokeDasharray="1 1" opacity="0.5" />
+        <path d="M8 15h8" strokeWidth={1.5} strokeDasharray="1 1" opacity="0.5" />
+     </svg>
+  ),
+  TieDyeShirt: () => (
+     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 2H8a2 2 0 00-2 2v16a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2z" /> 
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 2l-4 4v4l4-2M16 2l4 4v4l-4-2" />
+        <circle cx="12" cy="12" r="3" strokeWidth={1.5} strokeDasharray="2 2" opacity="0.6" />
+     </svg>
+  ),
   Polo: () => (
     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 2H8a2 2 0 00-2 2v16a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2z" />
@@ -34,6 +49,14 @@ export const ApparelIcons = {
      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 7l-3-3H7L4 7v11a2 2 0 002 2h12a2 2 0 002-2V7z" />
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 4v3M16 4v3" />
+     </svg>
+  ),
+  VarsityJacket: () => (
+     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 7l-3-3H7L4 7v11a2 2 0 002 2h12a2 2 0 002-2V7z" />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v16" />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 4v3M16 4v3" />
+        <path d="M6 10h1" strokeWidth={1.5} /> <path d="M17 10h1" strokeWidth={1.5} />
      </svg>
   ),
   BabyOnePiece: () => (
@@ -81,6 +104,12 @@ export const ApparelIcons = {
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 14c0-4 3-8 6-8s6 4 6 8H6z" />
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M18 14h3c1 0 1 2 0 2h-4" />
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 10h6" strokeDasharray="1 1" opacity="0.7" />
+    </svg>
+  ),
+  BucketHat: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 10l1-5h8l1 5H7z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 14l3-4h10l3 4c0 2-3 2-8 2s-8 0-8-2z" />
     </svg>
   ),
   Headband: () => (
