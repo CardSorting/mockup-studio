@@ -40,6 +40,7 @@ function App() {
   const productCategories: (MockupCategory | 'All')[] = [
     'All', 
     'Vehicles',
+    'Bakery', 'Kitchen', 'Dining', // New Culinary
     'Candy', 'Snacks', 'Drinks', 'Bottled', 'Canned', 'Freezer', // Food Breakdown
     'Stickers', 'Packaging', 'Medical', 'Signs', 'Print', 'Apparel', 'Accessories', 'Home', 'Media', 'Toys', 'Sports', 'Jewelry', 'Acrylic'
   ];
@@ -55,6 +56,24 @@ function App() {
       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 12h14l-2.5-5h-9L5 12z" />
          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 12h16v4a1 1 0 01-1 1H5a1 1 0 01-1-1v-4z" />
+      </svg>
+    ),
+    Bakery: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4a3 3 0 00-3 3 3 3 0 00-3 3v2h12v-2a3 3 0 00-3-3 3 3 0 00-3-3z" />
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 14v6M12 14v6M16 14v6" />
+      </svg>
+    ),
+    Kitchen: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 16v4h12v-4" />
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 16c-2 0-3-2-3-4 0-4 3-8 9-8s9 4 9 8c0 2-1 4-3 4" />
+      </svg>
+    ),
+    Dining: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+         <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
+         <circle cx="12" cy="12" r="5" strokeWidth={1.5} opacity="0.3"/>
       </svg>
     ),
     Candy: (

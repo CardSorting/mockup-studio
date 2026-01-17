@@ -3,6 +3,185 @@ import { MockupItem } from '../../types';
 import { Icons } from '../../components/MockupIcons';
 
 export const foodItems: MockupItem[] = [
+  // --- BAKERY (New) ---
+  {
+    id: 'macaron_box',
+    label: 'Macaron Box',
+    description: 'Slider box for macarons.',
+    formatSpec: 'paper slider box packaging for macarons',
+    subjectNoun: 'macaron box',
+    icon: <Icons.MacaronBox />,
+    category: 'Bakery'
+  },
+  {
+    id: 'donut_box',
+    label: 'Donut Box',
+    description: 'Flat box for donuts.',
+    formatSpec: 'flat paperboard donut box packaging',
+    subjectNoun: 'donut box',
+    icon: <Icons.DonutBox />,
+    category: 'Bakery'
+  },
+  {
+    id: 'cake_box',
+    label: 'Cake Box',
+    description: 'Square window cake box.',
+    formatSpec: 'white square cardboard cake box with clear plastic window',
+    subjectNoun: 'cake box',
+    icon: <Icons.CakeBox />,
+    category: 'Bakery'
+  },
+  {
+    id: 'cupcake_wrapper',
+    label: 'Cupcake Wrapper',
+    description: 'Patterned cupcake liner.',
+    formatSpec: 'cupcake with a patterned paper liner wrapper',
+    subjectNoun: 'cupcake wrapper',
+    icon: <Icons.Cupcake />,
+    category: 'Bakery'
+  },
+  {
+    id: 'bread_bag',
+    label: 'Bread Bag',
+    description: 'Paper bread loaf bag.',
+    formatSpec: 'kraft paper bread loaf packaging bag with window',
+    subjectNoun: 'bread bag',
+    icon: <Icons.BreadBag />,
+    category: 'Bakery'
+  },
+  {
+    id: 'cookie_pouch',
+    label: 'Cookie Pouch',
+    description: 'Resealable cookie bag.',
+    formatSpec: 'resealable plastic cookie packaging pouch',
+    subjectNoun: 'cookie pouch',
+    icon: <Icons.CoffeeBag />, 
+    category: 'Bakery'
+  },
+
+  // --- KITCHEN (New) ---
+  {
+    id: 'chef_hat',
+    label: 'Chef Hat',
+    description: 'Professional chef toque.',
+    formatSpec: 'white fabric professional chef hat toque',
+    subjectNoun: 'chef hat',
+    icon: <Icons.ChefHat />,
+    category: 'Kitchen'
+  },
+  {
+    id: 'apron_kitchen',
+    label: 'Chef Apron',
+    description: 'Full bib kitchen apron.',
+    formatSpec: 'full bib fabric kitchen chef apron',
+    subjectNoun: 'apron',
+    icon: <Icons.Apron />, // Reusing generic apron
+    category: 'Kitchen'
+  },
+  {
+    id: 'oven_mitt',
+    label: 'Oven Mitt',
+    description: 'Quilted heat resistant mitt.',
+    formatSpec: 'quilted fabric heat resistant oven mitt',
+    subjectNoun: 'oven mitt',
+    icon: <Icons.OvenMitt />,
+    category: 'Kitchen'
+  },
+  {
+    id: 'cutting_board',
+    label: 'Cutting Board',
+    description: 'Wooden chopping board.',
+    formatSpec: 'wooden chopping cutting board',
+    subjectNoun: 'cutting board',
+    icon: <Icons.CuttingBoard />,
+    category: 'Kitchen'
+  },
+  {
+    id: 'kitchen_towel',
+    label: 'Tea Towel',
+    description: 'Printed cotton kitchen towel.',
+    formatSpec: 'folded cotton kitchen tea towel',
+    subjectNoun: 'tea towel',
+    icon: <Icons.SportsTowel />, // Reusing towel
+    category: 'Kitchen'
+  },
+
+  // --- DINING (New) ---
+  {
+    id: 'dinner_plate',
+    label: 'Dinner Plate',
+    description: 'Ceramic round dinner plate.',
+    formatSpec: 'white ceramic round dinner plate',
+    subjectNoun: 'dinner plate',
+    icon: <Icons.Plate />,
+    category: 'Dining'
+  },
+  {
+    id: 'cloth_napkin',
+    label: 'Cloth Napkin',
+    description: 'Folded linen dinner napkin.',
+    formatSpec: 'folded linen cloth dinner napkin',
+    subjectNoun: 'napkin',
+    icon: <Icons.Napkin />,
+    category: 'Dining'
+  },
+  {
+    id: 'placemat',
+    label: 'Placemat',
+    description: 'Rectangular table placemat.',
+    formatSpec: 'rectangular fabric table placemat',
+    subjectNoun: 'placemat',
+    icon: <Icons.Mousepad />, // Similar shape
+    category: 'Dining'
+  },
+  {
+    id: 'coaster_set',
+    label: 'Coaster Set',
+    description: 'Stack of drink coasters.',
+    formatSpec: 'stack of round drink coasters',
+    subjectNoun: 'coasters',
+    icon: <Icons.Coaster />,
+    category: 'Dining'
+  },
+
+  // --- PANTRY / CULINARY (Extended) ---
+  {
+    id: 'spice_jar',
+    label: 'Spice Jar',
+    description: 'Glass spice shaker jar.',
+    formatSpec: 'glass spice shaker jar with label',
+    subjectNoun: 'spice jar',
+    icon: <Icons.SpiceJar />,
+    category: 'Bottled'
+  },
+  {
+    id: 'honey_jar',
+    label: 'Honey Jar',
+    description: 'Hexagonal glass honey jar.',
+    formatSpec: 'hexagonal glass honey jar',
+    subjectNoun: 'honey jar',
+    icon: <Icons.HoneyJar />,
+    category: 'Bottled'
+  },
+  {
+    id: 'tea_tin',
+    label: 'Tea Tin',
+    description: 'Metal loose leaf tea tin.',
+    formatSpec: 'metal loose leaf tea tin container',
+    subjectNoun: 'tea tin',
+    icon: <Icons.TeaTin />,
+    category: 'Canned'
+  },
+  {
+    id: 'coffee_bag_bean',
+    label: 'Coffee Beans',
+    description: 'Gusseted coffee bean bag.',
+    formatSpec: 'foil gusseted coffee bean packaging bag with valve',
+    subjectNoun: 'coffee bag',
+    icon: <Icons.CoffeeBag />,
+    category: 'Packaging'
+  },
+
   // --- CANDY ---
   {
     id: 'lollipop',
@@ -206,24 +385,6 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'paper movie theater popcorn bucket',
     subjectNoun: 'popcorn bucket',
     icon: <Icons.Popcorn />,
-    category: 'Snacks'
-  },
-  {
-    id: 'macaron_box',
-    label: 'Macaron Box',
-    description: 'Slider box for macarons.',
-    formatSpec: 'paper slider box packaging for macarons',
-    subjectNoun: 'macaron box',
-    icon: <Icons.MacaronBox />,
-    category: 'Snacks'
-  },
-  {
-    id: 'donut_box',
-    label: 'Donut Box',
-    description: 'Flat box for donuts.',
-    formatSpec: 'flat paperboard donut box packaging',
-    subjectNoun: 'donut box',
-    icon: <Icons.DonutBox />,
     category: 'Snacks'
   },
   {

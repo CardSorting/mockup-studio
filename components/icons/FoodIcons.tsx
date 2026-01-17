@@ -137,5 +137,80 @@ export const FoodIcons = {
        <rect x="5" y="4" width="14" height="16" rx="1" strokeWidth={1.5} />
        <circle cx="12" cy="12" r="4" strokeWidth={1.5} opacity="0.3"/>
     </svg>
+  ),
+  CakeBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 12v-3" opacity="0.3"/>
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 10l3 2 3-2" opacity="0.3"/>
+    </svg>
+  ),
+  Cupcake: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 14l2 6H5l2-6" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4a3 3 0 00-3 3 3 3 0 00-3 3v2h12v-2a3 3 0 00-3-3 3 3 0 00-3-3z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 14v6M12 14v6M16 14v6" opacity="0.3"/>
+    </svg>
+  ),
+  BreadBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 7v12a2 2 0 002 2h8a2 2 0 002-2V7" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 7c0-2 1.5-4 4-4h4c2.5 0 4 2 4 4" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 11h12" opacity="0.3"/>
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 15h12" opacity="0.3"/>
+    </svg>
+  ),
+  ChefHat: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 16v4h12v-4" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 16c-2 0-3-2-3-4 0-4 3-8 9-8s9 4 9 8c0 2-1 4-3 4" />
+    </svg>
+  ),
+  OvenMitt: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 4v16h8c2.21 0 4-1.79 4-4V7a3 3 0 00-3-3H8z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 12H5a1 1 0 00-1 1v2a3 3 0 003 3h1" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v16" opacity="0.3"/>
+    </svg>
+  ),
+  CuttingBoard: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="5" y="4" width="14" height="16" rx="2" strokeWidth={1.5} />
+       <circle cx="12" cy="7" r="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 16h14" opacity="0.3"/>
+    </svg>
+  ),
+  SpiceJar: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 8h8v12H8z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 8V6a2 2 0 012-2h4a2 2 0 012 2v2" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 14h8" opacity="0.3"/>
+    </svg>
+  ),
+  HoneyJar: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 8l5-2 5 2v8l-5 2-5-2V8z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 8V6h6v2" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v2" />
+    </svg>
+  ),
+  Plate: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
+       <circle cx="12" cy="12" r="5" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  Napkin: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 5h14v14H5z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 5L5 19" />
+    </svg>
+  ),
+  TeaTin: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="6" y="7" width="12" height="13" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 7L8 3h8l2 4" />
+       <circle cx="12" cy="14" r="3" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
   )
 };
