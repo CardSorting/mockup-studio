@@ -797,16 +797,6 @@ function App() {
                       >
                         🎲 Surprise (3)
                       </Button>
-
-                      <Button 
-                        onClick={handleBulkGenerate} 
-                        variant="secondary"
-                        isLoading={(appState as AppState) === AppState.GENERATING}
-                        className="flex-1 h-12 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 border border-indigo-200 rounded-lg transition-all"
-                        title="Generate all mockups"
-                      >
-                        ⚡ Bulk (All)
-                      </Button>
                     </div>
                    )}
                 </div>
