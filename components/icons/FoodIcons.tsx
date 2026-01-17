@@ -212,5 +212,163 @@ export const FoodIcons = {
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 7L8 3h8l2 4" />
        <circle cx="12" cy="14" r="3" strokeWidth={1.5} opacity="0.3"/>
     </svg>
+  ),
+  FryingPan: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="10" cy="10" r="6" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 13l6 6" />
+    </svg>
+  ),
+  CookingPot: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 8h16v10a2 2 0 01-2 2H6a2 2 0 01-2-2V8z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 8l2-3h12l2 3" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 10h2M20 10h2" />
+    </svg>
+  ),
+  RollingPin: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="6" y="8" width="12" height="8" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 12h4M18 12h4" />
+    </svg>
+  ),
+  Knife: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 4l-9 2-7 8 2 2 8-7 6-5z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 14l2 2" opacity="0.3"/>
+    </svg>
+  ),
+  Bowl: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 10c0 5 3 9 8 9s8-4 8-9" />
+       <ellipse cx="12" cy="10" rx="8" ry="3" strokeWidth={1.5} />
+    </svg>
+  ),
+  Platter: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <ellipse cx="12" cy="12" rx="10" ry="5" strokeWidth={1.5} />
+       <ellipse cx="12" cy="12" rx="7" ry="3" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  WineGlass: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 5a4 4 0 018 0c0 4-2 6-4 6s-4-2-4-6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 11v8" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 19h8" />
+    </svg>
+  ),
+  TableTent: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4L4 20h16L12 4z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v16" opacity="0.3"/>
+    </svg>
+  ),
+  NoodleBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 10l2 12h8l2-12H6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 10L4 4h16l-2 6" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v6" opacity="0.3"/>
+    </svg>
+  ),
+  SushiTray: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="3" y="10" width="18" height="6" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 10l3-4h12l3 4" opacity="0.5"/>
+    </svg>
+  ),
+  PieBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="3" y="6" width="18" height="12" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 12h18" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6v6" />
+    </svg>
+  ),
+  TeaBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 6h12v12l-6 3-6-3V6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6V2" />
+       <rect x="10" y="2" width="4" height="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  PizzaBoxOpen: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 12h16v8H4z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 12l2-8h12l2 8" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v8" opacity="0.3"/>
+    </svg>
+  ),
+  SandwichWrap: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="3" y="6" width="18" height="12" rx="2" strokeWidth={1.5} transform="rotate(-10 12 12)" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2v20" opacity="0.3" transform="rotate(-10 12 12)" />
+    </svg>
+  ),
+  JuicePouch: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 5l1 15h10l1-15H6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M14 5l3-3" />
+       <circle cx="12" cy="14" r="3" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  YogurtCup: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 7l2 12h8l2-12H6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 7l-1-2h14l-1 2" />
+    </svg>
+  ),
+  EggCarton: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 12h20v6a2 2 0 01-2 2H4a2 2 0 01-2-2v-6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 12c0-3 2-6 5-6s5 3 5 6" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 12c0-3 2-6 5-6s5 3 5 6" />
+    </svg>
+  ),
+  FlourBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 6h12v14H6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 10h12" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 6l-1-2h14l-1 2" />
+    </svg>
+  ),
+  Sachet: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="6" y="4" width="12" height="16" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M18 7H6" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M18 17H6" />
+    </svg>
+  ),
+  EspressoCup: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 9h11v5a3 3 0 01-3 3H8a3 3 0 01-3-3V9z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 10h2a2 2 0 012 2v1a2 2 0 01-2 2h-2" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 18h14" />
+    </svg>
+  ),
+  BeerGlass: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 6l2 15h6l2-15H7z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 6c0-2 2-3 5-3s5 1 5 3" />
+    </svg>
+  ),
+  ShotGlass: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 6l2 14h8l2-14H6z" />
+       <ellipse cx="12" cy="6" rx="6" ry="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  TableRunner: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="2" width="16" height="20" rx="0" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 6h16" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 18h16" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2v20" opacity="0.3"/>
+    </svg>
+  ),
+  ButcherPaper: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 4l4 4-12 12-4-4 12-12z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 4c-2 2-2 5 0 7" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M18 6l2 2" />
+    </svg>
   )
 };

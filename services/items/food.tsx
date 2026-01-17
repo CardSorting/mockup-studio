@@ -58,6 +58,24 @@ export const foodItems: MockupItem[] = [
     icon: <Icons.CoffeeBag />, 
     category: 'Bakery'
   },
+  {
+    id: 'pie_box',
+    label: 'Pie Box',
+    description: 'Window pie packaging box.',
+    formatSpec: 'kraft cardboard pie box with window',
+    subjectNoun: 'pie box',
+    icon: <Icons.PieBox />,
+    category: 'Bakery'
+  },
+  {
+    id: 'flour_sack',
+    label: 'Flour Sack',
+    description: 'Paper flour/sugar sack.',
+    formatSpec: 'paper flour sack packaging with crimped top',
+    subjectNoun: 'flour sack',
+    icon: <Icons.FlourBag />,
+    category: 'Bakery'
+  },
 
   // --- KITCHEN (New) ---
   {
@@ -105,6 +123,51 @@ export const foodItems: MockupItem[] = [
     icon: <Icons.SportsTowel />, // Reusing towel
     category: 'Kitchen'
   },
+  {
+    id: 'frying_pan',
+    label: 'Frying Pan',
+    description: 'Cast iron skillet pan.',
+    formatSpec: 'cast iron skillet frying pan with branding on the handle',
+    subjectNoun: 'frying pan',
+    icon: <Icons.FryingPan />,
+    category: 'Kitchen'
+  },
+  {
+    id: 'cooking_pot',
+    label: 'Cooking Pot',
+    description: 'Stainless steel stock pot.',
+    formatSpec: 'stainless steel cooking stock pot',
+    subjectNoun: 'cooking pot',
+    icon: <Icons.CookingPot />,
+    category: 'Kitchen'
+  },
+  {
+    id: 'rolling_pin',
+    label: 'Rolling Pin',
+    description: 'Wooden baking rolling pin.',
+    formatSpec: 'wooden baking rolling pin',
+    subjectNoun: 'rolling pin',
+    icon: <Icons.RollingPin />,
+    category: 'Kitchen'
+  },
+  {
+    id: 'chef_knife',
+    label: 'Chef Knife',
+    description: 'Professional chef knife.',
+    formatSpec: 'professional chef knife with laser etched blade',
+    subjectNoun: 'chef knife',
+    icon: <Icons.Knife />,
+    category: 'Kitchen'
+  },
+  {
+    id: 'butcher_paper',
+    label: 'Butcher Paper',
+    description: 'Roll of butcher paper.',
+    formatSpec: 'roll of pink butcher paper',
+    subjectNoun: 'butcher paper',
+    icon: <Icons.ButcherPaper />,
+    category: 'Kitchen'
+  },
 
   // --- DINING (New) ---
   {
@@ -143,6 +206,60 @@ export const foodItems: MockupItem[] = [
     icon: <Icons.Coaster />,
     category: 'Dining'
   },
+  {
+    id: 'ramen_bowl',
+    label: 'Ramen Bowl',
+    description: 'Ceramic noodle bowl.',
+    formatSpec: 'ceramic ramen noodle bowl',
+    subjectNoun: 'ramen bowl',
+    icon: <Icons.Bowl />,
+    category: 'Dining'
+  },
+  {
+    id: 'serving_platter',
+    label: 'Serving Platter',
+    description: 'Oval ceramic serving platter.',
+    formatSpec: 'white oval ceramic serving platter',
+    subjectNoun: 'serving platter',
+    icon: <Icons.Platter />,
+    category: 'Dining'
+  },
+  {
+    id: 'wine_glass',
+    label: 'Wine Glass',
+    description: 'Stemmed wine glass.',
+    formatSpec: 'elegant stemmed wine glass',
+    subjectNoun: 'wine glass',
+    icon: <Icons.WineGlass />,
+    category: 'Dining'
+  },
+  {
+    id: 'table_tent',
+    label: 'Table Tent',
+    description: 'Paper table menu tent.',
+    formatSpec: 'paper restaurant table tent menu',
+    subjectNoun: 'table tent',
+    icon: <Icons.TableTent />,
+    category: 'Dining'
+  },
+  {
+    id: 'table_runner',
+    label: 'Table Runner',
+    description: 'Fabric table runner.',
+    formatSpec: 'fabric table runner draped on a table',
+    subjectNoun: 'table runner',
+    icon: <Icons.TableRunner />,
+    category: 'Dining'
+  },
+  {
+    id: 'espresso_cup',
+    label: 'Espresso Cup',
+    description: 'Small espresso cup.',
+    formatSpec: 'small ceramic espresso cup on saucer',
+    subjectNoun: 'espresso cup',
+    icon: <Icons.EspressoCup />,
+    category: 'Dining'
+  },
 
   // --- PANTRY / CULINARY (Extended) ---
   {
@@ -179,6 +296,24 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'foil gusseted coffee bean packaging bag with valve',
     subjectNoun: 'coffee bag',
     icon: <Icons.CoffeeBag />,
+    category: 'Packaging'
+  },
+  {
+    id: 'egg_carton',
+    label: 'Egg Carton',
+    description: 'Pulp egg carton label.',
+    formatSpec: 'fiber pulp egg carton with top label',
+    subjectNoun: 'egg carton',
+    icon: <Icons.EggCarton />,
+    category: 'Packaging'
+  },
+  {
+    id: 'sachet_packet',
+    label: 'Sachet',
+    description: 'Small condiment packet.',
+    formatSpec: 'small tearing condiment sachet packet',
+    subjectNoun: 'sachet',
+    icon: <Icons.Sachet />,
     category: 'Packaging'
   },
 
@@ -291,6 +426,15 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'retail cardboard box for ice cream bars',
     subjectNoun: 'popsicle box',
     icon: <Icons.Box />,
+    category: 'Freezer'
+  },
+  {
+    id: 'yogurt_cup',
+    label: 'Yogurt Cup',
+    description: 'Plastic yogurt cup.',
+    formatSpec: 'plastic yogurt cup with foil lid',
+    subjectNoun: 'yogurt cup',
+    icon: <Icons.YogurtCup />,
     category: 'Freezer'
   },
 
@@ -412,6 +556,42 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'paper takeout food box container',
     subjectNoun: 'takeout box',
     icon: <Icons.TakeoutBox />,
+    category: 'Snacks'
+  },
+  {
+    id: 'noodle_box',
+    label: 'Noodle Box',
+    description: 'Paper takeout noodle pail.',
+    formatSpec: 'paper takeout noodle pail box',
+    subjectNoun: 'noodle box',
+    icon: <Icons.NoodleBox />,
+    category: 'Snacks'
+  },
+  {
+    id: 'sushi_tray',
+    label: 'Sushi Tray',
+    description: 'Plastic sushi takeout tray.',
+    formatSpec: 'plastic sushi takeout tray with clear lid',
+    subjectNoun: 'sushi tray',
+    icon: <Icons.SushiTray />,
+    category: 'Snacks'
+  },
+  {
+    id: 'pizza_box_open',
+    label: 'Pizza Box (Open)',
+    description: 'Open pizza box showing lid branding.',
+    formatSpec: 'open cardboard pizza box showing the inner lid branding and grease resistant liner',
+    subjectNoun: 'pizza box',
+    icon: <Icons.PizzaBoxOpen />,
+    category: 'Snacks'
+  },
+  {
+    id: 'sandwich_wrap',
+    label: 'Deli Wrap',
+    description: 'Deli sandwich paper wrap.',
+    formatSpec: 'deli sandwich wrapped in printed greaseproof paper',
+    subjectNoun: 'sandwich wrap',
+    icon: <Icons.SandwichWrap />,
     category: 'Snacks'
   },
 
@@ -569,6 +749,42 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'amber glass beer bottle with condensation',
     subjectNoun: 'beer bottle',
     icon: <Icons.Beer />,
+    category: 'Drinks'
+  },
+  {
+    id: 'tea_bag',
+    label: 'Tea Bag',
+    description: 'Individual tea bag tag.',
+    formatSpec: 'tea bag with paper tag',
+    subjectNoun: 'tea bag tag',
+    icon: <Icons.TeaBag />,
+    category: 'Drinks'
+  },
+  {
+    id: 'juice_pouch',
+    label: 'Juice Pouch',
+    description: 'Foil drink pouch.',
+    formatSpec: 'silver foil drink pouch with straw',
+    subjectNoun: 'juice pouch',
+    icon: <Icons.JuicePouch />,
+    category: 'Drinks'
+  },
+  {
+    id: 'beer_glass',
+    label: 'Pint Glass',
+    description: 'Standard beer pint glass.',
+    formatSpec: 'pint glass with foamy beer',
+    subjectNoun: 'pint glass',
+    icon: <Icons.BeerGlass />,
+    category: 'Drinks'
+  },
+  {
+    id: 'shot_glass',
+    label: 'Shot Glass',
+    description: 'Small glass shot glass.',
+    formatSpec: 'clear glass shot glass',
+    subjectNoun: 'shot glass',
+    icon: <Icons.ShotGlass />,
     category: 'Drinks'
   }
 ];
