@@ -39,7 +39,7 @@ function App() {
   const presetCategories: (PresetCategory | 'All')[] = ['All', 'Studio', 'Lifestyle', 'Nature', 'Urban', 'Vintage'];
   const productCategories: (MockupCategory | 'All')[] = [
     'All', 
-    'Vehicles',
+    'Vehicles', 'Electronics',
     'Bakery', 'Kitchen', 'Dining', // New Culinary
     'Candy', 'Snacks', 'Drinks', 'Bottled', 'Canned', 'Freezer', // Food Breakdown
     'Stickers', 'Packaging', 'Medical', 'Signs', 'Print', 'Apparel', 'Accessories', 'Home', 'Media', 'Toys', 'Sports', 'Jewelry', 'Acrylic'
@@ -56,6 +56,11 @@ function App() {
       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 12h14l-2.5-5h-9L5 12z" />
          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 12h16v4a1 1 0 01-1 1H5a1 1 0 01-1-1v-4z" />
+      </svg>
+    ),
+    Electronics: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
       </svg>
     ),
     Bakery: (
