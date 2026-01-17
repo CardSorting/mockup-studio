@@ -20,6 +20,13 @@ export const TechIcons = {
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 17l20 0" />
     </svg>
   ),
+  GamingLaptop: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="3" y="5" width="18" height="11" rx="1" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 19h20l-2-3H4z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 19l1 1h2l1-1" />
+    </svg>
+  ),
   Monitor: () => (
     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
       <rect x="2" y="3" width="20" height="14" rx="1" strokeWidth={1.5} />
@@ -67,6 +74,45 @@ export const TechIcons = {
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 6h12" />
     </svg>
   ),
+  RetroConsole: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="2" y="8" width="20" height="8" rx="1" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 12h6" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M18 12h2" />
+      <rect x="12" y="10" width="4" height="4" strokeWidth={1.5} />
+    </svg>
+  ),
+  GamingPC: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="6" y="2" width="12" height="20" rx="1" strokeWidth={1.5} />
+      <rect x="9" y="5" width="6" height="10" strokeWidth={1.5} />
+      <circle cx="12" cy="18" r="1" strokeWidth={1.5} />
+    </svg>
+  ),
+  RetroHandheld: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="7" y="2" width="10" height="20" rx="2" strokeWidth={1.5} />
+      <rect x="9" y="4" width="6" height="6" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 14h2M10 13v2" />
+      <circle cx="14" cy="14" r="0.5" fill="currentColor" />
+      <circle cx="15" cy="13" r="0.5" fill="currentColor" />
+    </svg>
+  ),
+  ModernHandheld: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="2" y="6" width="20" height="12" rx="2" strokeWidth={1.5} />
+      <rect x="6" y="7" width="12" height="10" rx="1" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 12h.01" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 12h.01" />
+    </svg>
+  ),
+  ArcadeCabinet: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 21V9l2-5h8l2 5v12H6z" />
+      <rect x="8" y="7" width="8" height="6" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 15h12l-2 6H8l-2-6z" />
+    </svg>
+  ),
   Controller: () => (
     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 10l-1 2h2l-1-2z" />
@@ -110,6 +156,38 @@ export const TechIcons = {
       <rect x="6" y="4" width="12" height="16" rx="2" strokeWidth={1.5} />
       <rect x="10" y="20" width="4" height="2" strokeWidth={1.5} />
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 8h12" />
+    </svg>
+  ),
+  GPU: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="2" y="6" width="20" height="10" rx="1" strokeWidth={1.5} />
+      <circle cx="7" cy="11" r="3" strokeWidth={1.5} />
+      <circle cx="17" cy="11" r="3" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 16h20" opacity="0.3" />
+    </svg>
+  ),
+  Joystick: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 13V5" />
+      <circle cx="12" cy="5" r="2" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 15h14l-2 6H7l-2-6z" />
+      <circle cx="8" cy="18" r="1" fill="currentColor" opacity="0.5"/>
+      <circle cx="16" cy="18" r="1" fill="currentColor" opacity="0.5"/>
+    </svg>
+  ),
+  StreamDeck: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 16l2-10h14l2 10H3z" />
+      <rect x="6" y="9" width="3" height="3" rx="0.5" strokeWidth={1.5} />
+      <rect x="10.5" y="9" width="3" height="3" rx="0.5" strokeWidth={1.5} />
+      <rect x="15" y="9" width="3" height="3" rx="0.5" strokeWidth={1.5} />
+    </svg>
+  ),
+  CRT: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="3" y="4" width="18" height="14" rx="2" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 7h12v8H6z" opacity="0.3"/>
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 18h2v2h-2z" />
     </svg>
   )
 };

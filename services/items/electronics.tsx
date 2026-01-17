@@ -3,13 +3,41 @@ import { MockupItem } from '../../types';
 import { Icons } from '../../components/MockupIcons';
 
 export const electronicsItems: MockupItem[] = [
+  // --- COMPUTERS ---
   {
-    id: 'smartphone_screen',
-    label: 'Smartphone',
-    description: 'High-end bezel-less smartphone.',
-    formatSpec: 'high-end bezel-less smartphone screen displaying the design',
-    subjectNoun: 'smartphone',
-    icon: <Icons.Smartphone />,
+    id: 'gaming_pc_tower',
+    label: 'Gaming PC Tower',
+    description: 'High-end PC case with glass panel.',
+    formatSpec: 'side view of a high-end gaming PC tower case with tempered glass side panel showing internal RGB components',
+    subjectNoun: 'gaming PC',
+    icon: <Icons.GamingPC />,
+    category: 'Electronics'
+  },
+  {
+    id: 'gaming_laptop_lid',
+    label: 'Gaming Laptop',
+    description: 'Closed high-performance laptop.',
+    formatSpec: 'closed lid of a high-performance gaming laptop with glowing accents',
+    subjectNoun: 'gaming laptop',
+    icon: <Icons.GamingLaptop />,
+    category: 'Electronics'
+  },
+  {
+    id: 'monitor_screen',
+    label: 'Gaming Monitor',
+    description: 'Ultrawide gaming monitor.',
+    formatSpec: 'curved ultrawide gaming monitor display',
+    subjectNoun: 'gaming monitor',
+    icon: <Icons.Monitor />,
+    category: 'Electronics'
+  },
+  {
+    id: 'laptop_screen',
+    label: 'Laptop Screen',
+    description: 'Modern aluminum laptop screen.',
+    formatSpec: 'modern aluminum laptop screen displaying the design',
+    subjectNoun: 'laptop',
+    icon: <Icons.Laptop />,
     category: 'Electronics'
   },
   {
@@ -21,22 +49,134 @@ export const electronicsItems: MockupItem[] = [
     icon: <Icons.Tablet />,
     category: 'Electronics'
   },
+  
+  // --- CONSOLES & GAMING ---
   {
-    id: 'laptop_screen',
-    label: 'Laptop',
-    description: 'Modern aluminum laptop screen.',
-    formatSpec: 'modern aluminum laptop screen displaying the design',
-    subjectNoun: 'laptop',
-    icon: <Icons.Laptop />,
+    id: 'ps5_side',
+    label: 'Modern Console',
+    description: 'Sleek white vertical console.',
+    formatSpec: 'side panel of a sleek modern white gaming console standing vertically',
+    subjectNoun: 'gaming console',
+    icon: <Icons.Console />,
     category: 'Electronics'
   },
   {
-    id: 'monitor_screen',
-    label: 'Desktop Monitor',
-    description: 'Widescreen desktop monitor.',
-    formatSpec: 'widescreen desktop monitor display',
-    subjectNoun: 'monitor',
-    icon: <Icons.Monitor />,
+    id: 'xbox_series',
+    label: 'Box Console',
+    description: 'Monolithic black rectangular console.',
+    formatSpec: 'matte black rectangular tower gaming console',
+    subjectNoun: 'console',
+    icon: <Icons.GamingPC />, // Similar shape
+    category: 'Electronics'
+  },
+  {
+    id: 'retro_console',
+    label: 'Retro Console',
+    description: 'Classic 8-bit grey console.',
+    formatSpec: 'classic boxy grey 8-bit home video game console',
+    subjectNoun: 'retro console',
+    icon: <Icons.RetroConsole />,
+    category: 'Electronics'
+  },
+  {
+    id: 'retro_handheld',
+    label: 'Retro Handheld',
+    description: 'Vertical grey handheld game boy style.',
+    formatSpec: 'classic vertical grey handheld gaming device',
+    subjectNoun: 'retro handheld',
+    icon: <Icons.RetroHandheld />,
+    category: 'Electronics'
+  },
+  {
+    id: 'modern_handheld',
+    label: 'Modern Handheld',
+    description: 'Wide pro handheld gaming PC.',
+    formatSpec: 'modern wide handheld gaming PC console with thumbsticks',
+    subjectNoun: 'handheld console',
+    icon: <Icons.ModernHandheld />,
+    category: 'Electronics'
+  },
+  {
+    id: 'arcade_cabinet',
+    label: 'Arcade Cabinet',
+    description: 'Retro standing arcade machine.',
+    formatSpec: 'side panel art of a retro standing arcade cabinet machine',
+    subjectNoun: 'arcade cabinet',
+    icon: <Icons.ArcadeCabinet />,
+    category: 'Electronics'
+  },
+  {
+    id: 'game_controller',
+    label: 'Pro Controller',
+    description: 'Wireless gaming controller.',
+    formatSpec: 'front faceplate of a modern wireless gaming controller',
+    subjectNoun: 'controller',
+    icon: <Icons.Controller />,
+    category: 'Electronics'
+  },
+  {
+    id: 'fight_stick',
+    label: 'Arcade Stick',
+    description: 'Tournament arcade fight stick.',
+    formatSpec: 'top panel of a professional arcade fighting game stick controller',
+    subjectNoun: 'fight stick',
+    icon: <Icons.Joystick />,
+    category: 'Electronics'
+  },
+  {
+    id: 'crt_monitor',
+    label: 'CRT TV',
+    description: 'Retro CRT gaming television.',
+    formatSpec: 'screen of a vintage CRT gaming television set',
+    subjectNoun: 'CRT TV',
+    icon: <Icons.CRT />,
+    category: 'Electronics'
+  },
+
+  // --- PERIPHERALS & TECH ---
+  {
+    id: 'smartphone_screen',
+    label: 'Smartphone',
+    description: 'High-end bezel-less smartphone.',
+    formatSpec: 'high-end bezel-less smartphone screen displaying the design',
+    subjectNoun: 'smartphone',
+    icon: <Icons.Smartphone />,
+    category: 'Electronics'
+  },
+  {
+    id: 'mechanical_keyboard',
+    label: 'Mech Keyboard',
+    description: 'Custom mechanical keyboard.',
+    formatSpec: 'top view of a custom mechanical keyboard with RGB backlighting',
+    subjectNoun: 'mechanical keyboard',
+    icon: <Icons.Keyboard />,
+    category: 'Electronics'
+  },
+  {
+    id: 'gaming_mouse',
+    label: 'Gaming Mouse',
+    description: 'RGB gaming mouse.',
+    formatSpec: 'top shell of an ergonomic RGB wireless gaming mouse',
+    subjectNoun: 'gaming mouse',
+    icon: <Icons.Mouse />,
+    category: 'Electronics'
+  },
+  {
+    id: 'stream_deck',
+    label: 'Macro Pad',
+    description: 'Customizable stream controller.',
+    formatSpec: 'customizable macro keypad stream controller',
+    subjectNoun: 'macro pad',
+    icon: <Icons.StreamDeck />,
+    category: 'Electronics'
+  },
+  {
+    id: 'gpu_backplate',
+    label: 'Graphics Card',
+    description: 'High-end GPU backplate.',
+    formatSpec: 'backplate of a high-end gaming graphics card',
+    subjectNoun: 'graphics card',
+    icon: <Icons.GPU />,
     category: 'Electronics'
   },
   {
@@ -76,48 +216,12 @@ export const electronicsItems: MockupItem[] = [
     category: 'Electronics'
   },
   {
-    id: 'game_console',
-    label: 'Game Console',
-    description: 'Next-gen gaming console panel.',
-    formatSpec: 'side panel of a next-generation white gaming console',
-    subjectNoun: 'gaming console',
-    icon: <Icons.Console />,
-    category: 'Electronics'
-  },
-  {
-    id: 'game_controller',
-    label: 'Controller',
-    description: 'Wireless gaming controller faceplate.',
-    formatSpec: 'front faceplate of a wireless gaming controller',
-    subjectNoun: 'controller',
-    icon: <Icons.Controller />,
-    category: 'Electronics'
-  },
-  {
     id: 'smart_speaker',
     label: 'Smart Speaker',
     description: 'Fabric mesh smart speaker.',
     formatSpec: 'fabric mesh cover of a cylindrical smart home speaker',
     subjectNoun: 'smart speaker',
     icon: <Icons.SmartSpeaker />,
-    category: 'Electronics'
-  },
-  {
-    id: 'mechanical_keyboard',
-    label: 'Keyboard',
-    description: 'Custom mechanical keyboard keycaps.',
-    formatSpec: 'custom keycaps on a high-end mechanical keyboard',
-    subjectNoun: 'mechanical keyboard',
-    icon: <Icons.Keyboard />,
-    category: 'Electronics'
-  },
-  {
-    id: 'gaming_mouse',
-    label: 'Gaming Mouse',
-    description: 'Ergonomic gaming mouse.',
-    formatSpec: 'top shell of an ergonomic wireless gaming mouse',
-    subjectNoun: 'gaming mouse',
-    icon: <Icons.Mouse />,
     category: 'Electronics'
   },
   {
@@ -131,9 +235,9 @@ export const electronicsItems: MockupItem[] = [
   },
   {
     id: 'wifi_router',
-    label: 'Mesh Router',
-    description: 'Modern mesh Wi-Fi router.',
-    formatSpec: 'modern mesh wi-fi router node',
+    label: 'Gaming Router',
+    description: 'High-performance Wi-Fi router.',
+    formatSpec: 'futuristic high-performance gaming wi-fi router',
     subjectNoun: 'router',
     icon: <Icons.Router />,
     category: 'Electronics'
