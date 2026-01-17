@@ -148,15 +148,6 @@ export const printItems: MockupItem[] = [
     category: 'Print'
   },
   {
-    id: 'sticker',
-    label: 'Sticker',
-    description: 'Die-cut vinyl sticker decal.',
-    formatSpec: 'die-cut vinyl sticker',
-    subjectNoun: 'vinyl sticker',
-    icon: <Icons.Sticker />,
-    category: 'Print'
-  },
-  {
     id: 'flag',
     label: 'Flag',
     description: 'Polyester fabric wall flag with grommets.',

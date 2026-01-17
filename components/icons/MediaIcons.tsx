@@ -17,6 +17,13 @@ export const MediaIcons = {
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 20l-3-3" opacity="0.5"/>
     </svg>
   ),
+  VinylLabel: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="12" r="10" strokeWidth={1.5} opacity="0.2" />
+       <circle cx="12" cy="12" r="5" strokeWidth={1.5} />
+       <circle cx="12" cy="12" r="1" fill="currentColor" />
+    </svg>
+  ),
   VHS: () => (
     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
       <rect x="3" y="5" width="18" height="14" rx="1" strokeWidth={1.5} />
@@ -38,6 +45,13 @@ export const MediaIcons = {
        <rect x="4" y="4" width="16" height="16" rx="1" strokeWidth={1.5} />
        <circle cx="12" cy="12" r="3" strokeWidth={1.5} opacity="0.3" />
        <path d="M4 6h1" strokeWidth={1.5} />
+    </svg>
+  ),
+  Digipak: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="2" y="5" width="20" height="14" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 5v14" />
+       <circle cx="16" cy="12" r="3" strokeWidth={1.5} opacity="0.3" />
     </svg>
   ),
   SprayPaint: () => (
@@ -67,6 +81,21 @@ export const MediaIcons = {
        <circle cx="8" cy="12" r="2" strokeWidth={1.5} opacity="0.5" />
        <circle cx="16" cy="12" r="2" strokeWidth={1.5} opacity="0.5" />
        <path d="M12 6v12" strokeWidth={1.5} />
+    </svg>
+  ),
+  Clapperboard: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 10h16v10H4z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 10l2-6 16 4-2 2" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 4l-1 6" />
+    </svg>
+  ),
+  MicFlag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="6" y="6" width="12" height="10" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6V3" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 16v6" />
+       <circle cx="12" cy="3" r="2" strokeWidth={1.5} />
     </svg>
   )
 };

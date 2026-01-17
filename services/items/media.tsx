@@ -31,12 +31,48 @@ export const mediaItems: MockupItem[] = [
     category: 'Media'
   },
   {
+    id: 'cd_digipak',
+    label: 'Digipak',
+    description: 'Cardboard gatefold CD case.',
+    formatSpec: 'cardboard gatefold CD digipak case',
+    subjectNoun: 'digipak case',
+    icon: <Icons.Digipak />,
+    category: 'Media'
+  },
+  {
     id: 'vinyl_record',
     label: 'Vinyl Record',
     description: '12-inch vinyl record LP sleeve.',
     formatSpec: '12-inch vinyl record LP sleeve',
     subjectNoun: 'vinyl record',
     icon: <Icons.Vinyl />,
+    category: 'Media'
+  },
+  {
+    id: 'vinyl_label',
+    label: 'Vinyl Label',
+    description: 'Center label of a vinyl record.',
+    formatSpec: 'close up of a 12-inch vinyl record center label',
+    subjectNoun: 'vinyl record label',
+    icon: <Icons.VinylLabel />,
+    category: 'Media'
+  },
+  {
+    id: 'clapperboard',
+    label: 'Clapperboard',
+    description: 'Film production clapperboard.',
+    formatSpec: 'classic film production clapperboard slate',
+    subjectNoun: 'clapperboard',
+    icon: <Icons.Clapperboard />,
+    category: 'Media'
+  },
+  {
+    id: 'mic_flag',
+    label: 'Mic Flag',
+    description: 'Square microphone brand flag.',
+    formatSpec: 'square interview microphone flag branding',
+    subjectNoun: 'microphone flag',
+    icon: <Icons.MicFlag />,
     category: 'Media'
   },
   {
