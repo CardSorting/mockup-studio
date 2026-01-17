@@ -128,5 +128,70 @@ export const MedicalIcons = {
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 10h12" opacity="0.3" />
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 14h12" opacity="0.3" />
     </svg>
+  ),
+  PrescriptionPad: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="6" y="4" width="12" height="16" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 8h12" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12h6" opacity="0.3" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 15h6" opacity="0.3" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M14 18h1" opacity="0.3" />
+    </svg>
+  ),
+  MedicalFolder: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 19V6a2 2 0 012-2h4l2 2h4a2 2 0 012 2v11a2 2 0 01-2 2H7a2 2 0 01-2-2z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 12v4M10 14h4" />
+    </svg>
+  ),
+  BiohazardBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 6h12l1 14H5L6 6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 3v3m6-3v3" />
+       <circle cx="12" cy="13" r="3" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 10v3" />
+    </svg>
+  ),
+  LabCoat: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 4h12v16H6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v16" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 8l6 3 6-3" />
+    </svg>
+  ),
+  HospitalID: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="5" y="4" width="14" height="10" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2v2" />
+       <circle cx="9" cy="9" r="2" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 8h3M13 10h3" opacity="0.5" />
+    </svg>
+  ),
+  BloodBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 6c0-2 2-3 5-3s5 1 5 3v10c0 3-2 5-5 5s-5-2-5-5V6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 10h10" opacity="0.3" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 16v5M10 21h4" />
+    </svg>
+  ),
+  ThermometerBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="9" width="16" height="6" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 12h12" opacity="0.3" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 9v6" />
+    </svg>
+  ),
+  GloveBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="3" y="6" width="18" height="12" rx="2" strokeWidth={1.5} />
+       <ellipse cx="12" cy="12" rx="6" ry="3" strokeWidth={1.5} />
+    </svg>
+  ),
+  FaceShield: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 8h16" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 8c0-2 2-3 8-3s8 1 8 3" />
+    </svg>
   )
 };

@@ -94,12 +94,30 @@ export const medicalItems: MockupItem[] = [
     category: 'Medical'
   },
   {
+    id: 'lab_coat',
+    label: 'Lab Coat',
+    description: 'White medical lab coat.',
+    formatSpec: 'white medical lab coat uniform hanging',
+    subjectNoun: 'lab coat',
+    icon: <Icons.LabCoat />,
+    category: 'Medical'
+  },
+  {
     id: 'patient_wristband',
     label: 'Wristband',
     description: 'Hospital patient identification band.',
     formatSpec: 'plastic hospital patient ID wristband',
     subjectNoun: 'wristband',
     icon: <Icons.Wristband />,
+    category: 'Medical'
+  },
+  {
+    id: 'hospital_id',
+    label: 'Hospital ID',
+    description: 'Staff identification badge.',
+    formatSpec: 'plastic hospital staff ID card badge',
+    subjectNoun: 'ID card',
+    icon: <Icons.HospitalID />,
     category: 'Medical'
   },
   {
@@ -139,6 +157,15 @@ export const medicalItems: MockupItem[] = [
     category: 'Medical'
   },
   {
+    id: 'blood_bag',
+    label: 'Blood Bag',
+    description: 'Medical blood transfusion bag.',
+    formatSpec: 'medical blood transfusion bag',
+    subjectNoun: 'blood bag',
+    icon: <Icons.BloodBag />,
+    category: 'Medical'
+  },
+  {
     id: 'syringe_box',
     label: 'Syringe Box',
     description: 'Retail box for syringes.',
@@ -157,6 +184,15 @@ export const medicalItems: MockupItem[] = [
     category: 'Medical'
   },
   {
+    id: 'glove_box',
+    label: 'Glove Box',
+    description: 'Box of disposable exam gloves.',
+    formatSpec: 'cardboard dispenser box for disposable medical exam gloves',
+    subjectNoun: 'glove box',
+    icon: <Icons.GloveBox />,
+    category: 'Medical'
+  },
+  {
     id: 'medical_mask_box',
     label: 'Mask Box',
     description: 'Box of surgical masks.',
@@ -172,6 +208,51 @@ export const medicalItems: MockupItem[] = [
     formatSpec: 'blue pleated surgical face mask',
     subjectNoun: 'face mask',
     icon: <Icons.MaskItem />,
+    category: 'Medical'
+  },
+  {
+    id: 'face_shield',
+    label: 'Face Shield',
+    description: 'Transparent protective face shield.',
+    formatSpec: 'transparent medical protective face shield',
+    subjectNoun: 'face shield',
+    icon: <Icons.FaceShield />,
+    category: 'Medical'
+  },
+  {
+    id: 'prescription_pad',
+    label: 'Rx Pad',
+    description: 'Doctor\'s prescription notepad.',
+    formatSpec: 'medical doctor\'s Rx prescription notepad',
+    subjectNoun: 'prescription pad',
+    icon: <Icons.PrescriptionPad />,
+    category: 'Medical'
+  },
+  {
+    id: 'medical_folder',
+    label: 'Medical Chart',
+    description: 'Manila medical file folder.',
+    formatSpec: 'manila medical file folder chart',
+    subjectNoun: 'medical folder',
+    icon: <Icons.MedicalFolder />,
+    category: 'Medical'
+  },
+  {
+    id: 'biohazard_bag',
+    label: 'Biohazard Bag',
+    description: 'Red medical waste bag.',
+    formatSpec: 'red plastic biohazard medical waste bag',
+    subjectNoun: 'biohazard bag',
+    icon: <Icons.BiohazardBag />,
+    category: 'Medical'
+  },
+  {
+    id: 'thermometer_box',
+    label: 'Thermometer',
+    description: 'Digital thermometer packaging.',
+    formatSpec: 'retail packaging box for digital thermometer',
+    subjectNoun: 'thermometer box',
+    icon: <Icons.ThermometerBox />,
     category: 'Medical'
   }
 ];
