@@ -10,6 +10,7 @@ import { toysItems } from './items/toys';
 import { sportsItems } from './items/sports';
 import { jewelryItems } from './items/jewelry';
 import { acrylicItems } from './items/acrylic';
+import { foodItems } from './items/food';
 
 export const MOCKUP_ITEMS: MockupItem[] = [
   ...packagingItems,
@@ -22,5 +23,6 @@ export const MOCKUP_ITEMS: MockupItem[] = [
   ...toysItems,
   ...sportsItems,
   ...jewelryItems,
-  ...acrylicItems
+  ...acrylicItems,
+  ...foodItems
 ];

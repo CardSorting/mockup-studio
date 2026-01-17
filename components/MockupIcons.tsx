@@ -9,6 +9,7 @@ import { ToyIcons } from './icons/ToyIcons';
 import { SportsIcons } from './icons/SportsIcons';
 import { JewelryIcons } from './icons/JewelryIcons';
 import { AcrylicIcons } from './icons/AcrylicIcons';
+import { FoodIcons } from './icons/FoodIcons';
 
 export const Icons = {
   ...ApparelIcons,
@@ -20,5 +21,6 @@ export const Icons = {
   ...ToyIcons,
   ...SportsIcons,
   ...JewelryIcons,
-  ...AcrylicIcons
+  ...AcrylicIcons,
+  ...FoodIcons
 };
