@@ -40,7 +40,7 @@ function App() {
   const productCategories: (MockupCategory | 'All')[] = [
     'All', 
     'Vehicles', 'Electronics', 'Anime',
-    'Home', 'Bedroom', 'Bathroom', // Updated order
+    'Home', 'Bedroom', 'Bathroom', 'Pets', // Added Pets here
     'Bakery', 'Kitchen', 'Dining', 
     'Candy', 'Snacks', 'Drinks', 'Bottled', 'Canned', 'Freezer', 
     'Stickers', 'Packaging', 'Medical', 'Signs', 'Print', 'Apparel', 'Accessories', 'Media', 'Toys', 'Sports', 'Jewelry', 'Acrylic'
@@ -80,6 +80,12 @@ function App() {
     Bedroom: (
       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M21 19a2 2 0 01-2 2H5a2 2 0 01-2-2M16 5h2a2 2 0 012 2v12a2 2 0 01-2 2m-2-16a2 2 0 00-2 2v12a2 2 0 002 2m-6 0h6v-3a1 1 0 00-1-1h-4a1 1 0 00-1 1v3zm-4 0h6v-3a1 1 0 00-1-1H7a1 1 0 00-1 1v3z" />
+      </svg>
+    ),
+    Pets: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" opacity="0.1" />
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 10a1 1 0 11-2 0 1 1 0 012 0zm6 0a1 1 0 11-2 0 1 1 0 012 0zm-3 4a3 3 0 00-3-3m6 3a3 3 0 01-3-3" />
       </svg>
     ),
     Bakery: (

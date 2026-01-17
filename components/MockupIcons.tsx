@@ -18,6 +18,7 @@ import { TechIcons } from './icons/TechIcons';
 import { AnimeIcons } from './icons/AnimeIcons';
 import { BathroomIcons } from './icons/BathroomIcons';
 import { BedroomIcons } from './icons/BedroomIcons';
+import { PetIcons } from './icons/PetIcons';
 
 export const Icons = {
   ...ApparelIcons,
@@ -38,5 +39,6 @@ export const Icons = {
   ...TechIcons,
   ...AnimeIcons,
   ...BathroomIcons,
-  ...BedroomIcons
+  ...BedroomIcons,
+  ...PetIcons
 };
