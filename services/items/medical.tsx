@@ -175,6 +175,15 @@ export const medicalItems: MockupItem[] = [
     category: 'Medical'
   },
   {
+    id: 'syringe_item',
+    label: 'Syringe',
+    description: 'Disposable plastic syringe.',
+    formatSpec: 'disposable plastic medical syringe',
+    subjectNoun: 'medical syringe',
+    icon: <Icons.SyringeItem />,
+    category: 'Medical'
+  },
+  {
     id: 'bandage_box',
     label: 'Bandage Box',
     description: 'Box of adhesive bandages.',
@@ -208,6 +217,15 @@ export const medicalItems: MockupItem[] = [
     formatSpec: 'blue pleated surgical face mask',
     subjectNoun: 'face mask',
     icon: <Icons.MaskItem />,
+    category: 'Medical'
+  },
+  {
+    id: 'n95_mask',
+    label: 'N95 Respirator',
+    description: 'N95 protective face mask.',
+    formatSpec: 'white N95 respirator face mask',
+    subjectNoun: 'N95 mask',
+    icon: <Icons.N95Mask />,
     category: 'Medical'
   },
   {
@@ -253,6 +271,96 @@ export const medicalItems: MockupItem[] = [
     formatSpec: 'retail packaging box for digital thermometer',
     subjectNoun: 'thermometer box',
     icon: <Icons.ThermometerBox />,
+    category: 'Medical'
+  },
+  {
+    id: 'stethoscope',
+    label: 'Stethoscope',
+    description: 'Acoustic medical stethoscope.',
+    formatSpec: 'acoustic medical stethoscope',
+    subjectNoun: 'stethoscope',
+    icon: <Icons.Stethoscope />,
+    category: 'Medical'
+  },
+  {
+    id: 'inhaler',
+    label: 'Asthma Inhaler',
+    description: 'Metered-dose inhaler.',
+    formatSpec: 'metered-dose asthma inhaler',
+    subjectNoun: 'inhaler',
+    icon: <Icons.Inhaler />,
+    category: 'Medical'
+  },
+  {
+    id: 'bp_monitor',
+    label: 'BP Monitor',
+    description: 'Digital blood pressure monitor.',
+    formatSpec: 'digital upper arm blood pressure monitor',
+    subjectNoun: 'blood pressure monitor',
+    icon: <Icons.BPMonitor />,
+    category: 'Medical'
+  },
+  {
+    id: 'pulse_oximeter',
+    label: 'Pulse Oximeter',
+    description: 'Finger pulse oximeter.',
+    formatSpec: 'fingertip pulse oximeter',
+    subjectNoun: 'pulse oximeter',
+    icon: <Icons.PulseOximeter />,
+    category: 'Medical'
+  },
+  {
+    id: 'glucose_meter',
+    label: 'Glucose Meter',
+    description: 'Blood glucose monitoring system.',
+    formatSpec: 'digital blood glucose meter',
+    subjectNoun: 'glucose meter',
+    icon: <Icons.GlucoseMeter />,
+    category: 'Medical'
+  },
+  {
+    id: 'bandage_roll',
+    label: 'Gauze Bandage',
+    description: 'Rolled white medical gauze.',
+    formatSpec: 'rolled medical gauze bandage',
+    subjectNoun: 'gauze roll',
+    icon: <Icons.BandageRoll />,
+    category: 'Medical'
+  },
+  {
+    id: 'medicine_cup',
+    label: 'Medicine Cup',
+    description: 'Plastic dosing cup.',
+    formatSpec: 'plastic medicine dosing cup',
+    subjectNoun: 'medicine cup',
+    icon: <Icons.MedicineCup />,
+    category: 'Medical'
+  },
+  {
+    id: 'contact_lens_case',
+    label: 'Lens Case',
+    description: 'Contact lens storage case.',
+    formatSpec: 'plastic contact lens storage case',
+    subjectNoun: 'contact lens case',
+    icon: <Icons.ContactLensCase />,
+    category: 'Medical'
+  },
+  {
+    id: 'hot_water_bottle',
+    label: 'Hot Water Bottle',
+    description: 'Rubber hot water bottle.',
+    formatSpec: 'rubber hot water bottle',
+    subjectNoun: 'hot water bottle',
+    icon: <Icons.HotWaterBottle />,
+    category: 'Medical'
+  },
+  {
+    id: 'ice_pack',
+    label: 'Gel Ice Pack',
+    description: 'Reusable cold compress pack.',
+    formatSpec: 'blue gel ice pack cold compress',
+    subjectNoun: 'ice pack',
+    icon: <Icons.IcePack />,
     category: 'Medical'
   }
 ];

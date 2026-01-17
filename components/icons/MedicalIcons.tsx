@@ -193,5 +193,97 @@ export const MedicalIcons = {
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8" />
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 8c0-2 2-3 8-3s8 1 8 3" />
     </svg>
+  ),
+  Stethoscope: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 3v6a5 5 0 0010 0V3" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8v11" />
+       <circle cx="12" cy="19" r="2" strokeWidth={1.5} />
+       <circle cx="7" cy="3" r="1" strokeWidth={1.5} />
+       <circle cx="17" cy="3" r="1" strokeWidth={1.5} />
+    </svg>
+  ),
+  Inhaler: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 5v10a4 4 0 004 4h4" />
+       <rect x="5" y="2" width="6" height="3" rx="1" strokeWidth={1.5} />
+       <rect x="14" y="14" width="6" height="6" rx="1" strokeWidth={1.5} />
+    </svg>
+  ),
+  BPMonitor: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="5" y="8" width="14" height="12" rx="2" strokeWidth={1.5} />
+       <rect x="8" y="11" width="8" height="5" strokeWidth={1.5} opacity="0.3"/>
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8V4m0 0H8m4 0h4" />
+    </svg>
+  ),
+  PulseOximeter: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="5" y="8" width="14" height="10" rx="3" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 14h14" opacity="0.5"/>
+       <path strokeLinecap="round" strokeLinejoin="round" d="M10 11h4" strokeWidth={2}/>
+    </svg>
+  ),
+  GlucoseMeter: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="7" y="5" width="10" height="16" rx="2" strokeWidth={1.5} />
+       <rect x="9" y="8" width="6" height="5" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2v3" />
+    </svg>
+  ),
+  SyringeItem: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="8" y="7" width="8" height="12" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 7V3" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 3h4" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 19v3" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 13h4" opacity="0.3"/>
+    </svg>
+  ),
+  BandageRoll: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <ellipse cx="6" cy="12" rx="3" ry="6" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 6h12" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 18h12" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M18 6c1.657 0 3 2.686 3 6s-1.343 6-3 6" />
+    </svg>
+  ),
+  MedicineCup: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 6l2 12h8l2-12H6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 10h10" opacity="0.3"/>
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 14h8" opacity="0.3"/>
+    </svg>
+  ),
+  ContactLensCase: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="7" cy="12" r="4" strokeWidth={1.5} />
+       <circle cx="17" cy="12" r="4" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M11 12h2" />
+    </svg>
+  ),
+  HotWaterBottle: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="6" y="7" width="12" height="14" rx="4" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 7V4h4v3" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 11l6 6" opacity="0.3"/>
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 11l-6 6" opacity="0.3"/>
+    </svg>
+  ),
+  IcePack: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="5" y="6" width="14" height="12" rx="2" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 6v12" opacity="0.3"/>
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6v12" opacity="0.3"/>
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 6v12" opacity="0.3"/>
+    </svg>
+  ),
+  N95Mask: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 10c0 5 4 10 8 10s8-5 8-10-3-6-8-6-8 1-8 6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 10h2" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 10h2" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v6" opacity="0.3"/>
+    </svg>
   )
 };
