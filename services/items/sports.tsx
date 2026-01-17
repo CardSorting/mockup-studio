@@ -76,6 +76,15 @@ export const sportsItems: MockupItem[] = [
     category: 'Sports'
   },
   {
+    id: 'punching_bag',
+    label: 'Punching Bag',
+    description: 'Heavy hanging punching bag.',
+    formatSpec: 'heavy black leather punching bag hanging from a chain',
+    subjectNoun: 'punching bag',
+    icon: <Icons.PunchingBag />,
+    category: 'Sports'
+  },
+  {
     id: 'sports_jersey',
     label: 'Soccer Jersey',
     description: 'Short sleeve athletic team jersey.',
@@ -103,12 +112,30 @@ export const sportsItems: MockupItem[] = [
     category: 'Sports'
   },
   {
+    id: 'cricket_bat',
+    label: 'Cricket Bat',
+    description: 'Willow wood cricket bat.',
+    formatSpec: 'willow wood cricket bat face',
+    subjectNoun: 'cricket bat',
+    icon: <Icons.CricketBat />,
+    category: 'Sports'
+  },
+  {
     id: 'yoga_block',
     label: 'Yoga Block',
     description: 'Foam yoga exercise block.',
     formatSpec: 'foam yoga exercise block',
     subjectNoun: 'yoga block',
     icon: <Icons.YogaBlock />,
+    category: 'Sports'
+  },
+  {
+    id: 'yoga_ball',
+    label: 'Yoga Ball',
+    description: 'Large rubber exercise ball.',
+    formatSpec: 'large inflatable rubber yoga exercise ball',
+    subjectNoun: 'yoga ball',
+    icon: <Icons.YogaBall />,
     category: 'Sports'
   },
   {
@@ -166,6 +193,15 @@ export const sportsItems: MockupItem[] = [
     category: 'Sports'
   },
   {
+    id: 'snow_goggles',
+    label: 'Snow Goggles',
+    description: 'Reflective ski/snowboard goggles.',
+    formatSpec: 'reflective lens snow sports goggles',
+    subjectNoun: 'snow goggles',
+    icon: <Icons.SnowGoggles />,
+    category: 'Sports'
+  },
+  {
     id: 'ping_pong_paddle',
     label: 'Ping Pong Paddle',
     description: 'Table tennis paddle with rubber face.',
@@ -217,6 +253,24 @@ export const sportsItems: MockupItem[] = [
     formatSpec: 'matte finish protective sports helmet',
     subjectNoun: 'helmet',
     icon: <Icons.Helmet />,
+    category: 'Sports'
+  },
+  {
+    id: 'trophy',
+    label: 'Trophy',
+    description: 'Gold championship trophy cup.',
+    formatSpec: 'gold championship trophy cup',
+    subjectNoun: 'trophy',
+    icon: <Icons.Trophy />,
+    category: 'Sports'
+  },
+  {
+    id: 'medal',
+    label: 'Medal',
+    description: 'Gold award medal on ribbon.',
+    formatSpec: 'gold award medal hanging on a ribbon',
+    subjectNoun: 'medal',
+    icon: <Icons.Medal />,
     category: 'Sports'
   }
 ];

@@ -157,5 +157,44 @@ export const SportsIcons = {
        <path d="M8 6l2 2" strokeWidth={1.5} />
        <path d="M16 6l-2 2" strokeWidth={1.5} />
     </svg>
+  ),
+  CricketBat: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M12 2l-2 6v14h4V8l-2-6z" strokeWidth={1.5} />
+       <path d="M11 8h2" strokeWidth={1.5} />
+    </svg>
+  ),
+  PunchingBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M8 2l4 4 4-4" strokeWidth={1.5} />
+       <rect x="8" y="6" width="8" height="16" rx="2" strokeWidth={1.5} />
+       <path d="M8 10h8M8 18h8" strokeWidth={1.5} opacity="0.3" />
+    </svg>
+  ),
+  YogaBall: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
+       <path d="M7 9a6 6 0 0 1 10 0" strokeWidth={1.5} opacity="0.5" />
+    </svg>
+  ),
+  Trophy: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M8 21h8M12 17v4M6 4h12l-1 9a5 5 0 0 1-10 0L6 4z" strokeWidth={1.5} />
+       <path d="M6 7H4a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2M18 7h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2" strokeWidth={1.5} />
+    </svg>
+  ),
+  Medal: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="15" r="5" strokeWidth={1.5} />
+       <path d="M12 2l-3 8M12 2l3 8" strokeWidth={1.5} />
+       <path d="M7 4h10" strokeWidth={1.5} />
+    </svg>
+  ),
+  SnowGoggles: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="8" width="16" height="8" rx="4" strokeWidth={1.5} />
+       <path d="M4 12h16" strokeWidth={1.5} opacity="0.3" />
+       <path d="M20 10h3M4 10H1" strokeWidth={1.5} />
+    </svg>
   )
 };
