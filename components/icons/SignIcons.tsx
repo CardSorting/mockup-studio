@@ -58,5 +58,49 @@ export const SignIcons = {
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 21h14" />
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 14l2 7" opacity="0.5"/>
     </svg>
+  ),
+  BladeSign: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 6h4" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 6v8" />
+       <circle cx="11" cy="10" r="5" strokeWidth={1.5} />
+    </svg>
+  ),
+  WindowDecal: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="4" width="16" height="16" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v16" opacity="0.3"/>
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 12h16" opacity="0.3"/>
+       <rect x="8" y="8" width="8" height="8" rx="1" strokeWidth={1.5} fill="currentColor" fillOpacity="0.1" />
+    </svg>
+  ),
+  RealEstatePost: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 21V4h8" />
+       <rect x="10" y="5" width="8" height="6" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 5v-1" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 5v-1" />
+    </svg>
+  ),
+  Tent: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 3l9 6H3l9-6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 9v12" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 9v12" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 9h16v3H4z" />
+    </svg>
+  ),
+  TableCover: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 8h18l-2 13H5L3 8z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 8l2-3h14l2 3" />
+    </svg>
+  ),
+  FloorDecal: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <ellipse cx="12" cy="14" rx="8" ry="4" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 10v8" opacity="0.3"/>
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 14h16" opacity="0.3"/>
+    </svg>
   )
 };

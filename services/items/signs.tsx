@@ -31,6 +31,15 @@ export const signItems: MockupItem[] = [
     category: 'Signs'
   },
   {
+    id: 'subway_ad',
+    label: 'Subway Ad',
+    description: 'Interior train car advertising card.',
+    formatSpec: 'horizontal subway train interior advertising card',
+    subjectNoun: 'subway ad',
+    icon: <Icons.BusStop />, // Similar context
+    category: 'Signs'
+  },
+  {
     id: 'standee_lifesize',
     label: 'Cardboard Standee',
     description: 'Life-size cardboard cutout standee.',
@@ -67,6 +76,33 @@ export const signItems: MockupItem[] = [
     category: 'Signs'
   },
   {
+    id: 'real_estate_sign',
+    label: 'Real Estate Post',
+    description: 'Hanging post real estate sign.',
+    formatSpec: 'colonial style white wooden real estate sign post with hanging board',
+    subjectNoun: 'real estate sign',
+    icon: <Icons.RealEstatePost />,
+    category: 'Signs'
+  },
+  {
+    id: 'storefront_blade',
+    label: 'Blade Sign',
+    description: 'Round hanging shop sign.',
+    formatSpec: 'round metal blade sign hanging from a brick storefront wall',
+    subjectNoun: 'shop sign',
+    icon: <Icons.BladeSign />,
+    category: 'Signs'
+  },
+  {
+    id: 'window_decal',
+    label: 'Window Decal',
+    description: 'Vinyl shop window graphic.',
+    formatSpec: 'vinyl window decal graphic on a glass storefront',
+    subjectNoun: 'window decal',
+    icon: <Icons.WindowDecal />,
+    category: 'Signs'
+  },
+  {
     id: 'neon_sign',
     label: 'Neon Sign',
     description: 'Glowing wall-mounted neon light.',
@@ -82,6 +118,33 @@ export const signItems: MockupItem[] = [
     formatSpec: 'vertical retractable roll-up event banner stand',
     subjectNoun: 'roll-up banner',
     icon: <Icons.RollUpBanner />,
+    category: 'Signs'
+  },
+  {
+    id: 'event_tent',
+    label: 'Event Tent',
+    description: 'Branded pop-up canopy tent.',
+    formatSpec: 'branded outdoor pop-up canopy event tent',
+    subjectNoun: 'canopy tent',
+    icon: <Icons.Tent />,
+    category: 'Signs'
+  },
+  {
+    id: 'table_cover',
+    label: 'Table Cover',
+    description: 'Draped event table cloth.',
+    formatSpec: 'branded trade show table cloth throw draped over a table',
+    subjectNoun: 'table cloth',
+    icon: <Icons.TableCover />,
+    category: 'Signs'
+  },
+  {
+    id: 'floor_decal',
+    label: 'Floor Decal',
+    description: 'Adhesive vinyl floor graphic.',
+    formatSpec: 'vinyl floor decal sticker on polished concrete',
+    subjectNoun: 'floor decal',
+    icon: <Icons.FloorDecal />,
     category: 'Signs'
   },
   {
