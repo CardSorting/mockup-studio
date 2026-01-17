@@ -37,13 +37,48 @@ function App() {
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const presetCategories: (PresetCategory | 'All')[] = ['All', 'Studio', 'Lifestyle', 'Nature', 'Urban', 'Vintage'];
-  const productCategories: (MockupCategory | 'All')[] = ['All', 'Stickers', 'Packaging', 'Food', 'Medical', 'Signs', 'Print', 'Apparel', 'Accessories', 'Home', 'Media', 'Toys', 'Sports', 'Jewelry', 'Acrylic'];
+  const productCategories: (MockupCategory | 'All')[] = [
+    'All', 
+    'Candy', 'Snacks', 'Drinks', 'Bottled', 'Canned', 'Freezer', // Food Breakdown
+    'Stickers', 'Packaging', 'Medical', 'Signs', 'Print', 'Apparel', 'Accessories', 'Home', 'Media', 'Toys', 'Sports', 'Jewelry', 'Acrylic'
+  ];
 
   // Icons for Categories
   const categoryIcons = {
     All: (
       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+      </svg>
+    ),
+    Candy: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+         <circle cx="12" cy="8" r="5" strokeWidth={1.5} />
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 13v8" />
+      </svg>
+    ),
+    Snacks: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 5l2 14h10l2-14" />
+      </svg>
+    ),
+    Drinks: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 6v12a2 1 0 002 1h6a2 1 0 002-1V6" />
+      </svg>
+    ),
+    Bottled: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 10v10a2 2 0 002 2h2a2 2 0 002-2V10l-2-7h-2l-2 7z" />
+      </svg>
+    ),
+    Canned: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M21 8v8a2 2 0 01-2 2H5a2 2 0 01-2-2V8m18 0c0 1.1-.9 2-2 2H5c-1.1 0-2-.9-2-2m18 0c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2" />
+      </svg>
+    ),
+    Freezer: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
       </svg>
     ),
     Stickers: (
@@ -54,11 +89,6 @@ function App() {
     Packaging: (
       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
-      </svg>
-    ),
-    Food: (
-      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
       </svg>
     ),
     Medical: (

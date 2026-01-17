@@ -3,6 +3,7 @@ import { MockupItem } from '../../types';
 import { Icons } from '../../components/MockupIcons';
 
 export const foodItems: MockupItem[] = [
+  // --- CANDY ---
   {
     id: 'lollipop',
     label: 'Lollipop',
@@ -10,7 +11,7 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'round lollipop with plastic wrapper packaging',
     subjectNoun: 'lollipop',
     icon: <Icons.Lollipop />,
-    category: 'Food'
+    category: 'Candy'
   },
   {
     id: 'candy_bar',
@@ -19,7 +20,43 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'chocolate bar foil wrapper packaging',
     subjectNoun: 'candy bar',
     icon: <Icons.Candy />,
-    category: 'Food'
+    category: 'Candy'
+  },
+  {
+    id: 'gum_pack',
+    label: 'Chewing Gum',
+    description: 'Rectangular chewing gum pack.',
+    formatSpec: 'rectangular pack of chewing gum',
+    subjectNoun: 'gum pack',
+    icon: <Icons.Candy />, // Reusing generic candy
+    category: 'Candy'
+  },
+  {
+    id: 'gummy_bag',
+    label: 'Gummy Bears',
+    description: 'Small pouch of gummy candy.',
+    formatSpec: 'small plastic pouch bag of gummy bear candy',
+    subjectNoun: 'gummy bag',
+    icon: <Icons.GummyBear />,
+    category: 'Candy'
+  },
+  {
+    id: 'truffle_box',
+    label: 'Truffle Box',
+    description: 'Fancy chocolate truffle box.',
+    formatSpec: 'luxury square chocolate truffle box packaging',
+    subjectNoun: 'truffle box',
+    icon: <Icons.MacaronBox />, // Similar shape
+    category: 'Candy'
+  },
+  {
+    id: 'mint_tin',
+    label: 'Mint Tin',
+    description: 'Metal mint candy tin.',
+    formatSpec: 'metal hinged mint candy tin',
+    subjectNoun: 'mint tin',
+    icon: <Icons.Tin />,
+    category: 'Candy'
   },
   {
     id: 'flow_wrap',
@@ -28,71 +65,10 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'shiny foil flow wrap candy bar packaging',
     subjectNoun: 'candy wrapper',
     icon: <Icons.FlowWrap />,
-    category: 'Food'
+    category: 'Candy'
   },
-  {
-    id: 'chips_bag',
-    label: 'Chips Bag',
-    description: 'Foil snack chips bag.',
-    formatSpec: 'crinkled foil snack chips bag',
-    subjectNoun: 'chips bag',
-    icon: <Icons.ChipsBag />,
-    category: 'Food'
-  },
-  {
-    id: 'popcorn_bucket',
-    label: 'Popcorn',
-    description: 'Paper popcorn bucket.',
-    formatSpec: 'paper movie theater popcorn bucket',
-    subjectNoun: 'popcorn bucket',
-    icon: <Icons.Popcorn />,
-    category: 'Food'
-  },
-  {
-    id: 'burger_box',
-    label: 'Burger Box',
-    description: 'Paperboard clamshell burger box.',
-    formatSpec: 'closed paperboard clam-shell burger box',
-    subjectNoun: 'burger box',
-    icon: <Icons.BurgerBox />,
-    category: 'Food'
-  },
-  {
-    id: 'pizza_box',
-    label: 'Pizza Box',
-    description: 'Cardboard pizza box.',
-    formatSpec: 'cardboard pizza box packaging',
-    subjectNoun: 'pizza box',
-    icon: <Icons.Pizza />,
-    category: 'Food'
-  },
-  {
-    id: 'takeout_box',
-    label: 'Takeout Box',
-    description: 'Paper food takeout container.',
-    formatSpec: 'paper takeout food box container',
-    subjectNoun: 'takeout box',
-    icon: <Icons.TakeoutBox />,
-    category: 'Food'
-  },
-  {
-    id: 'macaron_box',
-    label: 'Macaron Box',
-    description: 'Slider box for macarons.',
-    formatSpec: 'paper slider box packaging for macarons',
-    subjectNoun: 'macaron box',
-    icon: <Icons.MacaronBox />,
-    category: 'Food'
-  },
-  {
-    id: 'donut_box',
-    label: 'Donut Box',
-    description: 'Flat box for donuts.',
-    formatSpec: 'flat paperboard donut box packaging',
-    subjectNoun: 'donut box',
-    icon: <Icons.DonutBox />,
-    category: 'Food'
-  },
+
+  // --- FREEZER AISLE ---
   {
     id: 'ice_cream_tub',
     label: 'Ice Cream Pint',
@@ -100,7 +76,101 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'paper ice cream pint container packaging',
     subjectNoun: 'ice cream tub',
     icon: <Icons.IceCream />,
-    category: 'Food'
+    category: 'Freezer'
+  },
+  {
+    id: 'frozen_pizza',
+    label: 'Frozen Pizza',
+    description: 'Boxed frozen pizza.',
+    formatSpec: 'cardboard frozen pizza box packaging',
+    subjectNoun: 'frozen pizza box',
+    icon: <Icons.Pizza />,
+    category: 'Freezer'
+  },
+  {
+    id: 'frozen_meal',
+    label: 'Frozen Meal',
+    description: 'Rectangular frozen dinner box.',
+    formatSpec: 'rectangular cardboard frozen TV dinner box',
+    subjectNoun: 'frozen meal box',
+    icon: <Icons.FrozenMeal />,
+    category: 'Freezer'
+  },
+  {
+    id: 'frozen_veggies',
+    label: 'Veggie Bag',
+    description: 'Bag of frozen vegetables.',
+    formatSpec: 'plastic bag of frozen vegetables',
+    subjectNoun: 'frozen veggie bag',
+    icon: <Icons.ChipsBag />, // Similar form factor
+    category: 'Freezer'
+  },
+  {
+    id: 'popsicle_box',
+    label: 'Popsicle Box',
+    description: 'Box of ice pops.',
+    formatSpec: 'retail cardboard box for ice cream bars',
+    subjectNoun: 'popsicle box',
+    icon: <Icons.Box />,
+    category: 'Freezer'
+  },
+
+  // --- CANNED AISLE ---
+  {
+    id: 'soup_can',
+    label: 'Soup Can',
+    description: 'Standard metal soup can.',
+    formatSpec: 'standard metal soup can with paper label',
+    subjectNoun: 'soup can',
+    icon: <Icons.SoupCan />,
+    category: 'Canned'
+  },
+  {
+    id: 'tuna_can',
+    label: 'Tuna Can',
+    description: 'Short metal tuna fish can.',
+    formatSpec: 'short round metal tuna fish can',
+    subjectNoun: 'tuna can',
+    icon: <Icons.Tin />,
+    category: 'Canned'
+  },
+  {
+    id: 'sardine_tin',
+    label: 'Sardine Tin',
+    description: 'Rectangular sardine tin with tab.',
+    formatSpec: 'rectangular metal sardine tin with pull tab',
+    subjectNoun: 'sardine tin',
+    icon: <Icons.SardineTin />,
+    category: 'Canned'
+  },
+  {
+    id: 'mason_jar',
+    label: 'Mason Jar',
+    description: 'Glass jar for jams or pickles.',
+    formatSpec: 'glass mason jar with metal screw lid',
+    subjectNoun: 'mason jar',
+    icon: <Icons.MasonJar />,
+    category: 'Canned'
+  },
+  {
+    id: 'spam_tin',
+    label: 'Luncheon Meat',
+    description: 'Rectangular luncheon meat tin.',
+    formatSpec: 'rectangular metal luncheon meat tin',
+    subjectNoun: 'meat tin',
+    icon: <Icons.Tin />,
+    category: 'Canned'
+  },
+
+  // --- SNACK AISLE ---
+  {
+    id: 'chips_bag',
+    label: 'Chips Bag',
+    description: 'Foil snack chips bag.',
+    formatSpec: 'crinkled foil snack chips bag',
+    subjectNoun: 'chips bag',
+    icon: <Icons.ChipsBag />,
+    category: 'Snacks'
   },
   {
     id: 'cereal_box',
@@ -109,7 +179,90 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'standard cardboard cereal box packaging',
     subjectNoun: 'cereal box',
     icon: <Icons.CerealBox />,
-    category: 'Food'
+    category: 'Snacks'
+  },
+  {
+    id: 'cracker_box',
+    label: 'Cracker Box',
+    description: 'Rectangular cracker box.',
+    formatSpec: 'rectangular cardboard cracker box',
+    subjectNoun: 'cracker box',
+    icon: <Icons.CrackerBox />,
+    category: 'Snacks'
+  },
+  {
+    id: 'granola_bar',
+    label: 'Granola Bar',
+    description: 'Single granola bar wrapper.',
+    formatSpec: 'foil wrapper for a granola bar',
+    subjectNoun: 'granola bar',
+    icon: <Icons.Granola />,
+    category: 'Snacks'
+  },
+  {
+    id: 'popcorn_bucket',
+    label: 'Popcorn',
+    description: 'Paper popcorn bucket.',
+    formatSpec: 'paper movie theater popcorn bucket',
+    subjectNoun: 'popcorn bucket',
+    icon: <Icons.Popcorn />,
+    category: 'Snacks'
+  },
+  {
+    id: 'macaron_box',
+    label: 'Macaron Box',
+    description: 'Slider box for macarons.',
+    formatSpec: 'paper slider box packaging for macarons',
+    subjectNoun: 'macaron box',
+    icon: <Icons.MacaronBox />,
+    category: 'Snacks'
+  },
+  {
+    id: 'donut_box',
+    label: 'Donut Box',
+    description: 'Flat box for donuts.',
+    formatSpec: 'flat paperboard donut box packaging',
+    subjectNoun: 'donut box',
+    icon: <Icons.DonutBox />,
+    category: 'Snacks'
+  },
+  {
+    id: 'beef_jerky',
+    label: 'Beef Jerky',
+    description: 'Resealable jerky bag.',
+    formatSpec: 'plastic resealable beef jerky bag',
+    subjectNoun: 'jerky bag',
+    icon: <Icons.CoffeeBag />, // Similar pouch style
+    category: 'Snacks'
+  },
+  {
+    id: 'burger_box',
+    label: 'Burger Box',
+    description: 'Paperboard clamshell burger box.',
+    formatSpec: 'closed paperboard clam-shell burger box',
+    subjectNoun: 'burger box',
+    icon: <Icons.BurgerBox />,
+    category: 'Snacks'
+  },
+  {
+    id: 'takeout_box',
+    label: 'Takeout Box',
+    description: 'Paper food takeout container.',
+    formatSpec: 'paper takeout food box container',
+    subjectNoun: 'takeout box',
+    icon: <Icons.TakeoutBox />,
+    category: 'Snacks'
+  },
+
+  // --- BOTTLED AISLE ---
+  {
+    id: 'olive_oil',
+    label: 'Olive Oil',
+    description: 'Tall glass olive oil bottle.',
+    formatSpec: 'tall dark glass olive oil bottle',
+    subjectNoun: 'olive oil bottle',
+    icon: <Icons.OliveOil />,
+    category: 'Bottled'
   },
   {
     id: 'hot_sauce',
@@ -118,8 +271,37 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'glass hot sauce bottle with screw cap',
     subjectNoun: 'hot sauce bottle',
     icon: <Icons.HotSauce />,
-    category: 'Food'
+    category: 'Bottled'
   },
+  {
+    id: 'maple_syrup',
+    label: 'Maple Syrup',
+    description: 'Glass syrup bottle with handle.',
+    formatSpec: 'glass maple syrup bottle with small handle',
+    subjectNoun: 'syrup bottle',
+    icon: <Icons.OliveOil />, // Reusing bottle shape
+    category: 'Bottled'
+  },
+  {
+    id: 'salad_dressing',
+    label: 'Salad Dressing',
+    description: 'Plastic dressing bottle.',
+    formatSpec: 'plastic salad dressing bottle',
+    subjectNoun: 'dressing bottle',
+    icon: <Icons.PumpBottle />, // Close enough shape without pump
+    category: 'Bottled'
+  },
+  {
+    id: 'bbq_sauce',
+    label: 'BBQ Sauce',
+    description: 'Glass barbecue sauce bottle.',
+    formatSpec: 'glass barbecue sauce bottle',
+    subjectNoun: 'BBQ sauce bottle',
+    icon: <Icons.VitaminBottle />, // Reusing wide bottle
+    category: 'Bottled'
+  },
+
+  // --- DRINK AISLE ---
   {
     id: 'soda_can',
     label: 'Soda Can',
@@ -127,7 +309,16 @@ export const foodItems: MockupItem[] = [
     formatSpec: '12oz aluminum beverage can with cold condensation drops',
     subjectNoun: 'soda can',
     icon: <Icons.SodaCan />,
-    category: 'Food'
+    category: 'Drinks'
+  },
+  {
+    id: 'energy_drink',
+    label: 'Energy Drink',
+    description: 'Slim aluminum energy drink can.',
+    formatSpec: 'tall slim aluminum energy drink can',
+    subjectNoun: 'energy drink can',
+    icon: <Icons.EnergyDrink />,
+    category: 'Drinks'
   },
   {
     id: 'glass_soda',
@@ -136,43 +327,34 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'classic glass soda bottle with metal cap and condensation',
     subjectNoun: 'soda bottle',
     icon: <Icons.Beer />, 
-    category: 'Food'
+    category: 'Drinks'
   },
   {
-    id: 'bubble_tea',
-    label: 'Bubble Tea',
-    description: 'Plastic cup with boba and straw.',
-    formatSpec: 'clear plastic bubble tea cup with boba pearls and wide straw',
-    subjectNoun: 'bubble tea cup',
-    icon: <Icons.BubbleTea />,
-    category: 'Food'
+    id: 'water_bottle_plastic',
+    label: 'Water Bottle',
+    description: 'Plastic water bottle.',
+    formatSpec: 'clear plastic disposable water bottle',
+    subjectNoun: 'water bottle',
+    icon: <Icons.WaterBottle />,
+    category: 'Drinks'
   },
   {
-    id: 'coffee_cup',
-    label: 'Coffee Cup',
-    description: 'Paper takeout cup with sleeve.',
-    formatSpec: 'paper takeaway coffee cup with lid and sleeve',
-    subjectNoun: 'coffee cup',
-    icon: <Icons.CoffeePaperCup />,
-    category: 'Food'
+    id: 'milk_carton',
+    label: 'Milk Carton',
+    description: 'Paperboard milk carton.',
+    formatSpec: 'paperboard milk carton',
+    subjectNoun: 'milk carton',
+    icon: <Icons.MilkCarton />,
+    category: 'Drinks'
   },
   {
-    id: 'coffee_bag',
-    label: 'Coffee Bag',
-    description: 'Stand-up pouch coffee bag.',
-    formatSpec: 'stand-up pouch coffee bean bag packaging',
-    subjectNoun: 'coffee bag',
-    icon: <Icons.CoffeeBag />,
-    category: 'Food'
-  },
-  {
-    id: 'tea_box',
-    label: 'Tea Box',
-    description: 'Small square tea box.',
-    formatSpec: 'small square paper tea box packaging',
-    subjectNoun: 'tea box',
-    icon: <Icons.TeaBox />,
-    category: 'Food'
+    id: 'two_liter',
+    label: '2L Bottle',
+    description: 'Large 2-liter soda bottle.',
+    formatSpec: '2-liter plastic soda bottle',
+    subjectNoun: '2L bottle',
+    icon: <Icons.TwoLiter />,
+    category: 'Drinks'
   },
   {
     id: 'juice_box',
@@ -181,7 +363,25 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'tetra pak juice box beverage packaging',
     subjectNoun: 'juice box',
     icon: <Icons.Juice />,
-    category: 'Food'
+    category: 'Drinks'
+  },
+  {
+    id: 'coffee_cup',
+    label: 'Coffee Cup',
+    description: 'Paper takeout cup with sleeve.',
+    formatSpec: 'paper takeaway coffee cup with lid and sleeve',
+    subjectNoun: 'coffee cup',
+    icon: <Icons.CoffeePaperCup />,
+    category: 'Drinks'
+  },
+  {
+    id: 'bubble_tea',
+    label: 'Bubble Tea',
+    description: 'Plastic cup with boba and straw.',
+    formatSpec: 'clear plastic bubble tea cup with boba pearls and wide straw',
+    subjectNoun: 'bubble tea cup',
+    icon: <Icons.BubbleTea />,
+    category: 'Drinks'
   },
   {
     id: 'wine_bottle',
@@ -190,7 +390,7 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'green glass wine bottle with paper label',
     subjectNoun: 'wine bottle',
     icon: <Icons.WineBottle />,
-    category: 'Food'
+    category: 'Drinks'
   },
   {
     id: 'liquor_bottle',
@@ -199,7 +399,7 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'square glass liquor spirit bottle',
     subjectNoun: 'liquor bottle',
     icon: <Icons.LiquorBottle />,
-    category: 'Food'
+    category: 'Drinks'
   },
   {
     id: 'beer_bottle',
@@ -208,15 +408,6 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'amber glass beer bottle with condensation',
     subjectNoun: 'beer bottle',
     icon: <Icons.Beer />,
-    category: 'Food'
-  },
-  {
-    id: 'tin_can',
-    label: 'Food Tin',
-    description: 'Metal food tin can.',
-    formatSpec: 'metal food tin can packaging',
-    subjectNoun: 'tin can',
-    icon: <Icons.Tin />,
-    category: 'Food'
+    category: 'Drinks'
   }
 ];
