@@ -83,5 +83,68 @@ export const stickerItems: MockupItem[] = [
     subjectNoun: 'laptop skin',
     icon: <Icons.LaptopSkin />,
     category: 'Stickers'
+  },
+  {
+    id: 'sticker_transfer',
+    label: 'Transfer Decal',
+    description: 'Vinyl lettering with transfer tape.',
+    formatSpec: 'vinyl transfer decal with clear application tape',
+    subjectNoun: 'transfer decal',
+    icon: <Icons.TransferDecal />,
+    category: 'Stickers'
+  },
+  {
+    id: 'sticker_epoxy',
+    label: 'Epoxy Dome',
+    description: '3D resin coated dome sticker.',
+    formatSpec: '3D raised epoxy resin dome sticker',
+    subjectNoun: 'epoxy sticker',
+    icon: <Icons.EpoxySticker />,
+    category: 'Stickers'
+  },
+  {
+    id: 'sticker_namebadge',
+    label: 'Name Badge',
+    description: 'Hello My Name Is sticker tag.',
+    formatSpec: 'paper "Hello My Name Is" sticker name badge',
+    subjectNoun: 'name badge sticker',
+    icon: <Icons.NameBadge />,
+    category: 'Stickers'
+  },
+  {
+    id: 'sticker_kraft',
+    label: 'Kraft Sticker',
+    description: 'Eco-friendly brown paper sticker.',
+    formatSpec: 'brown kraft paper label sticker',
+    subjectNoun: 'kraft sticker',
+    icon: <Icons.KraftSticker />,
+    category: 'Stickers'
+  },
+  {
+    id: 'sticker_gold',
+    label: 'Gold Foil',
+    description: 'Metallic gold foil stamped sticker.',
+    formatSpec: 'metallic gold foil stamped sticker',
+    subjectNoun: 'gold foil sticker',
+    icon: <Icons.GoldFoil />,
+    category: 'Stickers'
+  },
+  {
+    id: 'sticker_glitter',
+    label: 'Glitter Sticker',
+    description: 'Sparkling glitter vinyl sticker.',
+    formatSpec: 'sparkling glitter finish vinyl sticker',
+    subjectNoun: 'glitter sticker',
+    icon: <Icons.GlitterSticker />,
+    category: 'Stickers'
+  },
+  {
+    id: 'washi_tape',
+    label: 'Washi Tape',
+    description: 'Decorative masking tape roll.',
+    formatSpec: 'roll of decorative washi tape',
+    subjectNoun: 'washi tape',
+    icon: <Icons.WashiTape />,
+    category: 'Stickers'
   }
 ];
