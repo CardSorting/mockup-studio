@@ -850,5 +850,136 @@ export const Icons = {
        <circle cx="16" cy="12" r="2" strokeWidth={1.5} opacity="0.5" />
        <path d="M12 6v12" strokeWidth={1.5} />
     </svg>
+  ),
+  // New Toys & Packaging Icons
+  FlowWrap: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="8" width="16" height="8" rx="1" strokeWidth={1.5} />
+       <path d="M2 12h2M20 12h2" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M6 8l2-2M18 8l-2-2M6 16l2 2M18 16l-2 2" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" opacity="0.5"/>
+    </svg>
+  ),
+  DetergentBottle: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M6 10v10a2 2 0 002 2h8a2 2 0 002-2V10l-2-3H8l-2 3z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M14 7V4h-4v3" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M14 10h3v4h-3" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+    </svg>
+  ),
+  TubeBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M4 8h16l-2 8H6L4 8z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M4 8l8-4 8 4" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+    </svg>
+  ),
+  BoardGame: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="4" width="16" height="12" rx="1" strokeWidth={1.5} />
+       <path d="M4 16l16 4" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M20 4v16" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+    </svg>
+  ),
+  BlisterPack: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="6" y="2" width="12" height="20" rx="2" strokeWidth={1.5} />
+       <path d="M12 4a1 1 0 100 2 1 1 0 000-2z" strokeWidth={1.5} />
+       <rect x="8" y="10" width="8" height="10" rx="1" strokeWidth={1.5} />
+    </svg>
+  ),
+  GameCartridge: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M4 6h16v14H4V6z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M4 10h16" strokeWidth={1.5} opacity="0.3"/>
+       <path d="M8 14h8v4H8v-4z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+    </svg>
+  ),
+  GameCase: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="6" y="3" width="12" height="18" rx="1" strokeWidth={1.5} />
+       <path d="M6 7h12" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  PuzzleBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="5" y="5" width="14" height="10" rx="1" strokeWidth={1.5} />
+       <path d="M5 15l14 4" strokeWidth={1.5}/>
+       <path d="M19 5v14" strokeWidth={1.5}/>
+       <path d="M9 5v10m6-10v10" strokeWidth={1.5} strokeDasharray="2 2" opacity="0.5"/>
+    </svg>
+  ),
+  BoosterPack: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="6" y="4" width="12" height="16" rx="1" strokeWidth={1.5} />
+       <path d="M6 6h12M6 18h12" strokeWidth={1.5} strokeDasharray="1 2"/>
+       <path d="M6 8l12 8" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  FigureBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M4 8h16l-2 10H6L4 8z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M4 8l8-5 8 5" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <rect x="8" y="10" width="8" height="6" rx="1" strokeWidth={1.5} />
+    </svg>
+  ),
+  Skateboard: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="8" y="3" width="8" height="18" rx="4" strokeWidth={1.5} />
+       <path d="M12 3v18" strokeWidth={1.5} opacity="0.2"/>
+       <circle cx="10" cy="6" r="1" fill="currentColor"/>
+       <circle cx="14" cy="6" r="1" fill="currentColor"/>
+       <circle cx="10" cy="18" r="1" fill="currentColor"/>
+       <circle cx="14" cy="18" r="1" fill="currentColor"/>
+    </svg>
+  ),
+  TeddyBear: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="9" r="4" strokeWidth={1.5} />
+       <path d="M12 13c-2 0-3 2-3 5s2 4 4 4 4-1 4-4-1-5-3-5z" strokeWidth={1.5} />
+       <circle cx="7" cy="7" r="1.5" strokeWidth={1.5} />
+       <circle cx="17" cy="7" r="1.5" strokeWidth={1.5} />
+       <path d="M9 15l-2 2M15 15l2 2" strokeWidth={1.5} strokeLinecap="round"/>
+    </svg>
+  ),
+  RubberDuck: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M7 14c0 3 3 5 6 5s6-2 6-5-3-4-5-4h-1c-1-3-4-4-6-2s-2 4 0 6z" strokeWidth={1.5} />
+       <circle cx="10" cy="10" r="0.5" fill="currentColor" />
+       <path d="M6 11l-2 1" strokeWidth={1.5} strokeLinecap="round"/>
+    </svg>
+  ),
+  Dice: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M12 3l8 4.5v9l-8 4.5-8-4.5v-9L12 3z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M12 3v18" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" opacity="0.3"/>
+       <path d="M12 12l8-4.5M12 12l-8-4.5M12 12l8 4.5M12 12l-8 4.5" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" opacity="0.3"/>
+    </svg>
+  ),
+  FlyingDisc: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <ellipse cx="12" cy="12" rx="9" ry="4" strokeWidth={1.5} />
+       <ellipse cx="12" cy="12" rx="6" ry="2" strokeWidth={1.5} opacity="0.5" />
+    </svg>
+  ),
+  Minifigure: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M9 22V11H7V8h2V5h6v3h2v3h-2v11H9z" strokeWidth={1.5} />
+       <rect x="10" y="2" width="4" height="3" strokeWidth={1.5} />
+    </svg>
+  ),
+  BeachBall: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
+       <path d="M12 3v18" strokeWidth={1.5} opacity="0.5"/>
+       <path d="M3 12h18" strokeWidth={1.5} opacity="0.5"/>
+       <path d="M5.5 5.5l13 13" strokeWidth={1.5} opacity="0.5"/>
+       <path d="M18.5 5.5l-13 13" strokeWidth={1.5} opacity="0.5"/>
+    </svg>
+  ),
+  YoYo: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="12" r="8" strokeWidth={1.5} />
+       <circle cx="12" cy="12" r="3" strokeWidth={1.5} />
+       <path d="M12 4v-2" strokeWidth={1.5} />
+    </svg>
   )
 };

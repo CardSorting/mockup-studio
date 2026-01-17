@@ -112,42 +112,6 @@ export const homeItems: MockupItem[] = [
     category: 'Home'
   },
   {
-    id: 'bobblehead',
-    label: 'Bobblehead',
-    description: 'Custom baseball player bobblehead figure.',
-    formatSpec: 'baseball player bobblehead figure',
-    subjectNoun: 'bobblehead figure',
-    icon: <Icons.Bobblehead />,
-    category: 'Home'
-  },
-  {
-    id: 'anime_figure',
-    label: 'Scale Figure',
-    description: 'PVC scale anime character figure.',
-    formatSpec: 'PVC anime character scale figure',
-    subjectNoun: 'anime figure',
-    icon: <Icons.AnimeFigure />,
-    category: 'Home'
-  },
-  {
-    id: 'plush',
-    label: 'Chibi Plush',
-    description: 'Soft stuffed chibi character plush toy.',
-    formatSpec: 'soft stuffed chibi plush toy character',
-    subjectNoun: 'plush toy',
-    icon: <Icons.Plush />,
-    category: 'Home'
-  },
-  {
-    id: 'capsule_toy',
-    label: 'Gachapon',
-    description: 'Plastic capsule toy figure.',
-    formatSpec: 'gachapon capsule toy figure',
-    subjectNoun: 'capsule toy',
-    icon: <Icons.CapsuleToy />,
-    category: 'Home'
-  },
-  {
     id: 'body_pillow',
     label: 'Body Pillow',
     description: 'Long Dakimakura body pillow.',

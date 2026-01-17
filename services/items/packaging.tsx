@@ -18,7 +18,43 @@ export const packagingItems: MockupItem[] = [
     description: 'Resealable stand-up food pouch.',
     formatSpec: 'matte stand-up resealable food pouch',
     subjectNoun: 'food pouch',
-    icon: <Icons.CoffeeBag />, // Reusing similar shape or update if needed
+    icon: <Icons.CoffeeBag />, 
+    category: 'Packaging'
+  },
+  {
+    id: 'flow_wrap',
+    label: 'Candy Wrapper',
+    description: 'Shiny foil flow wrap packaging.',
+    formatSpec: 'shiny foil flow wrap candy bar packaging',
+    subjectNoun: 'candy wrapper',
+    icon: <Icons.FlowWrap />,
+    category: 'Packaging'
+  },
+  {
+    id: 'detergent_bottle',
+    label: 'Detergent Jug',
+    description: 'Plastic handle liquid detergent bottle.',
+    formatSpec: 'opaque plastic liquid laundry detergent jug',
+    subjectNoun: 'detergent bottle',
+    icon: <Icons.DetergentBottle />,
+    category: 'Packaging'
+  },
+  {
+    id: 'glass_soda',
+    label: 'Glass Soda',
+    description: 'Classic glass soda bottle.',
+    formatSpec: 'classic glass soda bottle with metal cap and condensation',
+    subjectNoun: 'soda bottle',
+    icon: <Icons.Beer />, // Reusing similar shape or update if needed
+    category: 'Packaging'
+  },
+  {
+    id: 'tube_box',
+    label: 'Toothpaste Box',
+    description: 'Long rectangular toothpaste box.',
+    formatSpec: 'long rectangular paperboard toothpaste box',
+    subjectNoun: 'toothpaste box',
+    icon: <Icons.TubeBox />,
     category: 'Packaging'
   },
   {
