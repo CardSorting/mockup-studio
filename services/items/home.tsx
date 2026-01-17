@@ -103,15 +103,6 @@ export const homeItems: MockupItem[] = [
     category: 'Home'
   },
   {
-    id: 'cutout',
-    label: 'Cutout',
-    description: 'Life-size cardboard cutout standee.',
-    formatSpec: 'life-size freestanding cardboard cutout standee',
-    subjectNoun: 'cardboard cutout',
-    icon: <Icons.Cutout />,
-    category: 'Home'
-  },
-  {
     id: 'body_pillow',
     label: 'Body Pillow',
     description: 'Long Dakimakura body pillow.',

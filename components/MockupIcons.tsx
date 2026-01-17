@@ -11,6 +11,7 @@ import { JewelryIcons } from './icons/JewelryIcons';
 import { AcrylicIcons } from './icons/AcrylicIcons';
 import { FoodIcons } from './icons/FoodIcons';
 import { MedicalIcons } from './icons/MedicalIcons';
+import { SignIcons } from './icons/SignIcons';
 
 export const Icons = {
   ...ApparelIcons,
@@ -24,5 +25,6 @@ export const Icons = {
   ...JewelryIcons,
   ...AcrylicIcons,
   ...FoodIcons,
-  ...MedicalIcons
+  ...MedicalIcons,
+  ...SignIcons
 };
