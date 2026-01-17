@@ -22,12 +22,39 @@ export const apparelItems: MockupItem[] = [
     category: 'Apparel'
   },
   {
+    id: 'tshirt_acid_wash',
+    label: 'Acid Wash Tee',
+    description: 'Textured acid wash/mineral wash tee.',
+    formatSpec: 'dark grey mineral acid wash t-shirt featuring the design as a soft water-based ink print',
+    subjectNoun: 'acid wash t-shirt',
+    icon: <Icons.VintageTee />, // Reusing vintage for now, effectively similar vibe
+    category: 'Apparel'
+  },
+  {
     id: 'tshirt_tiedye',
     label: 'Tie-Dye Tee',
     description: 'Spiral tie-dye cotton t-shirt.',
     formatSpec: 'spiral tie-dye pattern cotton t-shirt featuring the design printed in black ink',
     subjectNoun: 'tie-dye t-shirt',
     icon: <Icons.TieDyeShirt />,
+    category: 'Apparel'
+  },
+  {
+    id: 'tshirt_longsleeve',
+    label: 'Long Sleeve',
+    description: 'Standard cotton long sleeve tee.',
+    formatSpec: 'standard cotton long sleeve t-shirt featuring the design printed on the chest',
+    subjectNoun: 'long sleeve shirt',
+    icon: <Icons.LongSleeve />,
+    category: 'Apparel'
+  },
+  {
+    id: 'crop_top',
+    label: 'Crop Top',
+    description: 'Fitted cotton crop top.',
+    formatSpec: 'fitted cotton crop top featuring the design printed on the front',
+    subjectNoun: 'crop top',
+    icon: <Icons.CropTop />,
     category: 'Apparel'
   },
   {
@@ -58,12 +85,39 @@ export const apparelItems: MockupItem[] = [
     category: 'Apparel'
   },
   {
+    id: 'hoodie_zip',
+    label: 'Zip-Up Hoodie',
+    description: 'Cotton fleece zip-up hoodie.',
+    formatSpec: 'cotton fleece zip-up hoodie featuring the design printed on the left chest and back',
+    subjectNoun: 'zip-up hoodie',
+    icon: <Icons.ZipHoodie />,
+    category: 'Apparel'
+  },
+  {
     id: 'varsity_jacket',
     label: 'Varsity Jacket',
     description: 'Wool letterman jacket with chenille patches.',
     formatSpec: 'classic wool varsity jacket featuring the design as a textured chenille patch',
     subjectNoun: 'varsity jacket',
     icon: <Icons.VarsityJacket />,
+    category: 'Apparel'
+  },
+  {
+    id: 'jacket_denim',
+    label: 'Denim Jacket',
+    description: 'Classic blue denim trucker jacket.',
+    formatSpec: 'classic blue denim trucker jacket featuring the design painted on the back panel',
+    subjectNoun: 'denim jacket',
+    icon: <Icons.DenimJacket />,
+    category: 'Apparel'
+  },
+  {
+    id: 'jacket_puffer',
+    label: 'Puffer Jacket',
+    description: 'Quilted nylon puffer jacket.',
+    formatSpec: 'shiny quilted nylon puffer jacket featuring the design printed on the chest',
+    subjectNoun: 'puffer jacket',
+    icon: <Icons.PufferJacket />,
     category: 'Apparel'
   },
   {
@@ -82,6 +136,15 @@ export const apparelItems: MockupItem[] = [
     formatSpec: 'cotton fleece jogger sweatpants featuring the design running vertically down the leg',
     subjectNoun: 'sweatpants',
     icon: <Icons.Pants />,
+    category: 'Apparel'
+  },
+  {
+    id: 'leggings',
+    label: 'Leggings',
+    description: 'All-over print spandex leggings.',
+    formatSpec: 'athletic spandex leggings featuring the design as an all-over sublimation print pattern',
+    subjectNoun: 'leggings',
+    icon: <Icons.Leggings />,
     category: 'Apparel'
   },
   {

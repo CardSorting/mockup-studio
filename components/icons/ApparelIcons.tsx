@@ -30,6 +30,18 @@ export const ApparelIcons = {
         <circle cx="12" cy="12" r="3" strokeWidth={1.5} strokeDasharray="2 2" opacity="0.6" />
      </svg>
   ),
+  LongSleeve: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 2H8a2 2 0 00-2 2v16a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2z" /> 
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 2L3 10v2l5-2M16 2l5 8v2l-5-2" />
+    </svg>
+  ),
+  CropTop: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 2H8a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2z" /> 
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 2l-4 3v3l4-1.5M16 2l4 3v3l-4-1.5" />
+    </svg>
+  ),
   Polo: () => (
     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 2H8a2 2 0 00-2 2v16a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2z" />
@@ -43,6 +55,13 @@ export const ApparelIcons = {
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 2H8a2 2 0 00-2 2v16a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2z" />
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2v6m-3-3h6" />
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 14h8" />
+    </svg>
+  ),
+  ZipHoodie: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 2H8a2 2 0 00-2 2v16a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2z" />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2v16" />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 14h3M13 14h3" />
     </svg>
   ),
   Sweatshirt: () => (
@@ -59,6 +78,21 @@ export const ApparelIcons = {
         <path d="M6 10h1" strokeWidth={1.5} /> <path d="M17 10h1" strokeWidth={1.5} />
      </svg>
   ),
+  DenimJacket: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 7l-3-3H7L4 7v11a2 2 0 002 2h12a2 2 0 002-2V7z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v16" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 9h2v3H8zm6 0h2v3h-2z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 14h16" opacity="0.3" />
+    </svg>
+  ),
+  PufferJacket: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 7l-3-3H7L4 7v11a2 2 0 002 2h12a2 2 0 002-2V7z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v16" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 10h16M4 14h16M4 18h16" opacity="0.5"/>
+    </svg>
+  ),
   BabyOnePiece: () => (
     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2C10 2 9 3 9 4v2H6a2 2 0 00-2 2v5c0 3 2 5 2 7 0 1.5 1 2 2 2h8c1 0 2-.5 2-2 0-2 2-4 2-7V8a2 2 0 00-2-2h-3V4c0-1-1-2-3-2z" />
@@ -69,6 +103,12 @@ export const ApparelIcons = {
     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 3h12l-1 10 2 9h-5l-2-6-2 6H5l2-9-1-10z" />
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 5h12" />
+    </svg>
+  ),
+  Leggings: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 3h8l-1 8 2 10h-4l-1-7-1 7H7l2-10-1-8z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 5h8" />
     </svg>
   ),
   Socks: () => (
