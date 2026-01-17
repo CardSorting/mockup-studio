@@ -1053,5 +1053,81 @@ export const Icons = {
        <path d="M3 10h10l2-3h4v6h-4v4h-3v-4H6l-3 4z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
        <rect x="8" y="5" width="4" height="3" rx="1" strokeWidth={1.5} />
     </svg>
+  ),
+  // Additional Toys
+  SpinningTop: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M12 2l7 7-7 13-7-13 7-7z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M12 2v4" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M5 9h14" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" opacity="0.3"/>
+    </svg>
+  ),
+  SlimeJar: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M7 8h10v12a2 2 0 01-2 2H9a2 2 0 01-2-2V8z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M6 5h12v3H6z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M8 8c0 2 2 3 4 3s4-1 4 3" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" opacity="0.5"/>
+    </svg>
+  ),
+  FidgetSpinner: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="12" r="3" strokeWidth={1.5} />
+       <circle cx="12" cy="5" r="2" strokeWidth={1.5} />
+       <circle cx="6" cy="16" r="2" strokeWidth={1.5} />
+       <circle cx="18" cy="16" r="2" strokeWidth={1.5} />
+       <path d="M12 9v-2M9 13.5l-2 1M15 13.5l2 1" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  DollBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="6" y="2" width="12" height="20" rx="1" strokeWidth={1.5} />
+       <path d="M8 4h8v16H8z" strokeWidth={1.5} opacity="0.5"/>
+       <path d="M6 18h12" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  Binder: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="5" y="3" width="14" height="18" rx="1" strokeWidth={1.5} />
+       <path d="M8 3v18" strokeWidth={1.5} />
+       <circle cx="6.5" cy="6" r="0.5" fill="currentColor" />
+       <circle cx="6.5" cy="12" r="0.5" fill="currentColor" />
+       <circle cx="6.5" cy="18" r="0.5" fill="currentColor" />
+    </svg>
+  ),
+  RCController: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M4 12h16v8H4z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M6 12V8l2-4M18 12V8l-2-4" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <circle cx="8" cy="16" r="2" strokeWidth={1.5} />
+       <circle cx="16" cy="16" r="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  ChessBoard: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="3" y="3" width="18" height="18" strokeWidth={1.5} />
+       <path d="M9 3v18M15 3v18M3 9h18M3 15h18" strokeWidth={1.5} opacity="0.5"/>
+    </svg>
+  ),
+  DominoBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="8" width="16" height="8" rx="1" strokeWidth={1.5} />
+       <rect x="8" y="10" width="2" height="4" rx="0.5" strokeWidth={1.5} fill="currentColor" opacity="0.3"/>
+       <rect x="11" y="10" width="2" height="4" rx="0.5" strokeWidth={1.5} fill="currentColor" opacity="0.3"/>
+       <rect x="14" y="10" width="2" height="4" rx="0.5" strokeWidth={1.5} fill="currentColor" opacity="0.3"/>
+    </svg>
+  ),
+  MagicBall: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
+       <path d="M12 7l3 5h-6z" strokeWidth={1.5} fill="currentColor" opacity="0.3"/>
+    </svg>
+  ),
+  DartBoard: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
+       <circle cx="12" cy="12" r="6" strokeWidth={1.5} opacity="0.3"/>
+       <circle cx="12" cy="12" r="3" strokeWidth={1.5} opacity="0.5"/>
+       <circle cx="12" cy="12" r="1" fill="currentColor" />
+    </svg>
   )
 };

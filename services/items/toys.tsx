@@ -290,5 +290,95 @@ export const toysItems: MockupItem[] = [
     subjectNoun: 'water blaster',
     icon: <Icons.WaterBlaster />,
     category: 'Toys'
+  },
+  {
+    id: 'spinning_top',
+    label: 'Spinning Top',
+    description: 'Classic metal spinning top.',
+    formatSpec: 'classic metal spinning top toy',
+    subjectNoun: 'spinning top',
+    icon: <Icons.SpinningTop />,
+    category: 'Toys'
+  },
+  {
+    id: 'slime_jar',
+    label: 'Slime Jar',
+    description: 'Clear plastic jar of goo.',
+    formatSpec: 'clear plastic jar filled with colorful slime',
+    subjectNoun: 'slime jar',
+    icon: <Icons.SlimeJar />,
+    category: 'Toys'
+  },
+  {
+    id: 'fidget_spinner',
+    label: 'Fidget Spinner',
+    description: 'Three-pronged fidget spinner.',
+    formatSpec: 'tri-spinner fidget toy',
+    subjectNoun: 'fidget spinner',
+    icon: <Icons.FidgetSpinner />,
+    category: 'Toys'
+  },
+  {
+    id: 'doll_box',
+    label: 'Doll Box',
+    description: 'Tall window box for fashion doll.',
+    formatSpec: 'tall retail window box packaging for fashion doll',
+    subjectNoun: 'doll box',
+    icon: <Icons.DollBox />,
+    category: 'Toys'
+  },
+  {
+    id: 'card_binder',
+    label: 'Card Binder',
+    description: 'Collector trading card album.',
+    formatSpec: 'plastic trading card collector binder album',
+    subjectNoun: 'card binder',
+    icon: <Icons.Binder />,
+    category: 'Toys'
+  },
+  {
+    id: 'rc_controller',
+    label: 'RC Controller',
+    description: 'Remote control for RC car/drone.',
+    formatSpec: 'radio control transmitter remote',
+    subjectNoun: 'RC controller',
+    icon: <Icons.RCController />,
+    category: 'Toys'
+  },
+  {
+    id: 'chess_board',
+    label: 'Chess Board',
+    description: 'Folding wooden chess board.',
+    formatSpec: 'wooden chess board with pieces setup',
+    subjectNoun: 'chess board',
+    icon: <Icons.ChessBoard />,
+    category: 'Toys'
+  },
+  {
+    id: 'domino_box',
+    label: 'Domino Box',
+    description: 'Rectangular domino set box.',
+    formatSpec: 'rectangular wooden box for domino set',
+    subjectNoun: 'domino box',
+    icon: <Icons.DominoBox />,
+    category: 'Toys'
+  },
+  {
+    id: 'magic_ball',
+    label: 'Magic Ball',
+    description: 'Fortune-telling novelty ball.',
+    formatSpec: 'black plastic magic fortune telling ball',
+    subjectNoun: 'magic ball',
+    icon: <Icons.MagicBall />,
+    category: 'Toys'
+  },
+  {
+    id: 'dart_board',
+    label: 'Dart Board',
+    description: 'Bristle dartboard wall game.',
+    formatSpec: 'bristle dartboard hanging on wall',
+    subjectNoun: 'dart board',
+    icon: <Icons.DartBoard />,
+    category: 'Toys'
   }
 ];
