@@ -71,5 +71,62 @@ export const MedicalIcons = {
        <circle cx="9" cy="16" r="1.5" strokeWidth={1.5} />
        <circle cx="15" cy="16" r="1.5" strokeWidth={1.5} />
     </svg>
+  ),
+  MedicalDropper: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 3v5" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 8h6l1 12H8L9 8z" />
+       <rect x="10" y="3" width="4" height="3" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 13v4" opacity="0.5" />
+    </svg>
+  ),
+  NasalSpray: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 10h8v12H8z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 10V6c0-2 4-2 4 0v4" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 13h12" />
+    </svg>
+  ),
+  TestKit: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="5" y="8" width="14" height="8" rx="1" strokeWidth={1.5} />
+       <circle cx="9" cy="12" r="1.5" strokeWidth={1.5} />
+       <rect x="13" y="11" width="4" height="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  PharmacyBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 6h14l-1 16H6L5 6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 10h14" opacity="0.3"/>
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 6V4a1 1 0 011-1h4a1 1 0 011 1v2" opacity="0.5" />
+    </svg>
+  ),
+  Wristband: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <ellipse cx="12" cy="12" rx="8" ry="5" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 7v2" />
+       <rect x="10" y="10" width="4" height="4" rx="0.5" strokeWidth={1.5} />
+    </svg>
+  ),
+  PillOrganizer: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="2" y="8" width="20" height="8" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 8v8M10 8v8M14 8v8M18 8v8" />
+    </svg>
+  ),
+  DentalFloss: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 8h12v10a2 2 0 01-2 2H8a2 2 0 01-2-2V8z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 8c0-3 3-4 6-4s6 1 6 4" />
+    </svg>
+  ),
+  MaskItem: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="6" width="16" height="12" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 9c0 0 2 0 2 3s-2 3-2 3" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M22 9c0 0-2 0-2 3s2 3 2 3" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 10h12" opacity="0.3" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 14h12" opacity="0.3" />
+    </svg>
   )
 };

@@ -22,6 +22,24 @@ export const medicalItems: MockupItem[] = [
     category: 'Medical'
   },
   {
+    id: 'medical_dropper',
+    label: 'Dropper Bottle',
+    description: 'Amber glass medical dropper bottle.',
+    formatSpec: 'amber glass medical dropper bottle for tinctures',
+    subjectNoun: 'dropper bottle',
+    icon: <Icons.MedicalDropper />,
+    category: 'Medical'
+  },
+  {
+    id: 'nasal_spray',
+    label: 'Nasal Spray',
+    description: 'Plastic medical spray bottle.',
+    formatSpec: 'plastic nasal spray bottle',
+    subjectNoun: 'nasal spray',
+    icon: <Icons.NasalSpray />,
+    category: 'Medical'
+  },
+  {
     id: 'blister_pack',
     label: 'Blister Pack',
     description: 'Foil and plastic pill blister pack.',
@@ -49,12 +67,57 @@ export const medicalItems: MockupItem[] = [
     category: 'Medical'
   },
   {
+    id: 'test_kit',
+    label: 'Test Kit',
+    description: 'Medical rapid test cassette.',
+    formatSpec: 'plastic rapid lateral flow test cassette',
+    subjectNoun: 'test kit',
+    icon: <Icons.TestKit />,
+    category: 'Medical'
+  },
+  {
+    id: 'pharmacy_bag',
+    label: 'Pharmacy Bag',
+    description: 'Paper prescription bag.',
+    formatSpec: 'white paper pharmacy prescription bag',
+    subjectNoun: 'pharmacy bag',
+    icon: <Icons.PharmacyBag />,
+    category: 'Medical'
+  },
+  {
     id: 'medical_scrubs',
     label: 'Scrubs Top',
     description: 'V-neck medical scrubs top.',
     formatSpec: 'folded medical scrubs top uniform',
     subjectNoun: 'scrubs top',
     icon: <Icons.Scrubs />,
+    category: 'Medical'
+  },
+  {
+    id: 'patient_wristband',
+    label: 'Wristband',
+    description: 'Hospital patient identification band.',
+    formatSpec: 'plastic hospital patient ID wristband',
+    subjectNoun: 'wristband',
+    icon: <Icons.Wristband />,
+    category: 'Medical'
+  },
+  {
+    id: 'pill_organizer',
+    label: 'Pill Organizer',
+    description: 'Weekly plastic pill sorter.',
+    formatSpec: 'plastic weekly pill organizer box',
+    subjectNoun: 'pill organizer',
+    icon: <Icons.PillOrganizer />,
+    category: 'Medical'
+  },
+  {
+    id: 'dental_floss',
+    label: 'Dental Floss',
+    description: 'Plastic dental floss container.',
+    formatSpec: 'plastic dental floss container',
+    subjectNoun: 'floss container',
+    icon: <Icons.DentalFloss />,
     category: 'Medical'
   },
   {
@@ -100,6 +163,15 @@ export const medicalItems: MockupItem[] = [
     formatSpec: 'retail box packaging for surgical face masks',
     subjectNoun: 'mask box',
     icon: <Icons.MedicalMask />,
+    category: 'Medical'
+  },
+  {
+    id: 'surgical_mask',
+    label: 'Surgical Mask',
+    description: 'Pleated medical face mask.',
+    formatSpec: 'blue pleated surgical face mask',
+    subjectNoun: 'face mask',
+    icon: <Icons.MaskItem />,
     category: 'Medical'
   }
 ];
