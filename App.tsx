@@ -37,7 +37,7 @@ function App() {
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const presetCategories: (PresetCategory | 'All')[] = ['All', 'Studio', 'Lifestyle', 'Nature', 'Urban', 'Vintage'];
-  const productCategories: (MockupCategory | 'All')[] = ['All', 'Packaging', 'Food', 'Print', 'Apparel', 'Accessories', 'Home', 'Media', 'Toys', 'Sports', 'Jewelry', 'Acrylic'];
+  const productCategories: (MockupCategory | 'All')[] = ['All', 'Packaging', 'Food', 'Medical', 'Print', 'Apparel', 'Accessories', 'Home', 'Media', 'Toys', 'Sports', 'Jewelry', 'Acrylic'];
 
   // Icons for Categories
   const categoryIcons = {
@@ -54,6 +54,11 @@ function App() {
     Food: (
       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+      </svg>
+    ),
+    Medical: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v16m8-8H4" />
       </svg>
     ),
     Print: (
