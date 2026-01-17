@@ -40,12 +40,75 @@ export const vehicleItems: MockupItem[] = [
     category: 'Vehicles'
   },
   {
+    id: 'semi_truck',
+    label: 'Semi Truck',
+    description: 'Large 18-wheeler semi trailer truck.',
+    formatSpec: 'side view of a massive white 18-wheeler semi truck with trailer',
+    subjectNoun: 'semi truck',
+    icon: <Icons.SemiTruck />,
+    category: 'Vehicles'
+  },
+  {
+    id: 'tanker_truck',
+    label: 'Tanker Truck',
+    description: 'Liquid transport tanker truck.',
+    formatSpec: 'chrome liquid transport tanker truck trailer',
+    subjectNoun: 'tanker truck',
+    icon: <Icons.Tanker />,
+    category: 'Vehicles'
+  },
+  {
+    id: 'dump_truck',
+    label: 'Dump Truck',
+    description: 'Construction dump truck.',
+    formatSpec: 'yellow heavy construction dump truck',
+    subjectNoun: 'dump truck',
+    icon: <Icons.DumpTruck />,
+    category: 'Vehicles'
+  },
+  {
     id: 'city_bus',
     label: 'City Bus',
     description: 'City transit bus advertisement.',
     formatSpec: 'side advertisement panel on a city transit bus',
     subjectNoun: 'city bus',
     icon: <Icons.Bus />,
+    category: 'Vehicles'
+  },
+  {
+    id: 'school_bus',
+    label: 'School Bus',
+    description: 'Classic yellow school bus.',
+    formatSpec: 'classic yellow school bus side view',
+    subjectNoun: 'school bus',
+    icon: <Icons.SchoolBus />,
+    category: 'Vehicles'
+  },
+  {
+    id: 'ambulance',
+    label: 'Ambulance',
+    description: 'Emergency ambulance vehicle.',
+    formatSpec: 'modern white emergency ambulance van',
+    subjectNoun: 'ambulance',
+    icon: <Icons.Ambulance />,
+    category: 'Vehicles'
+  },
+  {
+    id: 'police_car',
+    label: 'Police Car',
+    description: 'Police interceptor vehicle.',
+    formatSpec: 'black and white police interceptor car with light bar',
+    subjectNoun: 'police car',
+    icon: <Icons.PoliceCar />,
+    category: 'Vehicles'
+  },
+  {
+    id: 'fire_truck',
+    label: 'Fire Truck',
+    description: 'Red fire engine truck.',
+    formatSpec: 'large red fire engine truck',
+    subjectNoun: 'fire truck',
+    icon: <Icons.FireTruck />,
     category: 'Vehicles'
   },
   {
@@ -94,6 +157,24 @@ export const vehicleItems: MockupItem[] = [
     category: 'Vehicles'
   },
   {
+    id: 'atv',
+    label: 'ATV',
+    description: 'All-terrain quad bike.',
+    formatSpec: 'off-road 4-wheeler ATV quad bike',
+    subjectNoun: 'ATV',
+    icon: <Icons.ATV />,
+    category: 'Vehicles'
+  },
+  {
+    id: 'snowmobile',
+    label: 'Snowmobile',
+    description: 'Winter snowmobile sled.',
+    formatSpec: 'winter sport snowmobile on snow',
+    subjectNoun: 'snowmobile',
+    icon: <Icons.Snowmobile />,
+    category: 'Vehicles'
+  },
+  {
     id: 'rv_camper',
     label: 'RV Camper',
     description: 'Recreational vehicle motorhome.',
@@ -109,6 +190,15 @@ export const vehicleItems: MockupItem[] = [
     formatSpec: 'exterior side of a modern silver subway train car',
     subjectNoun: 'subway car',
     icon: <Icons.Subway />,
+    category: 'Vehicles'
+  },
+  {
+    id: 'train_locomotive',
+    label: 'Train Engine',
+    description: 'Diesel locomotive train engine.',
+    formatSpec: 'powerful diesel locomotive train engine',
+    subjectNoun: 'train engine',
+    icon: <Icons.Train />,
     category: 'Vehicles'
   },
   {
@@ -139,12 +229,39 @@ export const vehicleItems: MockupItem[] = [
     category: 'Vehicles'
   },
   {
+    id: 'hot_air_balloon',
+    label: 'Hot Air Balloon',
+    description: 'Large hot air balloon envelope.',
+    formatSpec: 'colorful giant hot air balloon in the sky',
+    subjectNoun: 'hot air balloon',
+    icon: <Icons.HotAirBalloon />,
+    category: 'Vehicles'
+  },
+  {
+    id: 'blimp',
+    label: 'Blimp',
+    description: 'Aerial advertising blimp.',
+    formatSpec: 'large aerial advertising blimp airship',
+    subjectNoun: 'blimp',
+    icon: <Icons.Blimp />,
+    category: 'Vehicles'
+  },
+  {
     id: 'boat_hull',
     label: 'Speed Boat',
     description: 'Motorboat hull branding.',
     formatSpec: 'side hull of a modern recreational motorboat',
     subjectNoun: 'speed boat',
     icon: <Icons.Boat />,
+    category: 'Vehicles'
+  },
+  {
+    id: 'yacht',
+    label: 'Luxury Yacht',
+    description: 'Large luxury yacht profile.',
+    formatSpec: 'side profile of a large white luxury yacht on water',
+    subjectNoun: 'yacht',
+    icon: <Icons.Yacht />,
     category: 'Vehicles'
   },
   {
@@ -181,6 +298,15 @@ export const vehicleItems: MockupItem[] = [
     formatSpec: 'classic yellow city taxi cab',
     subjectNoun: 'taxi',
     icon: <Icons.Taxi />,
+    category: 'Vehicles'
+  },
+  {
+    id: 'tuk_tuk',
+    label: 'Tuk Tuk',
+    description: 'Auto rickshaw taxi.',
+    formatSpec: 'auto rickshaw tuk tuk vehicle',
+    subjectNoun: 'tuk tuk',
+    icon: <Icons.TukTuk />,
     category: 'Vehicles'
   },
   {

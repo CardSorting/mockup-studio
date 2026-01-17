@@ -182,5 +182,124 @@ export const VehicleIcons = {
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 13l2-4h3" />
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 18h18" opacity="0.3"/>
     </svg>
+  ),
+  Ambulance: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="3" y="6" width="18" height="11" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 11h18" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 7v4m-2-2h4" />
+       <circle cx="7" cy="17" r="2" strokeWidth={1.5} />
+       <circle cx="17" cy="17" r="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  PoliceCar: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 12h14l-2.5-5h-9L5 12z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 12h16v4a1 1 0 01-1 1H5a1 1 0 01-1-1v-4z" />
+       <rect x="10" y="5" width="4" height="1" strokeWidth={1.5} fill="currentColor" />
+       <circle cx="7" cy="17" r="2" strokeWidth={1.5} />
+       <circle cx="17" cy="17" r="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  FireTruck: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="2" y="8" width="16" height="9" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M18 11h4v6h-4z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 8l10-4" />
+       <circle cx="6" cy="17" r="2" strokeWidth={1.5} />
+       <circle cx="14" cy="17" r="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  SchoolBus: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="2" y="6" width="20" height="11" rx="2" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 12h20" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M22 14v3" />
+       <circle cx="6" cy="17" r="2" strokeWidth={1.5} />
+       <circle cx="18" cy="17" r="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  SemiTruck: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="14" y="8" width="8" height="9" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 6h12v11H2z" />
+       <circle cx="5" cy="17" r="2" strokeWidth={1.5} />
+       <circle cx="9" cy="17" r="2" strokeWidth={1.5} />
+       <circle cx="18" cy="17" r="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  Tanker: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="16" y="10" width="6" height="7" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 8h12v9H2z" rx="3" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M14 10h2" />
+       <circle cx="6" cy="17" r="2" strokeWidth={1.5} />
+       <circle cx="10" cy="17" r="2" strokeWidth={1.5} />
+       <circle cx="19" cy="17" r="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  DumpTruck: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 10h6v7h-6z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 6l12 3v5H2z" />
+       <circle cx="19" cy="17" r="2" strokeWidth={1.5} />
+       <circle cx="6" cy="17" r="2" strokeWidth={1.5} />
+       <circle cx="10" cy="17" r="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  Train: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="6" y="4" width="12" height="16" rx="2" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 16h12" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 20l-2 2" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 20l2 2" />
+       <circle cx="12" cy="12" r="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  Yacht: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 14l4 5h12l4-5H2z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 14V8l12 6" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 8V5h4v3" />
+    </svg>
+  ),
+  HotAirBalloon: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2C7.58 2 4 5.58 4 10c0 4.42 4 8 8 10s8-3.58 8-8c0-4.42-3.58-8-8-8z" />
+       <rect x="10" y="20" width="4" height="3" rx="1" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2v18" opacity="0.3"/>
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 10h16" opacity="0.3"/>
+    </svg>
+  ),
+  Blimp: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <ellipse cx="12" cy="10" rx="10" ry="6" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 10h8" opacity="0.3"/>
+       <rect x="10" y="16" width="4" height="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  Snowmobile: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 14l3-2h5l4 2h4" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 18h8" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 18h8l2-2" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M14 8l-2 4" />
+    </svg>
+  ),
+  ATV: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="6" cy="16" r="3" strokeWidth={1.5} />
+       <circle cx="18" cy="16" r="3" strokeWidth={1.5} />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 16l4-6h4l4 6" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 10V7h4" />
+    </svg>
+  ),
+  TukTuk: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 10h-6l-2 4v4h10v-4z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 10L10 4h6" />
+       <circle cx="18" cy="18" r="2" strokeWidth={1.5} />
+       <circle cx="6" cy="18" r="2" strokeWidth={1.5} />
+    </svg>
   )
 };
