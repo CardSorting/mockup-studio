@@ -200,5 +200,95 @@ export const toysItems: MockupItem[] = [
     subjectNoun: 'game cartridge',
     icon: <Icons.GameCartridge />,
     category: 'Toys'
+  },
+  {
+    id: 'card_sleeve',
+    label: 'Card Sleeve',
+    description: 'Protective trading card sleeve.',
+    formatSpec: 'single trading card in a protective sleeve',
+    subjectNoun: 'card sleeve',
+    icon: <Icons.CardSleeve />,
+    category: 'Toys'
+  },
+  {
+    id: 'puzzle_cube',
+    label: 'Puzzle Cube',
+    description: '3x3 twisty puzzle cube.',
+    formatSpec: '3x3 twisty puzzle cube',
+    subjectNoun: 'puzzle cube',
+    icon: <Icons.PuzzleCube />,
+    category: 'Toys'
+  },
+  {
+    id: 'lunchbox',
+    label: 'Retro Lunchbox',
+    description: 'Metal tin lunchbox with handle.',
+    formatSpec: 'retro metal tin lunchbox with handle',
+    subjectNoun: 'lunchbox',
+    icon: <Icons.Lunchbox />,
+    category: 'Toys'
+  },
+  {
+    id: 'dough_tub',
+    label: 'Dough Tub',
+    description: 'Plastic modeling dough container.',
+    formatSpec: 'yellow plastic modeling dough tub container',
+    subjectNoun: 'dough tub',
+    icon: <Icons.DoughTub />,
+    category: 'Toys'
+  },
+  {
+    id: 'balloon',
+    label: 'Balloon',
+    description: 'Inflated latex party balloon.',
+    formatSpec: 'inflated latex party balloon',
+    subjectNoun: 'balloon',
+    icon: <Icons.Balloon />,
+    category: 'Toys'
+  },
+  {
+    id: 'kite',
+    label: 'Diamond Kite',
+    description: 'Classic diamond-shaped kite.',
+    formatSpec: 'classic diamond shaped kite flying',
+    subjectNoun: 'kite',
+    icon: <Icons.Kite />,
+    category: 'Toys'
+  },
+  {
+    id: 'arcade_stick',
+    label: 'Arcade Stick',
+    description: 'Arcade fight stick controller.',
+    formatSpec: 'arcade fight stick controller',
+    subjectNoun: 'arcade stick',
+    icon: <Icons.ArcadeStick />,
+    category: 'Toys'
+  },
+  {
+    id: 'wooden_block',
+    label: 'Toy Block',
+    description: 'Wooden alphabet building block.',
+    formatSpec: 'wooden alphabet building block',
+    subjectNoun: 'wooden block',
+    icon: <Icons.ToyBlock />,
+    category: 'Toys'
+  },
+  {
+    id: 'paddleball',
+    label: 'Paddleball',
+    description: 'Wooden paddle with ball on string.',
+    formatSpec: 'wooden paddleball toy',
+    subjectNoun: 'paddleball',
+    icon: <Icons.Paddleball />,
+    category: 'Toys'
+  },
+  {
+    id: 'water_blaster',
+    label: 'Water Blaster',
+    description: 'Plastic water squirt gun.',
+    formatSpec: 'plastic water blaster squirt gun toy',
+    subjectNoun: 'water blaster',
+    icon: <Icons.WaterBlaster />,
+    category: 'Toys'
   }
 ];

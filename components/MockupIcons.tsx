@@ -981,5 +981,77 @@ export const Icons = {
        <circle cx="12" cy="12" r="3" strokeWidth={1.5} />
        <path d="M12 4v-2" strokeWidth={1.5} />
     </svg>
+  ),
+  CardSleeve: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="6" y="4" width="12" height="16" rx="1" strokeWidth={1.5} />
+       <path d="M6 4h12" strokeWidth={3} strokeOpacity="0.1" />
+    </svg>
+  ),
+  PuzzleCube: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M12 3l7 4v10l-7 4-7-4V7z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M12 3v18M12 12l7-4M12 12l-7-4" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M5 9l14 0" strokeWidth={1.5} strokeDasharray="1 1" opacity="0.5"/> 
+    </svg>
+  ),
+  Lunchbox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="7" width="16" height="12" rx="2" strokeWidth={1.5} />
+       <path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2" strokeWidth={1.5} />
+       <path d="M12 13h.01" strokeWidth={3} strokeLinecap="round"/>
+    </svg>
+  ),
+  DoughTub: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M6 8l1 12h10l1-12H6z" strokeWidth={1.5} />
+       <ellipse cx="12" cy="8" rx="6" ry="2" strokeWidth={1.5} />
+       <path d="M12 8v-2" strokeWidth={1.5} />
+    </svg>
+  ),
+  Balloon: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M12 3c-4 0-7 4-7 9 0 4 3 7 7 7s7-3 7-7c0-5-3-9-7-9z" strokeWidth={1.5} />
+       <path d="M12 19v3" strokeWidth={1.5} />
+       <path d="M9 7c1-2 4-2 5 0" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  Kite: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M12 2l7 8-7 12-7-12 7-8z" strokeWidth={1.5} />
+       <path d="M12 2v20M5 10h14" strokeWidth={1.5} opacity="0.5"/>
+       <path d="M12 22s2 2 2 4" strokeWidth={1.5} />
+    </svg>
+  ),
+  ArcadeStick: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="3" y="10" width="18" height="10" rx="2" strokeWidth={1.5} />
+       <circle cx="7" cy="15" r="3" strokeWidth={1.5} opacity="0.3" />
+       <path d="M7 15V6" strokeWidth={1.5} />
+       <circle cx="7" cy="5" r="1.5" fill="currentColor" />
+       <circle cx="15" cy="13" r="1" fill="currentColor" />
+       <circle cx="18" cy="13" r="1" fill="currentColor" />
+       <circle cx="15" cy="16" r="1" fill="currentColor" />
+       <circle cx="18" cy="16" r="1" fill="currentColor" />
+    </svg>
+  ),
+  ToyBlock: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="5" y="5" width="14" height="14" rx="1" strokeWidth={1.5} />
+       <rect x="8" y="8" width="8" height="8" strokeWidth={1.5} />
+    </svg>
+  ),
+  Paddleball: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="9" r="6" strokeWidth={1.5} />
+       <path d="M12 15v6" strokeWidth={1.5} strokeLinecap="round" />
+       <circle cx="12" cy="9" r="1" fill="currentColor" />
+    </svg>
+  ),
+  WaterBlaster: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M3 10h10l2-3h4v6h-4v4h-3v-4H6l-3 4z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+       <rect x="8" y="5" width="4" height="3" rx="1" strokeWidth={1.5} />
+    </svg>
   )
 };
