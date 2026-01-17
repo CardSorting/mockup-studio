@@ -13,6 +13,7 @@ import { FoodIcons } from './icons/FoodIcons';
 import { MedicalIcons } from './icons/MedicalIcons';
 import { SignIcons } from './icons/SignIcons';
 import { StickerIcons } from './icons/StickerIcons';
+import { VehicleIcons } from './icons/VehicleIcons';
 
 export const Icons = {
   ...ApparelIcons,
@@ -28,5 +29,6 @@ export const Icons = {
   ...FoodIcons,
   ...MedicalIcons,
   ...SignIcons,
-  ...StickerIcons
+  ...StickerIcons,
+  ...VehicleIcons
 };
