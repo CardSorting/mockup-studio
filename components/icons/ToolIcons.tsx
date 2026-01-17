@@ -69,5 +69,80 @@ export const ToolIcons = {
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 6h12l2 12H4L6 6z" transform="rotate(90 12 12)" />
       <rect x="16" y="8" width="4" height="8" rx="1" strokeWidth={1.5} transform="rotate(90 12 12)" />
     </svg>
+  ),
+  Screwdriver: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M14 20l-2 2-2-2 4-14h-4" transform="rotate(-45 12 12)" />
+      <rect x="10" y="14" width="4" height="8" rx="1" strokeWidth={1.5} transform="rotate(-45 12 12)" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2l0 10" transform="rotate(-45 12 12)"/>
+    </svg>
+  ),
+  Pliers: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8c2-4 6-6 6-6M12 8c-2-4-6-6-6-6" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8l4 14-3 1-1-6" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8l-4 14 3 1 1-6" />
+    </svg>
+  ),
+  UtilityKnife: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="6" y="10" width="16" height="6" rx="1" strokeWidth={1.5} transform="rotate(-15 14 13)" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 15l4-1" transform="rotate(-15 4 14.5)" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 10l-4 4" transform="rotate(-15 4 12)" />
+    </svg>
+  ),
+  Level: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="2" y="8" width="20" height="8" rx="1" strokeWidth={1.5} />
+      <circle cx="12" cy="12" r="2" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 8v8" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 8v8" />
+    </svg>
+  ),
+  TrafficCone: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 3L5 20h14L12 3z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 20h16" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 14h6" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10.5 9h3" />
+    </svg>
+  ),
+  JerryCan: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="5" y="6" width="14" height="16" rx="2" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 6V4a2 2 0 00-2-2h-2a2 2 0 00-2 2v2" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 12l3-6" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 10h14" opacity="0.3"/>
+    </svg>
+  ),
+  WorkGloves: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 20V9a2 2 0 012-2h1a2 2 0 012 2v1" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 9a2 2 0 012-2h1a2 2 0 012 2v7" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 12a2 2 0 012-2h1a2 2 0 012 2v8a2 2 0 01-2 2H7" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 14l3 3" />
+    </svg>
+  ),
+  Padlock: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="6" y="10" width="12" height="12" rx="2" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 10V6a4 4 0 018 0v4" />
+      <circle cx="12" cy="16" r="1.5" strokeWidth={1.5} />
+    </svg>
+  ),
+  CircularSaw: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="12" cy="12" r="8" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 12l4-4" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 12H6" />
+      <rect x="4" y="18" width="16" height="4" rx="1" strokeWidth={1.5} />
+    </svg>
+  ),
+  SafetyVest: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v16M5 4l2 16h10l2-16H5z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 14h14" opacity="0.5"/>
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 10l5 4 5-4" />
+    </svg>
   )
 };
