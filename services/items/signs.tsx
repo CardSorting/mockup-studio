@@ -22,6 +22,15 @@ export const signItems: MockupItem[] = [
     category: 'Signs'
   },
   {
+    id: 'digital_kiosk',
+    label: 'Digital Kiosk',
+    description: 'Freestanding digital touchscreen totem.',
+    formatSpec: 'vertical touchscreen digital information kiosk display in a shopping mall',
+    subjectNoun: 'digital kiosk',
+    icon: <Icons.DigitalKiosk />,
+    category: 'Signs'
+  },
+  {
     id: 'bus_stop_ad',
     label: 'Bus Stop Ad',
     description: 'Glass shelter advertising poster.',
@@ -64,6 +73,24 @@ export const signItems: MockupItem[] = [
     formatSpec: 'wooden A-frame sidewalk sandwich board sign',
     subjectNoun: 'A-frame sign',
     icon: <Icons.AFrame />,
+    category: 'Signs'
+  },
+  {
+    id: 'chalkboard_sign',
+    label: 'Chalkboard Sign',
+    description: 'Rustic wooden A-frame chalkboard.',
+    formatSpec: 'rustic wooden A-frame chalkboard sidewalk sign with chalk art',
+    subjectNoun: 'chalkboard sign',
+    icon: <Icons.Chalkboard />,
+    category: 'Signs'
+  },
+  {
+    id: 'menu_board',
+    label: 'Menu Board',
+    description: 'Hanging cafe menu board.',
+    formatSpec: 'hanging cafe menu board signage behind a counter',
+    subjectNoun: 'menu board',
+    icon: <Icons.MenuBoard />,
     category: 'Signs'
   },
   {
@@ -112,12 +139,66 @@ export const signItems: MockupItem[] = [
     category: 'Signs'
   },
   {
+    id: 'lightbox_poster',
+    label: 'Lightbox',
+    description: 'Illuminated movie poster box.',
+    formatSpec: 'illuminated movie poster lightbox frame on a wall',
+    subjectNoun: 'lightbox poster',
+    icon: <Icons.Lightbox />,
+    category: 'Signs'
+  },
+  {
+    id: 'marquee_sign',
+    label: 'Marquee',
+    description: 'Vintage cinema marquee sign.',
+    formatSpec: 'vintage cinema marquee sign with glowing bulb letters',
+    subjectNoun: 'marquee sign',
+    icon: <Icons.Marquee />,
+    category: 'Signs'
+  },
+  {
     id: 'rollup_banner',
     label: 'Roll-up Banner',
     description: 'Retractable standing event banner.',
     formatSpec: 'vertical retractable roll-up event banner stand',
     subjectNoun: 'roll-up banner',
     icon: <Icons.RollUpBanner />,
+    category: 'Signs'
+  },
+  {
+    id: 'feather_flag',
+    label: 'Feather Flag',
+    description: 'Teardrop marketing banner.',
+    formatSpec: 'teardrop marketing feather flag banner on a pole',
+    subjectNoun: 'feather flag',
+    icon: <Icons.FeatherFlag />,
+    category: 'Signs'
+  },
+  {
+    id: 'fence_banner',
+    label: 'Fence Banner',
+    description: 'Construction mesh fence banner.',
+    formatSpec: 'printed mesh banner attached to a temporary construction chain-link fence',
+    subjectNoun: 'fence banner',
+    icon: <Icons.FenceBanner />,
+    category: 'Signs'
+  },
+  {
+    id: 'trade_show_backdrop',
+    label: 'Event Backdrop',
+    description: 'Large curved trade show display.',
+    formatSpec: 'large curved trade show display backdrop wall',
+    subjectNoun: 'backdrop',
+    icon: <Icons.Backdrop />,
+    category: 'Signs'
+  },
+  {
+    id: 'podium_counter',
+    label: 'Event Podium',
+    description: 'Branded trade show counter.',
+    formatSpec: 'branded trade show podium counter',
+    subjectNoun: 'podium counter',
+    icon: <Icons.Podium />,
     category: 'Signs'
   },
   {
@@ -139,12 +220,66 @@ export const signItems: MockupItem[] = [
     category: 'Signs'
   },
   {
+    id: 'table_stand',
+    label: 'Tabletop Sign',
+    description: 'Acrylic tabletop display stand.',
+    formatSpec: 'acrylic tabletop display stand holder on a restaurant table',
+    subjectNoun: 'tabletop sign',
+    icon: <Icons.TableStand />,
+    category: 'Signs'
+  },
+  {
+    id: 'office_door_sign',
+    label: 'Door Plate',
+    description: 'Office door nameplate.',
+    formatSpec: 'metal office door nameplate sign',
+    subjectNoun: 'door nameplate',
+    icon: <Icons.DoorPlate />,
+    category: 'Signs'
+  },
+  {
+    id: 'wayfinding_sign',
+    label: 'Wayfinding',
+    description: 'Directional signage post.',
+    formatSpec: 'directional wayfinding signage post with arrows',
+    subjectNoun: 'wayfinding sign',
+    icon: <Icons.Wayfinding />,
+    category: 'Signs'
+  },
+  {
     id: 'floor_decal',
     label: 'Floor Decal',
     description: 'Adhesive vinyl floor graphic.',
     formatSpec: 'vinyl floor decal sticker on polished concrete',
     subjectNoun: 'floor decal',
     icon: <Icons.FloorDecal />,
+    category: 'Signs'
+  },
+  {
+    id: 'shelf_wobbler',
+    label: 'Shelf Wobbler',
+    description: 'Retail shelf edge tag.',
+    formatSpec: 'retail shelf talker wobbler sign attached to a grocery store shelf edge',
+    subjectNoun: 'shelf wobbler',
+    icon: <Icons.ShelfWobbler />,
+    category: 'Signs'
+  },
+  {
+    id: 'car_magnet',
+    label: 'Car Magnet',
+    description: 'Magnetic vehicle door sign.',
+    formatSpec: 'magnetic advertising sign attached to the side door of a white van',
+    subjectNoun: 'car magnet',
+    icon: <Icons.CarMagnet />,
+    category: 'Signs'
+  },
+  {
+    id: 'monument_sign',
+    label: 'Monument Sign',
+    description: 'Ground-level stone entrance sign.',
+    formatSpec: 'stone and stucco monument entrance sign on a manicured lawn',
+    subjectNoun: 'monument sign',
+    icon: <Icons.MonumentSign />,
     category: 'Signs'
   },
   {
