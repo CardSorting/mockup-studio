@@ -88,6 +88,15 @@ export const electronicsItems: MockupItem[] = [
     category: 'Electronics'
   },
   {
+    id: 'clamshell_handheld',
+    label: 'Clamshell Console',
+    description: 'Dual screen clamshell handheld.',
+    formatSpec: 'closed lid of a dual screen clamshell portable gaming console',
+    subjectNoun: 'handheld console',
+    icon: <Icons.ClamshellHandheld />,
+    category: 'Electronics'
+  },
+  {
     id: 'modern_handheld',
     label: 'Modern Handheld',
     description: 'Wide pro handheld gaming PC.',
@@ -124,6 +133,15 @@ export const electronicsItems: MockupItem[] = [
     category: 'Electronics'
   },
   {
+    id: 'racing_wheel',
+    label: 'Racing Wheel',
+    description: 'Sim racing steering wheel.',
+    formatSpec: 'center plate of a professional sim racing steering wheel',
+    subjectNoun: 'racing wheel',
+    icon: <Icons.RacingWheel />,
+    category: 'Electronics'
+  },
+  {
     id: 'crt_monitor',
     label: 'CRT TV',
     description: 'Retro CRT gaming television.',
@@ -134,6 +152,24 @@ export const electronicsItems: MockupItem[] = [
   },
 
   // --- PERIPHERALS & TECH ---
+  {
+    id: 'gaming_chair',
+    label: 'Gaming Chair',
+    description: 'Racer style gaming chair.',
+    formatSpec: 'backrest of a racer style gaming chair',
+    subjectNoun: 'gaming chair',
+    icon: <Icons.GamingChair />,
+    category: 'Electronics'
+  },
+  {
+    id: 'streaming_mic',
+    label: 'Stream Mic',
+    description: 'Broadcast quality desktop microphone.',
+    formatSpec: 'professional broadcast desktop microphone',
+    subjectNoun: 'microphone',
+    icon: <Icons.Microphone />,
+    category: 'Electronics'
+  },
   {
     id: 'smartphone_screen',
     label: 'Smartphone',

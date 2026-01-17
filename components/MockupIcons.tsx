@@ -15,6 +15,7 @@ import { SignIcons } from './icons/SignIcons';
 import { StickerIcons } from './icons/StickerIcons';
 import { VehicleIcons } from './icons/VehicleIcons';
 import { TechIcons } from './icons/TechIcons';
+import { AnimeIcons } from './icons/AnimeIcons';
 
 export const Icons = {
   ...ApparelIcons,
@@ -32,5 +33,6 @@ export const Icons = {
   ...SignIcons,
   ...StickerIcons,
   ...VehicleIcons,
-  ...TechIcons
+  ...TechIcons,
+  ...AnimeIcons
 };

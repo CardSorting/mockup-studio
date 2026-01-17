@@ -98,6 +98,13 @@ export const TechIcons = {
       <circle cx="15" cy="13" r="0.5" fill="currentColor" />
     </svg>
   ),
+  ClamshellHandheld: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="5" y="4" width="14" height="12" rx="2" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 16l14 0" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 16l2 4h10l2-4" />
+    </svg>
+  ),
   ModernHandheld: () => (
     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
       <rect x="2" y="6" width="20" height="12" rx="2" strokeWidth={1.5} />
@@ -188,6 +195,32 @@ export const TechIcons = {
       <rect x="3" y="4" width="18" height="14" rx="2" strokeWidth={1.5} />
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 7h12v8H6z" opacity="0.3"/>
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 18h2v2h-2z" />
+    </svg>
+  ),
+  Microphone: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="9" y="2" width="6" height="12" rx="3" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 14v4" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 21h8" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 10v1a7 7 0 0014 0v-1" />
+    </svg>
+  ),
+  RacingWheel: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="12" cy="12" r="8" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 12V4" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 12l-6 4" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 12l6 4" />
+      <rect x="10" y="10" width="4" height="4" rx="1" strokeWidth={1.5} fill="currentColor" />
+    </svg>
+  ),
+  GamingChair: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 3h10v12a2 2 0 01-2 2H9a2 2 0 01-2-2V3z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 17v4" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 21h8" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 10h2" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 10h2" />
     </svg>
   )
 };
