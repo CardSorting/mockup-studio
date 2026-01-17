@@ -63,5 +63,63 @@ export const PetIcons = {
       <circle cx="5" cy="11" r="2" strokeWidth={1.5} />
       <circle cx="19" cy="11" r="2" strokeWidth={1.5} />
     </svg>
+  ),
+  PetCarrier: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 10h14v10a2 2 0 01-2 2H7a2 2 0 01-2-2V10z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 10V6a4 4 0 018 0v4" />
+      <circle cx="12" cy="15" r="2" strokeWidth={1.5} opacity="0.5"/>
+    </svg>
+  ),
+  DogHoodie: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 8l-2 4v6h14v-6l-2-4" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2a4 4 0 00-4 4v2h8V6a4 4 0 00-4-4z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 13h6" opacity="0.3"/>
+    </svg>
+  ),
+  TreatJar: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 10h10v10a2 2 0 01-2 2H9a2 2 0 01-2-2V10z" />
+      <rect x="6" y="6" width="12" height="4" rx="1" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4v2" />
+      <circle cx="12" cy="15" r="2" strokeWidth={1.5} opacity="0.5"/>
+    </svg>
+  ),
+  WasteBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="7" y="6" width="10" height="14" rx="5" strokeWidth={1.5} />
+      <circle cx="12" cy="13" r="2" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6V3" />
+      <circle cx="12" cy="3" r="1" strokeWidth={1.5} />
+    </svg>
+  ),
+  FeedingMat: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="3" y="6" width="18" height="12" rx="2" strokeWidth={1.5} />
+      <circle cx="9" cy="12" r="2" strokeWidth={1.5} opacity="0.3" strokeDasharray="1 1"/>
+      <circle cx="15" cy="12" r="2" strokeWidth={1.5} opacity="0.3" strokeDasharray="1 1"/>
+    </svg>
+  ),
+  CatHouse: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 10l8-6 8 6v10a2 2 0 01-2 2H6a2 2 0 01-2-2V10z" />
+      <circle cx="12" cy="15" r="3" strokeWidth={1.5} />
+    </svg>
+  ),
+  DogRaincoat: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 8h16l-1 12H5L4 8z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 8V6a4 4 0 018 0v2" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8v12" opacity="0.3"/>
+    </svg>
+  ),
+  FishTank: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="3" y="6" width="18" height="12" rx="2" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 10h18" opacity="0.3"/>
+      <circle cx="8" cy="13" r="1" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 13l2-1" opacity="0.5"/>
+    </svg>
   )
 };
