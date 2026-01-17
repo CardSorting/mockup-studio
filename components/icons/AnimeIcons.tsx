@@ -95,5 +95,116 @@ export const AnimeIcons = {
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 14l6 0" opacity="0.5"/>
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 9v5" />
     </svg>
+  ),
+  CosplayWig: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 3c-4 0-7 3-7 8v5a2 2 0 002 2h10a2 2 0 002-2v-5c0-5-3-8-7-8z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 3v10" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 18v3M16 18v3" />
+    </svg>
+  ),
+  RubberStrap: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6v-2" />
+      <circle cx="12" cy="3" r="1" strokeWidth={1.5} />
+      <rect x="8" y="6" width="8" height="12" rx="2" strokeWidth={1.5} />
+      <circle cx="12" cy="10" r="1" opacity="0.3" strokeWidth={1.5}/>
+    </svg>
+  ),
+  ArtBook: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="3" width="16" height="18" rx="1" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 3v18" />
+      <circle cx="10" cy="10" r="2" strokeWidth={1.5} opacity="0.5" />
+    </svg>
+  ),
+  BluRayBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 6h12l4 4v10H8l-4-4V6z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 10h12" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 6v4" />
+    </svg>
+  ),
+  MochiPlush: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <ellipse cx="12" cy="13" rx="7" ry="6" strokeWidth={1.5} />
+      <circle cx="9" cy="12" r="0.5" fill="currentColor" />
+      <circle cx="15" cy="12" r="0.5" fill="currentColor" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M11 13h2" />
+    </svg>
+  ),
+  TicketHolder: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 4h10v16H7z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 4l-4 6" opacity="0.3" />
+      <circle cx="12" cy="4" r="1.5" strokeWidth={1.5} fill="white" />
+    </svg>
+  ),
+  CafeCoaster: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="12" cy="12" r="8" strokeWidth={1.5} />
+      <circle cx="12" cy="12" r="6" strokeWidth={1.5} strokeDasharray="1 2" opacity="0.5" />
+    </svg>
+  ),
+  Shitajiki: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="5" y="4" width="14" height="16" rx="1" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 4l14 16" opacity="0.1"/>
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 4L5 20" opacity="0.1"/>
+    </svg>
+  ),
+  Sensu: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 14c0-5.5 4.5-10 10-10s10 4.5 10 10" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 20v-6" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 20l-4-4" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 20l4-4" />
+    </svg>
+  ),
+  Kinchaku: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 9l2-3h6l2 3v10a2 2 0 01-2 2H9a2 2 0 01-2-2V9z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 9l2-3" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 9l-2-3" />
+      <circle cx="12" cy="14" r="1.5" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  LightNovel: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="6" y="4" width="12" height="16" rx="1" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M18 4v16" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 15h12" strokeDasharray="1 1" opacity="0.5"/>
+    </svg>
+  ),
+  PlushMascot: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="12" cy="11" r="5" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6V3" />
+      <circle cx="12" cy="3" r="1" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 16l-2 3" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M14 16l2 3" />
+    </svg>
+  ),
+  Cheki: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="6" y="4" width="12" height="16" rx="1" strokeWidth={1.5} />
+      <rect x="8" y="6" width="8" height="10" strokeWidth={1.5} />
+    </svg>
+  ),
+  Rosette: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="12" cy="10" r="5" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 15l-3 6 3-2 3 2-3-6" />
+      <circle cx="12" cy="10" r="2" strokeWidth={1.5} opacity="0.3" />
+    </svg>
+  ),
+  AcrylicClock: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="12" cy="12" r="8" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 12V8" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 12l3 3" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 20l2-2" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 20l-2-2" />
+    </svg>
   )
 };

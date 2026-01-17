@@ -137,5 +137,140 @@ export const animeItems: MockupItem[] = [
     subjectNoun: 'can badge',
     icon: <Icons.Pin />,
     category: 'Anime'
+  },
+  {
+    id: 'cosplay_wig',
+    label: 'Cosplay Wig',
+    description: 'Styled character wig on head.',
+    formatSpec: 'colorful styled cosplay wig on a mannequin head',
+    subjectNoun: 'cosplay wig',
+    icon: <Icons.CosplayWig />,
+    category: 'Anime'
+  },
+  {
+    id: 'rubber_strap',
+    label: 'Rubber Strap',
+    description: 'PVC rubber keychain charm.',
+    formatSpec: 'soft PVC rubber character strap keychain',
+    subjectNoun: 'rubber strap',
+    icon: <Icons.RubberStrap />,
+    category: 'Anime'
+  },
+  {
+    id: 'art_book',
+    label: 'Art Book',
+    description: 'Glossy hardcover illustration book.',
+    formatSpec: 'glossy hardcover anime art book coffee table book',
+    subjectNoun: 'art book',
+    icon: <Icons.ArtBook />,
+    category: 'Anime'
+  },
+  {
+    id: 'bluray_box',
+    label: 'Blu-ray Box',
+    description: 'Collector\'s edition box set.',
+    formatSpec: 'collector\'s edition anime Blu-ray box set',
+    subjectNoun: 'Blu-ray box',
+    icon: <Icons.BluRayBox />,
+    category: 'Anime'
+  },
+  {
+    id: 'mochi_plush',
+    label: 'Mochi Plush',
+    description: 'Round soft stacking plush.',
+    formatSpec: 'round soft squishy mochi style character plush toy',
+    subjectNoun: 'mochi plush',
+    icon: <Icons.MochiPlush />,
+    category: 'Anime'
+  },
+  {
+    id: 'ticket_holder',
+    label: 'Ticket Holder',
+    description: 'Plastic ticket file folder.',
+    formatSpec: 'slim plastic ticket holder file folder',
+    subjectNoun: 'ticket holder',
+    icon: <Icons.TicketHolder />,
+    category: 'Anime'
+  },
+  {
+    id: 'cafe_coaster',
+    label: 'Cafe Coaster',
+    description: 'Paper collaboration cafe coaster.',
+    formatSpec: 'collectible paper collaboration cafe coaster',
+    subjectNoun: 'paper coaster',
+    icon: <Icons.CafeCoaster />,
+    category: 'Anime'
+  },
+  {
+    id: 'shitajiki',
+    label: 'Shitajiki',
+    description: 'Plastic pencil board.',
+    formatSpec: 'glossy plastic B5 pencil board shitajiki',
+    subjectNoun: 'pencil board',
+    icon: <Icons.Shitajiki />,
+    category: 'Anime'
+  },
+  {
+    id: 'sensu_fan',
+    label: 'Folding Fan',
+    description: 'Traditional folding fan.',
+    formatSpec: 'traditional Japanese folding fan sensu spread open',
+    subjectNoun: 'folding fan',
+    icon: <Icons.Sensu />,
+    category: 'Anime'
+  },
+  {
+    id: 'kinchaku',
+    label: 'Kinchaku',
+    description: 'Fabric drawstring pouch.',
+    formatSpec: 'Japanese fabric drawstring kinchaku pouch',
+    subjectNoun: 'drawstring pouch',
+    icon: <Icons.Kinchaku />,
+    category: 'Anime'
+  },
+  {
+    id: 'light_novel',
+    label: 'Light Novel',
+    description: 'Bunko size paperback book.',
+    formatSpec: 'bunko paperback light novel with obi strip',
+    subjectNoun: 'light novel',
+    icon: <Icons.LightNovel />,
+    category: 'Anime'
+  },
+  {
+    id: 'plush_mascot',
+    label: 'Plush Mascot',
+    description: 'Small hanging plush keychain.',
+    formatSpec: 'small plush character mascot keychain',
+    subjectNoun: 'plush mascot',
+    icon: <Icons.PlushMascot />,
+    category: 'Anime'
+  },
+  {
+    id: 'cheki_photo',
+    label: 'Instant Photo',
+    description: 'Instax style mini photo.',
+    formatSpec: 'instax mini style instant photo print',
+    subjectNoun: 'instant photo',
+    icon: <Icons.Cheki />,
+    category: 'Anime'
+  },
+  {
+    id: 'badge_rosette',
+    label: 'Rosette',
+    description: 'Ribbon badge holder.',
+    formatSpec: 'satin ribbon rosette badge holder',
+    subjectNoun: 'rosette badge',
+    icon: <Icons.Rosette />,
+    category: 'Anime'
+  },
+  {
+    id: 'acrylic_clock',
+    label: 'Acrylic Clock',
+    description: 'Desktop acrylic clock.',
+    formatSpec: 'printed acrylic desk clock with metal standoffs',
+    subjectNoun: 'acrylic clock',
+    icon: <Icons.AcrylicClock />,
+    category: 'Anime'
   }
 ];
