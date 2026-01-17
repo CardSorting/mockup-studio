@@ -40,9 +40,10 @@ function App() {
   const productCategories: (MockupCategory | 'All')[] = [
     'All', 
     'Vehicles', 'Electronics', 'Anime',
-    'Bakery', 'Kitchen', 'Dining', // New Culinary
-    'Candy', 'Snacks', 'Drinks', 'Bottled', 'Canned', 'Freezer', // Food Breakdown
-    'Stickers', 'Packaging', 'Medical', 'Signs', 'Print', 'Apparel', 'Accessories', 'Home', 'Media', 'Toys', 'Sports', 'Jewelry', 'Acrylic'
+    'Home', 'Bedroom', 'Bathroom', // Updated order
+    'Bakery', 'Kitchen', 'Dining', 
+    'Candy', 'Snacks', 'Drinks', 'Bottled', 'Canned', 'Freezer', 
+    'Stickers', 'Packaging', 'Medical', 'Signs', 'Print', 'Apparel', 'Accessories', 'Media', 'Toys', 'Sports', 'Jewelry', 'Acrylic'
   ];
 
   // Icons for Categories
@@ -66,6 +67,19 @@ function App() {
     Anime: (
       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+      </svg>
+    ),
+    Bathroom: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 8h16" />
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 4v4" />
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 4v4" />
+      </svg>
+    ),
+    Bedroom: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M21 19a2 2 0 01-2 2H5a2 2 0 01-2-2M16 5h2a2 2 0 012 2v12a2 2 0 01-2 2m-2-16a2 2 0 00-2 2v12a2 2 0 002 2m-6 0h6v-3a1 1 0 00-1-1h-4a1 1 0 00-1 1v3zm-4 0h6v-3a1 1 0 00-1-1H7a1 1 0 00-1 1v3z" />
       </svg>
     ),
     Bakery: (
