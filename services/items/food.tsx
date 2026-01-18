@@ -106,6 +106,78 @@ export const foodItems: MockupItem[] = [
 
   // --- CANDY ---
   {
+    id: 'swirl_lollipop',
+    label: 'Giant Swirl Pop',
+    description: 'Large colorful swirl lollipop.',
+    formatSpec: 'giant multi-colored swirl lollipop on a wooden stick with a clear plastic wrap',
+    subjectNoun: 'swirl lollipop',
+    icon: <Icons.SwirlPop />,
+    category: 'Candy'
+  },
+  {
+    id: 'chocolate_coins',
+    label: 'Gold Coins',
+    description: 'Foil-wrapped chocolate coins.',
+    formatSpec: 'stack of embossed gold foil wrapped chocolate coins',
+    subjectNoun: 'chocolate coins',
+    icon: <Icons.ChocolateCoins />,
+    category: 'Candy'
+  },
+  {
+    id: 'candy_necklace',
+    label: 'Candy Necklace',
+    description: 'Wearable bead candy.',
+    formatSpec: 'pastel colored bead candy necklace in a clear bag',
+    subjectNoun: 'candy necklace',
+    icon: <Icons.CandyNecklace />,
+    category: 'Candy'
+  },
+  {
+    id: 'novelty_dispenser',
+    label: 'Candy Dispenser',
+    description: 'Character head Pez-style dispenser.',
+    formatSpec: 'plastic novelty candy dispenser with a character head',
+    subjectNoun: 'candy dispenser',
+    icon: <Icons.PezDispenser />,
+    category: 'Candy'
+  },
+  {
+    id: 'bubble_gum_tape',
+    label: 'Gum Tape',
+    description: 'Rolled bubble gum in a case.',
+    formatSpec: 'circular plastic bubble gum tape dispenser case',
+    subjectNoun: 'gum tape case',
+    icon: <Icons.GumTape />,
+    category: 'Candy'
+  },
+  {
+    id: 'bulk_candy_bin',
+    label: 'Bulk Candy Bin',
+    description: 'Acrylic shop bin with scoop.',
+    formatSpec: 'clear acrylic bulk candy store bin filled with treats and a plastic scoop',
+    subjectNoun: 'candy bin',
+    icon: <Icons.CandyBin />,
+    category: 'Candy'
+  },
+  {
+    id: 'candy_corn_bag',
+    label: 'Candy Corn Bag',
+    description: 'Bag of classic candy corn.',
+    formatSpec: 'clear plastic bag filled with orange white and yellow candy corn',
+    subjectNoun: 'candy corn bag',
+    icon: <Icons.CandyCorn />,
+    category: 'Candy'
+  },
+  {
+    id: 'jawbreaker_giant',
+    label: 'Giant Jawbreaker',
+    description: 'Large Speckled hard candy.',
+    formatSpec: 'large speckled spherical hard jawbreaker candy',
+    subjectNoun: 'jawbreaker',
+    icon: <Icons.Jawbreaker />,
+    category: 'Candy'
+  },
+  {
     id: 'lollipop',
     label: 'Lollipop',
     description: 'Round lollipop with wrapper.',

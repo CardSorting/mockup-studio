@@ -246,5 +246,68 @@ export const FoodIcons = {
       <path d="M4 12h16" strokeWidth={1.5} strokeDasharray="2 2" opacity="0.5" />
       <path d="M7 8l1 8M12 8v8M17 8l-1 8" strokeWidth={1} opacity="0.3" />
     </svg>
+  ),
+  SwirlPop: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="12" cy="8" r="7" strokeWidth={1.5} />
+      <path d="M12 8c-2 0-4-1-4-3s2-3 4-3 4 1 4 3-2 3-4 3z" strokeWidth={1} opacity="0.3" />
+      <path d="M12 15v6" strokeWidth={1.5} strokeLinecap="round" />
+      <path d="M12 8m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" strokeWidth={1} strokeDasharray="2 2" />
+    </svg>
+  ),
+  ChocolateCoins: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="10" cy="14" r="5" strokeWidth={1.5} />
+      <circle cx="14" cy="10" r="5" strokeWidth={1.5} fill="white" />
+      <circle cx="14" cy="10" r="5" strokeWidth={1.5} />
+      <path d="M14 10m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" strokeWidth={1} opacity="0.5" />
+    </svg>
+  ),
+  CandyNecklace: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M12 4c-4 0-7 3-7 7s3 7 7 7 7-3 7-7-3-7-7-7" strokeWidth={1.5} strokeDasharray="2 4" />
+      <circle cx="12" cy="4" r="1" fill="currentColor" />
+      <circle cx="17" cy="7" r="1" fill="currentColor" />
+      <circle cx="19" cy="11" r="1" fill="currentColor" />
+      <circle cx="17" cy="15" r="1" fill="currentColor" />
+      <circle cx="12" cy="18" r="1" fill="currentColor" />
+    </svg>
+  ),
+  PezDispenser: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="9" y="8" width="6" height="14" rx="1" strokeWidth={1.5} />
+      <path d="M8 4h8l1 4H7l1-4z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M9 12h6M9 16h6M9 20h6" strokeWidth={1} opacity="0.3" />
+    </svg>
+  ),
+  GumTape: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="12" cy="12" r="8" strokeWidth={1.5} />
+      <circle cx="12" cy="12" r="4" strokeWidth={1.5} opacity="0.5" />
+      <path d="M12 4v4M12 16v4M4 12h4M16 12h4" strokeWidth={1} opacity="0.2" />
+    </svg>
+  ),
+  CandyBin: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M4 6h16v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6z" strokeWidth={1.5} />
+      <path d="M4 10h16" strokeWidth={1.5} opacity="0.3" />
+      <path d="M15 14l3 3m-3 0l3-3" strokeWidth={1.5} strokeLinecap="round" />
+    </svg>
+  ),
+  CandyCorn: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M12 3l7 14H5L12 3z" strokeWidth={1.5} />
+      <path d="M9 10h6" strokeWidth={1.5} opacity="0.4" />
+      <path d="M7 14h10" strokeWidth={1.5} opacity="0.4" />
+    </svg>
+  ),
+  Jawbreaker: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
+      <circle cx="9" cy="9" r="0.5" fill="currentColor" opacity="0.5" />
+      <circle cx="15" cy="10" r="0.5" fill="currentColor" opacity="0.5" />
+      <circle cx="12" cy="15" r="0.5" fill="currentColor" opacity="0.5" />
+      <circle cx="8" cy="14" r="0.5" fill="currentColor" opacity="0.5" />
+    </svg>
   )
 };
