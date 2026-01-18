@@ -83,5 +83,40 @@ export const AdultGiftIcons = {
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6v4" />
       <circle cx="12" cy="11" r="1" strokeWidth={1.5} />
     </svg>
+  ),
+  Blindfold: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 10c0-2 2-3 4-3h8c2 0 4 1 4 3v4c0 2-2 3-4 3H8c-2 0-4-1-4-3v-4z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2 12h2M20 12h2" />
+    </svg>
+  ),
+  Feather: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 4c-1 0-3 1-4 3l-3 5-3 5c-1 2-1 3-1 3s1 0 3-1l5-3 5-3c2-1 3-3 3-4s-1-5-5-5z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 12l-2 2" />
+    </svg>
+  ),
+  Paddle: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="8" y="2" width="8" height="12" rx="2" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 14v8" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 20h4" />
+    </svg>
+  ),
+  Whip: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 18l2-2 10-10 2 2-10 10-2 2H6z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 8l4-4" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 20l4-4" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 14c2 2 6 2 8-2" />
+    </svg>
+  ),
+  Lotion: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="7" y="10" width="10" height="12" rx="2" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 10V6" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 6h6" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6V3h3" />
+    </svg>
   )
 };
