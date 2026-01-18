@@ -29,8 +29,10 @@ import { petItems } from './items/pets';
 import { toolItems } from './items/tools';
 import { fastfoodItems } from './items/fastfood';
 import { beautyItems } from './items/beauty';
+import { noveltyItems } from './items/novelty';
 
 export const MOCKUP_ITEMS: MockupItem[] = [
+  ...noveltyItems,
   ...beautyItems,
   ...fastfoodItems,
   ...packagingItems,

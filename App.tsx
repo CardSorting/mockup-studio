@@ -8,6 +8,7 @@ import { bulkService } from './services/bulkService';
 import { presetFactory } from './services/PresetFactory';
 import { MOCKUP_ITEMS } from './services/mockupData';
 import { AppState, PresetCategory, MockupCategory, BulkProgress } from './types';
+import { Icons } from './components/MockupIcons';
 
 function App() {
   const [appState, setAppState] = useState<AppState>(AppState.IDLE);
@@ -40,7 +41,9 @@ function App() {
   const presetCategories: (PresetCategory | 'All')[] = ['All', 'Studio', 'Lifestyle', 'Nature', 'Urban', 'Vintage'];
   const productCategories: (MockupCategory | 'All')[] = [
     'All', 
-    'Beauty', 'FastFood', 'Vehicles', 'Electronics', 'Anime',
+    'Novelty',
+    'Cosmetics', 'Beauty Tools', 'Hair', 'Nails', 'Mens Care', 'Wellness',
+    'FastFood', 'Vehicles', 'Electronics', 'Anime',
     'Home', 'Bedroom', 'Bathroom', 'Pets', 'Tools',
     'Bakery', 'Kitchen', 'Dining', 
     'Candy', 'Snacks', 'Drinks', 'Bottled', 'Canned', 'Freezer', 
@@ -54,6 +57,13 @@ function App() {
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
       </svg>
     ),
+    Novelty: <Icons.WhoopeeCushion />,
+    Cosmetics: <Icons.Lipstick />,
+    'Beauty Tools': <Icons.Brush />,
+    Hair: <Icons.HairBrush />,
+    'Mens Care': <Icons.Razor />,
+    Nails: <Icons.NailPolish />,
+    Wellness: <Icons.SoapBar />,
     Beauty: (
       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 11v8a1 1 0 001 1h4a1 1 0 001-1v-8M9 11h6" />

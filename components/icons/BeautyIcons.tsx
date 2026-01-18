@@ -106,5 +106,75 @@ export const BeautyIcons = {
       <rect x="4" y="8" width="16" height="10" rx="3" strokeWidth={1.5} />
       <ellipse cx="12" cy="13" rx="4" ry="2" strokeWidth={1.5} opacity="0.3"/>
     </svg>
+  ),
+  EyelashCurler: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 14v6" />
+      <circle cx="8" cy="20" r="2" strokeWidth={1.5} />
+      <circle cx="16" cy="20" r="2" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 18l3-4m5 4l-3-4" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 6a4 4 0 018 0" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 8h8" />
+    </svg>
+  ),
+  GuaSha: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4c4 0 8 3 8 7 0 5-4 9-9 9-4 0-7-4-7-8 0-4 3-7 8-8z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4c-2 2-2 6 0 8" />
+    </svg>
+  ),
+  Razor: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="6" y="4" width="12" height="4" rx="1" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8v12" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8l-2 2M12 8l2 2" />
+    </svg>
+  ),
+  HairBrush: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="8" y="2" width="8" height="12" rx="3" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 14v8" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 6v4M12 6v4M14 6v4" opacity="0.3" />
+    </svg>
+  ),
+  Comb: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 8h16v8H4V8z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 12h16" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 12v4M8 12v4M10 12v4M12 12v4M14 12v4M16 12v4M18 12v4" />
+    </svg>
+  ),
+  Lashes: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 14c2-4 8-6 16 0" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 12l-1-2M9 11l-1-3M12 10V7M15 11l1-3M18 12l1-2" />
+    </svg>
+  ),
+  Toothbrush: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 4h-2a2 2 0 00-2 2v14a1 1 0 01-1 1h-1" />
+      <rect x="14" y="2" width="4" height="6" rx="1" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 4v2" opacity="0.3"/>
+    </svg>
+  ),
+  SprayCan: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="7" y="8" width="10" height="14" rx="1" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 8l3-4h4l3 4" />
+      <rect x="11" y="2" width="2" height="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  Mirror: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="12" cy="9" r="6" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 15v7" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 22h4" />
+    </svg>
+  ),
+  Tweezers: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 4l4 16 4-16" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 4h8" />
+    </svg>
   )
 };

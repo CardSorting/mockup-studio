@@ -29,6 +29,7 @@ import { PetIcons } from './icons/PetIcons';
 import { ToolIcons } from './icons/ToolIcons';
 import { FastFoodIcons } from './icons/FastFoodIcons';
 import { BeautyIcons } from './icons/BeautyIcons';
+import { NoveltyIcons } from './icons/NoveltyIcons';
 
 export const Icons = {
   ...ApparelIcons,
@@ -59,5 +60,6 @@ export const Icons = {
   ...PetIcons,
   ...ToolIcons,
   ...FastFoodIcons,
-  ...BeautyIcons
+  ...BeautyIcons,
+  ...NoveltyIcons
 };
