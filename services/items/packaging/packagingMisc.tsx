@@ -102,5 +102,33 @@ export const packagingMiscItems: MockupItem[] = [
     subjectNoun: 'cup sleeve',
     icon: <Icons.CupSleeve />,
     category: 'Packaging'
+  },
+  // New Items
+  {
+    id: 'caulk_tube',
+    label: 'Caulk Tube',
+    description: 'Construction adhesive cartridge.',
+    formatSpec: 'construction adhesive caulk tube cartridge',
+    subjectNoun: 'caulk tube',
+    icon: <Icons.CaulkTube />,
+    category: 'Packaging'
+  },
+  {
+    id: 'cd_spindle',
+    label: 'CD Spindle',
+    description: 'Plastic disc cakebox.',
+    formatSpec: 'plastic CD/DVD spindle cakebox',
+    subjectNoun: 'CD spindle',
+    icon: <Icons.CDSpindle />,
+    category: 'Packaging'
+  },
+  {
+    id: 'paint_tube_art',
+    label: 'Art Paint Tube',
+    description: 'Metal artist paint tube.',
+    formatSpec: 'metal artist oil paint tube',
+    subjectNoun: 'paint tube',
+    icon: <Icons.PaintTube />,
+    category: 'Packaging'
   }
 ];

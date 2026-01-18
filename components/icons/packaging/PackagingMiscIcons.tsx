@@ -120,5 +120,25 @@ export const PackagingMiscIcons = {
       <path d="M6 8l2 8h8l2-8H6z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
       <path d="M6 8c0-1 2.5-2 6-2s6 1 6 2" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" opacity="0.3" />
     </svg>
+  ),
+  CaulkTube: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M7 6v16h10V6H7z" strokeWidth={1.5} />
+      <path d="M12 2L9 6h6L12 2z" strokeWidth={1.5} />
+      <path d="M7 18h10" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  CDSpindle: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M4 18h16v4H4z" strokeWidth={1.5} />
+      <path d="M6 18c0-8 2-14 6-14s6 6 6 14" strokeWidth={1.5} />
+      <path d="M12 4v14" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  PaintTube: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M7 22h10V8L12 2 7 8v14z" strokeWidth={1.5} />
+      <rect x="9" y="8" width="6" height="8" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
   )
 };

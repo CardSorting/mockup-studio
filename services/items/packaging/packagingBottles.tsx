@@ -156,5 +156,60 @@ export const packagingBottleItems: MockupItem[] = [
     subjectNoun: 'plastic bucket',
     icon: <Icons.PlasticBucket />,
     category: 'Bottles'
+  },
+  // New Items
+  {
+    id: 'growler',
+    label: 'Growler Jug',
+    description: 'Amber glass beer growler.',
+    formatSpec: 'amber glass beer growler jug with handle',
+    subjectNoun: 'growler',
+    icon: <Icons.Growler />,
+    category: 'Bottles'
+  },
+  {
+    id: 'squeeze_bottle',
+    label: 'Squeeze Bottle',
+    description: 'Plastic chef squeeze bottle.',
+    formatSpec: 'plastic chef condiment squeeze bottle',
+    subjectNoun: 'squeeze bottle',
+    icon: <Icons.SqueezeBottle />,
+    category: 'Bottles'
+  },
+  {
+    id: 'boston_round',
+    label: 'Boston Round',
+    description: 'Standard Boston Round bottle.',
+    formatSpec: 'amber glass Boston Round bottle',
+    subjectNoun: 'bottle',
+    icon: <Icons.BostonRound />,
+    category: 'Bottles'
+  },
+  {
+    id: 'syrup_jug',
+    label: 'Syrup Jug',
+    description: 'Glass jug with finger loop.',
+    formatSpec: 'glass syrup jug with finger loop handle',
+    subjectNoun: 'syrup jug',
+    icon: <Icons.DetergentBottle />, // Similar shape to a jug
+    category: 'Bottles'
+  },
+  {
+    id: 'flask_flat',
+    label: 'Pocket Flask',
+    description: 'Glass spirit flask.',
+    formatSpec: 'flat glass spirit flask bottle',
+    subjectNoun: 'flask',
+    icon: <Icons.Flask />,
+    category: 'Bottles'
+  },
+  {
+    id: 'mini_liquor',
+    label: 'Mini Bottle',
+    description: 'Small 50ml nip bottle.',
+    formatSpec: 'small 50ml plastic liquor nip bottle',
+    subjectNoun: 'mini bottle',
+    icon: <Icons.LiquorBottle />,
+    category: 'Bottles'
   }
 ];

@@ -165,5 +165,60 @@ export const packagingBoxItems: MockupItem[] = [
     subjectNoun: 'wooden crate',
     icon: <Icons.WoodenCrate />,
     category: 'Boxes'
+  },
+  // New Items
+  {
+    id: 'hat_box',
+    label: 'Hat Box',
+    description: 'Round rigid hat box with lid.',
+    formatSpec: 'round rigid cardboard hat box with lid',
+    subjectNoun: 'hat box',
+    icon: <Icons.HatBox />,
+    category: 'Boxes'
+  },
+  {
+    id: 'cigar_box',
+    label: 'Cigar Box',
+    description: 'Wooden cigar display box.',
+    formatSpec: 'wooden cigar display box with latch',
+    subjectNoun: 'cigar box',
+    icon: <Icons.CigarBox />,
+    category: 'Boxes'
+  },
+  {
+    id: 'cigarette_pack',
+    label: 'Cigarette Pack',
+    description: 'Flip-top cigarette box.',
+    formatSpec: 'paperboard flip-top cigarette pack',
+    subjectNoun: 'cigarette pack',
+    icon: <Icons.CigarettePack />,
+    category: 'Boxes'
+  },
+  {
+    id: 'archive_box',
+    label: 'Archive Box',
+    description: 'Corrugated document storage box.',
+    formatSpec: 'corrugated cardboard document archive box with lid and handle holes',
+    subjectNoun: 'archive box',
+    icon: <Icons.ArchiveBox />,
+    category: 'Boxes'
+  },
+  {
+    id: 'pastry_box',
+    label: 'Pastry Box',
+    description: 'Windowed bakery box.',
+    formatSpec: 'white paperboard bakery box with clear plastic window',
+    subjectNoun: 'pastry box',
+    icon: <Icons.PastryBox />,
+    category: 'Boxes'
+  },
+  {
+    id: 'jewelry_gift_box',
+    label: 'Jewelry Box',
+    description: 'Small square gift box.',
+    formatSpec: 'small square two-piece jewelry gift box',
+    subjectNoun: 'jewelry box',
+    icon: <Icons.GiftBoxRibbon />,
+    category: 'Boxes'
   }
 ];

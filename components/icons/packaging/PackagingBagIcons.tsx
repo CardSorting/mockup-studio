@@ -89,5 +89,35 @@ export const PackagingBagIcons = {
       <rect x="9" y="3" width="6" height="18" rx="1" strokeWidth={1.5} />
       <path d="M9 6h6M9 18h6" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" opacity="0.3" />
     </svg>
+  ),
+  ZiplockBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="5" y="4" width="14" height="16" rx="1" strokeWidth={1.5} />
+      <path d="M5 7h14" strokeWidth={1.5} strokeLinecap="round" />
+      <path d="M5 8h14" strokeWidth={1.5} strokeLinecap="round" strokeDasharray="1 1" opacity="0.5"/>
+    </svg>
+  ),
+  CementSack: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="5" y="4" width="14" height="18" rx="1" strokeWidth={1.5} />
+      <path d="M5 7h14" strokeWidth={1.5} />
+      <path d="M5 20h14" strokeWidth={1.5} />
+      <path d="M5 4l2 3M19 4l-2 3" strokeWidth={1.5} />
+    </svg>
+  ),
+  CourierSatchel: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="6" width="16" height="14" rx="2" strokeWidth={1.5} />
+      <path d="M4 10h16" strokeWidth={1.5} opacity="0.5"/>
+      <path d="M12 6v4" strokeWidth={1.5} />
+      <rect x="14" y="14" width="4" height="4" rx="0.5" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  DryBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M6 8l1 13h10l1-13H6z" strokeWidth={1.5} />
+      <rect x="5" y="4" width="14" height="4" rx="2" strokeWidth={1.5} />
+      <path d="M8 6h8" strokeWidth={1.5} opacity="0.5"/>
+    </svg>
   )
 };

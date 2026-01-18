@@ -102,5 +102,51 @@ export const packagingBagItems: MockupItem[] = [
     subjectNoun: 'stick pack',
     icon: <Icons.StickPack />,
     category: 'Bags'
+  },
+  // New Items
+  {
+    id: 'ziplock_bag',
+    label: 'Ziplock Bag',
+    description: 'Clear resealable storage bag.',
+    formatSpec: 'clear plastic ziplock storage bag',
+    subjectNoun: 'ziplock bag',
+    icon: <Icons.ZiplockBag />,
+    category: 'Bags'
+  },
+  {
+    id: 'cement_sack',
+    label: 'Cement Sack',
+    description: 'Heavy duty multi-wall paper sack.',
+    formatSpec: 'heavy duty multi-wall paper valve sack',
+    subjectNoun: 'cement sack',
+    icon: <Icons.CementSack />,
+    category: 'Bags'
+  },
+  {
+    id: 'tea_sachet',
+    label: 'Tea Sachet',
+    description: 'Individual tea bag envelope.',
+    formatSpec: 'paper envelope wrapper for tea bag',
+    subjectNoun: 'tea sachet',
+    icon: <Icons.FlowWrap />,
+    category: 'Bags'
+  },
+  {
+    id: 'courier_satchel',
+    label: 'Courier Satchel',
+    description: 'Plastic express courier bag.',
+    formatSpec: 'plastic express courier delivery satchel',
+    subjectNoun: 'courier bag',
+    icon: <Icons.CourierSatchel />,
+    category: 'Bags'
+  },
+  {
+    id: 'dry_bag',
+    label: 'Dry Bag',
+    description: 'Waterproof roll-top bag.',
+    formatSpec: 'waterproof roll-top dry bag',
+    subjectNoun: 'dry bag',
+    icon: <Icons.DryBag />,
+    category: 'Bags'
   }
 ];

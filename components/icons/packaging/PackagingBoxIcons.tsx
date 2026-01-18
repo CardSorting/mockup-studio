@@ -149,5 +149,41 @@ export const PackagingBoxIcons = {
       <path d="M6 6v12M18 6v12" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
       <path d="M3 6l18 12M21 6L3 18" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" opacity="0.2" />
     </svg>
+  ),
+  HatBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <ellipse cx="12" cy="17" rx="8" ry="3" strokeWidth={1.5} />
+      <path d="M4 17V9c0-1.66 3.58-3 8-3s8 1.34 8 3v8" strokeWidth={1.5} />
+      <ellipse cx="12" cy="9" rx="8" ry="3" strokeWidth={1.5} />
+      <path d="M4 11c0 1.66 3.58 3 8 3s8-1.34 8-3" strokeWidth={1.5} opacity="0.3" />
+    </svg>
+  ),
+  CigarettePack: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="6" y="8" width="12" height="13" rx="1" strokeWidth={1.5} />
+      <path d="M6 11h12" strokeWidth={1.5} opacity="0.5"/>
+      <path d="M6 8L9 3h6l3 5" strokeWidth={1.5} />
+    </svg>
+  ),
+  CigarBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="3" y="6" width="18" height="12" rx="1" strokeWidth={1.5} />
+      <path d="M3 10h18" strokeWidth={1.5} />
+      <circle cx="12" cy="14" r="2" strokeWidth={1.5} opacity="0.5" />
+    </svg>
+  ),
+  ArchiveBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="3" y="7" width="18" height="12" rx="1" strokeWidth={1.5} />
+      <path d="M3 11h18" strokeWidth={1.5} />
+      <rect x="10" y="14" width="4" height="2" rx="1" strokeWidth={1.5} />
+    </svg>
+  ),
+  PastryBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="8" width="16" height="10" rx="1" strokeWidth={1.5} />
+      <path d="M4 8l2-4h12l2 4" strokeWidth={1.5} />
+      <rect x="8" y="4" width="8" height="8" rx="1" fill="white" strokeWidth={1.5} />
+    </svg>
   )
 };

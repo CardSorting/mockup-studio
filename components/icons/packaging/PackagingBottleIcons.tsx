@@ -146,5 +146,32 @@ export const PackagingBottleIcons = {
       <path d="M5 8c0-2 3-3 7-3s7 1 7 3" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
       <path d="M5 8V5c0-1 1-2 2-2h10c1 0 2 1 2 2v3" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
     </svg>
+  ),
+  Growler: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M7 8v12a2 2 0 002 2h6a2 2 0 002-2V8l-2-2H9L7 8z" strokeWidth={1.5} />
+      <rect x="9" y="3" width="6" height="3" rx="1" strokeWidth={1.5} />
+      <path d="M13 6c2 0 4 2 4 4" strokeWidth={1.5} />
+    </svg>
+  ),
+  SqueezeBottle: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M7 9v11a2 2 0 002 2h6a2 2 0 002-2V9" strokeWidth={1.5} />
+      <path d="M7 9l5-7 5 7" strokeWidth={1.5} />
+      <path d="M12 2v3" strokeWidth={1.5} />
+    </svg>
+  ),
+  Flask: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="5" y="7" width="14" height="14" rx="2" strokeWidth={1.5} />
+      <path d="M9 7V4h6v3" strokeWidth={1.5} />
+      <path d="M5 12c0 2 7 2 7 2s7 0 7-2" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  BostonRound: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M7 9v11a2 2 0 002 2h6a2 2 0 002-2V9c0-3-3-4-5-4s-5 1-5 4z" strokeWidth={1.5} />
+      <rect x="9" y="2" width="6" height="3" rx="1" strokeWidth={1.5} />
+    </svg>
   )
 };
