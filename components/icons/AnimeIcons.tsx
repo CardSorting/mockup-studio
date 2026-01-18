@@ -1,3 +1,4 @@
+
 import React from 'react';
 
 export const AnimeIcons = {
@@ -272,47 +273,96 @@ export const AnimeIcons = {
       <rect x="10" y="14" width="4" height="1" strokeWidth={1.5} opacity="0.5" />
     </svg>
   ),
+  AnimationCel: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="3" width="16" height="18" rx="1" strokeWidth={1.5} />
+       <path d="M4 8h16" strokeWidth={1} opacity="0.2"/>
+       <path d="M12 3l4 4" strokeWidth={1} opacity="0.4"/>
+       <path d="M4 3l16 18" strokeWidth={0.5} opacity="0.1"/>
+    </svg>
+  ),
+  GengaSketch: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="5" width="16" height="14" rx="0" strokeWidth={1.5} />
+       <circle cx="7" cy="7" r="1" fill="currentColor" />
+       <circle cx="12" cy="7" r="1" fill="currentColor" />
+       <circle cx="17" cy="7" r="1" fill="currentColor" />
+       <path d="M6 10h12M6 13h10" strokeWidth={1} opacity="0.3" />
+    </svg>
+  ),
+  MovieFlyer: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="5" y="4" width="14" height="16" strokeWidth={1.5} />
+       <path d="M5 14h14" strokeWidth={1.5} />
+       <path d="M5 10h14" strokeWidth={1} opacity="0.4"/>
+    </svg>
+  ),
+  HoloBadge: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
+       <path d="M8 8l2 2M14 14l2 2M8 16l2-2M14 10l2-2" strokeWidth={1} opacity="0.5"/>
+       <circle cx="12" cy="12" r="3" strokeWidth={1.5} strokeDasharray="1 1"/>
+    </svg>
+  ),
+  SecretRare: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="5" y="4" width="14" height="16" rx="1" strokeWidth={1.5} />
+       <rect x="7" y="6" width="10" height="8" strokeWidth={1} opacity="0.5"/>
+       <path d="M5 4l14 16" strokeWidth={0.5} opacity="0.2"/>
+       <path d="M19 4L5 20" strokeWidth={0.5} opacity="0.2"/>
+    </svg>
+  ),
+  ArtFolio: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M12 4H5v16h7m0-16h7v16h-7m0-16v16" strokeWidth={1.5} />
+       <rect x="14" y="6" width="4" height="6" strokeWidth={1} opacity="0.5"/>
+    </svg>
+  ),
+  // Add missing MemorialTicket icon
   MemorialTicket: () => (
     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 12a2 2 0 012-2V7a2 2 0 012-2h10a2 2 0 012 2v3a2 2 0 012 2 2 2 0 01-2 2v3a2 2 0 01-2 2H7a2 2 0 01-2-2v-3a2 2 0 01-2-2z" />
-       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 5v14" strokeDasharray="1 2" />
-       <path d="M7 8h6M7 11h4" strokeWidth={1} opacity="0.4" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 5v14" strokeDasharray="3 3" />
     </svg>
   ),
+  // Add missing MicrofiberTowel icon
   MicrofiberTowel: () => (
     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <rect x="4" y="6" width="16" height="12" rx="1" strokeWidth={1.5} transform="rotate(-15 12 12)" />
-       <path d="M6 10h12" strokeWidth={1.5} opacity="0.3" transform="rotate(-15 12 12)" />
+       <rect x="6" y="4" width="12" height="16" rx="1" strokeWidth={1.5} />
+       <path d="M6 8h12M6 12h12M6 16h12" strokeWidth={1.5} strokeDasharray="1 1" opacity="0.5"/>
     </svg>
   ),
+  // Add missing WashiTapeTower icon
   WashiTapeTower: () => (
     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <ellipse cx="12" cy="6" rx="4" ry="2" strokeWidth={1.5} />
-       <path d="M8 6v12c0 1.1 1.79 2 4 2s4-.9 4-2V6" strokeWidth={1.5} />
-       <path d="M8 10c0 1.1 1.79 2 4 2s4-.9 4-2M8 14c0 1.1 1.79 2 4 2s4-.9 4-2" strokeWidth={1.5} />
+       <ellipse cx="12" cy="6" rx="5" ry="2" strokeWidth={1.5} />
+       <ellipse cx="12" cy="10" rx="5" ry="2" strokeWidth={1.5} />
+       <ellipse cx="12" cy="14" rx="5" ry="2" strokeWidth={1.5} />
+       <ellipse cx="12" cy="18" rx="5" ry="2" strokeWidth={1.5} />
+       <path d="M7 6v12M17 6v12" strokeWidth={1.5} />
     </svg>
   ),
-  Pegboard: () => (
-    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-       <rect x="4" y="4" width="16" height="16" rx="1" strokeWidth={1.5} />
-       <circle cx="7" cy="7" r="0.5" fill="currentColor" />
-       <circle cx="12" cy="7" r="0.5" fill="currentColor" />
-       <circle cx="17" cy="7" r="0.5" fill="currentColor" />
-       <circle cx="7" cy="12" r="0.5" fill="currentColor" />
-       <circle cx="12" cy="12" r="0.5" fill="currentColor" />
-       <circle cx="17" cy="12" r="0.5" fill="currentColor" />
-       <circle cx="7" cy="17" r="0.5" fill="currentColor" />
-       <circle cx="12" cy="17" r="0.5" fill="currentColor" />
-       <circle cx="17" cy="17" r="0.5" fill="currentColor" />
-       <path d="M12 12l2 2" strokeWidth={1.5} opacity="0.6"/>
-    </svg>
-  ),
+  // Add missing GachaCapsule icon
   GachaCapsule: () => (
     <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
        <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
-       <path d="M3 12h18" strokeWidth={1.5} />
-       <path d="M3 12c0 5 4 9 9 9 5 0 9-4 9-9" strokeWidth={1.5} opacity="0.3" fill="currentColor" fillOpacity="0.1"/>
-       <circle cx="12" cy="16" r="2" strokeWidth={1.5} opacity="0.5"/>
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 12h18" />
+       <circle cx="12" cy="12" r="3" strokeWidth={1.5} opacity="0.5"/>
+    </svg>
+  ),
+  // Add missing Pegboard icon
+  Pegboard: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="4" width="16" height="16" rx="1" strokeWidth={1.5} />
+      <circle cx="8" cy="8" r="0.5" fill="currentColor" />
+      <circle cx="12" cy="8" r="0.5" fill="currentColor" />
+      <circle cx="16" cy="8" r="0.5" fill="currentColor" />
+      <circle cx="8" cy="12" r="0.5" fill="currentColor" />
+      <circle cx="12" cy="12" r="0.5" fill="currentColor" />
+      <circle cx="16" cy="12" r="0.5" fill="currentColor" />
+      <circle cx="8" cy="16" r="0.5" fill="currentColor" />
+      <circle cx="12" cy="16" r="0.5" fill="currentColor" />
+      <circle cx="16" cy="16" r="0.5" fill="currentColor" />
     </svg>
   )
 };

@@ -13,12 +13,75 @@ export const animeItems: MockupItem[] = [
     category: 'Anime'
   },
   {
+    id: 'animation_cel',
+    label: 'Animation Cel',
+    description: 'Hand-painted acetate celluloid.',
+    formatSpec: 'vintage hand-painted animation cel with a clear acetate layer over a painted gouache background',
+    subjectNoun: 'animation cel',
+    icon: <Icons.AnimationCel />,
+    category: 'Anime'
+  },
+  {
+    id: 'production_sketch',
+    label: 'Genga Sketch',
+    description: 'Animator production drawing.',
+    formatSpec: 'animator production sketch (genga) on yellowed paper with registration peg holes at the top',
+    subjectNoun: 'production sketch',
+    icon: <Icons.GengaSketch />,
+    category: 'Anime'
+  },
+  {
+    id: 'movie_flyer',
+    label: 'Cinema Flyer',
+    description: 'B5 Japanese movie flyer.',
+    formatSpec: 'Japanese B5 cinema movie flyer (chirashi) printed on glossy paper',
+    subjectNoun: 'movie flyer',
+    icon: <Icons.MovieFlyer />,
+    category: 'Anime'
+  },
+  {
     id: 'dakimakura',
     label: 'Dakimakura',
     description: 'Long body pillow cover.',
     formatSpec: 'long dakimakura body pillow standing upright',
     subjectNoun: 'body pillow',
     icon: <Icons.BodyPillow />,
+    category: 'Anime'
+  },
+  {
+    id: 'holo_can_badge',
+    label: 'Holo Badge',
+    description: 'Glitter/Broken glass holo badge.',
+    formatSpec: 'round metal can badge with a broken glass holographic foil overlay',
+    subjectNoun: 'holographic badge',
+    icon: <Icons.HoloBadge />,
+    category: 'Anime'
+  },
+  {
+    id: 'secret_rare_card',
+    label: 'Secret Rare TCG',
+    description: 'Etched foil trading card.',
+    formatSpec: 'secret rare trading card with etched texture and rainbow holographic foil',
+    subjectNoun: 'secret rare card',
+    icon: <Icons.SecretRare />,
+    category: 'Anime'
+  },
+  {
+    id: 'mini_clear_poster',
+    label: 'Mini Clear Poster',
+    description: 'Transparent desktop poster.',
+    formatSpec: 'semi-transparent plastic A5 mini clear poster with light shining through',
+    subjectNoun: 'clear poster',
+    icon: <Icons.ClearPoster />,
+    category: 'Anime'
+  },
+  {
+    id: 'art_folio',
+    label: 'Art Folio',
+    description: 'Premium print presentation folder.',
+    formatSpec: 'premium leatherette art folio folder holding a high-quality illustration print',
+    subjectNoun: 'art folio',
+    icon: <Icons.ArtFolio />,
     category: 'Anime'
   },
   {
