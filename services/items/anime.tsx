@@ -18,7 +18,25 @@ export const animeItems: MockupItem[] = [
     description: 'Long body pillow cover.',
     formatSpec: 'long dakimakura body pillow standing upright',
     subjectNoun: 'body pillow',
-    icon: <Icons.BodyPillow />, // Reusing body pillow from Home or create new
+    icon: <Icons.BodyPillow />,
+    category: 'Anime'
+  },
+  {
+    id: 'memorial_ticket',
+    label: 'Memorial Ticket',
+    description: 'Collectible movie style ticket.',
+    formatSpec: 'holographic foil memorial event ticket stub',
+    subjectNoun: 'event ticket',
+    icon: <Icons.MemorialTicket />,
+    category: 'Anime'
+  },
+  {
+    id: 'microfiber_towel',
+    label: 'Character Towel',
+    description: 'Long microfiber sport towel.',
+    formatSpec: 'long microfiber character sport towel spread flat',
+    subjectNoun: 'microfiber towel',
+    icon: <Icons.MicrofiberTowel />,
     category: 'Anime'
   },
   {
@@ -64,6 +82,15 @@ export const animeItems: MockupItem[] = [
     formatSpec: 'wooden shinto ema prayer plaque',
     subjectNoun: 'ema board',
     icon: <Icons.Ema />,
+    category: 'Anime'
+  },
+  {
+    id: 'washi_tape_tower',
+    label: 'Washi Tape',
+    description: 'Decorative character tape rolls.',
+    formatSpec: 'stack of five decorative washi tape rolls',
+    subjectNoun: 'washi tape',
+    icon: <Icons.WashiTapeTower />,
     category: 'Anime'
   },
   {
@@ -130,6 +157,33 @@ export const animeItems: MockupItem[] = [
     category: 'Anime'
   },
   {
+    id: 'acrylic_diorama',
+    label: 'Acrylic Diorama',
+    description: 'Multi-layered acrylic display.',
+    formatSpec: 'multi-layered clear acrylic diorama character standee on a base',
+    subjectNoun: 'acrylic diorama',
+    icon: <Icons.AcrylicDiorama />,
+    category: 'Anime'
+  },
+  {
+    id: 'gacha_capsule',
+    label: 'Gacha Capsule',
+    description: 'Mini toy in a plastic capsule.',
+    formatSpec: 'plastic gachapon gacha capsule containing a small merchandise item',
+    subjectNoun: 'gacha capsule',
+    icon: <Icons.GachaCapsule />,
+    category: 'Anime'
+  },
+  {
+    id: 'booster_box_anime',
+    label: 'Booster Box',
+    description: 'Full TCG retail display box.',
+    formatSpec: 'cardboard trading card game TCG booster box retail display',
+    subjectNoun: 'booster box',
+    icon: <Icons.BoosterBox />,
+    category: 'Anime'
+  },
+  {
     id: 'button_badge_anime',
     label: 'Can Badge',
     description: 'Round metal button badge.',
@@ -172,6 +226,15 @@ export const animeItems: MockupItem[] = [
     formatSpec: 'collector\'s edition anime Blu-ray box set',
     subjectNoun: 'Blu-ray box',
     icon: <Icons.BluRayBox />,
+    category: 'Anime'
+  },
+  {
+    id: 'otaku_pegboard',
+    label: 'Display Pegboard',
+    description: 'Hanging retail display.',
+    formatSpec: 'merchandise pegboard with various character charms and badges hanging',
+    subjectNoun: 'pegboard display',
+    icon: <Icons.Pegboard />,
     category: 'Anime'
   },
   {
@@ -229,21 +292,66 @@ export const animeItems: MockupItem[] = [
     category: 'Anime'
   },
   {
-    id: 'light_novel',
-    label: 'Light Novel',
-    description: 'Bunko size paperback book.',
-    formatSpec: 'bunko paperback light novel with obi strip',
-    subjectNoun: 'light novel',
-    icon: <Icons.LightNovel />,
+    id: 'noren_curtain',
+    label: 'Noren Curtain',
+    description: 'Split doorway curtain.',
+    formatSpec: 'traditional Japanese fabric noren split curtain hanging in a doorway',
+    subjectNoun: 'noren curtain',
+    icon: <Icons.Noren />,
     category: 'Anime'
   },
   {
-    id: 'plush_mascot',
-    label: 'Plush Mascot',
-    description: 'Small hanging plush keychain.',
-    formatSpec: 'small plush character mascot keychain',
-    subjectNoun: 'plush mascot',
-    icon: <Icons.PlushMascot />,
+    id: 'character_hanger',
+    label: 'Char Hanger',
+    description: 'Character face clothes hanger.',
+    formatSpec: 'wooden clothes hanger shaped like an anime character head and shoulders',
+    subjectNoun: 'character hanger',
+    icon: <Icons.CharacterHanger />,
+    category: 'Anime'
+  },
+  {
+    id: 'wafer_card',
+    label: 'Wafer Card',
+    description: 'Metallic collectible wafer card.',
+    formatSpec: 'metallic holographic collectible trading card from an anime wafer pack',
+    subjectNoun: 'wafer card',
+    icon: <Icons.WaferCard />,
+    category: 'Anime'
+  },
+  {
+    id: 'blind_box_anime',
+    label: 'Blind Box',
+    description: 'Individual mystery figure box.',
+    formatSpec: 'paperboard mystery blind box packaging for collectibles',
+    subjectNoun: 'blind box',
+    icon: <Icons.BlindBox />,
+    category: 'Anime'
+  },
+  {
+    id: 'acrylic_frame',
+    label: 'Acrylic Frame',
+    description: 'Stand for cards or photos.',
+    formatSpec: 'clear acrylic protective display frame with metal standoffs',
+    subjectNoun: 'acrylic frame',
+    icon: <Icons.AcrylicFrame />,
+    category: 'Anime'
+  },
+  {
+    id: 'clear_poster',
+    label: 'Clear Poster',
+    description: 'Transparent plastic poster.',
+    formatSpec: 'semi-transparent plastic A3 clear poster',
+    subjectNoun: 'clear poster',
+    icon: <Icons.ClearPoster />,
+    category: 'Anime'
+  },
+  {
+    id: 'standee_base',
+    label: 'Standee Base',
+    description: 'Printed base for stand figures.',
+    formatSpec: 'printed clear acrylic standee figure base on a desk',
+    subjectNoun: 'standee base',
+    icon: <Icons.StandeeBase />,
     category: 'Anime'
   },
   {

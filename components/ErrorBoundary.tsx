@@ -10,10 +10,14 @@ interface State {
 }
 
 export class ErrorBoundary extends Component<Props, State> {
-  public state: State = {
-    hasError: false,
-    error: null
-  };
+  // Added explicit constructor to fix inheritance-related type recognition issues for 'this.props'
+  constructor(props: Props) {
+    super(props);
+    this.state = {
+      hasError: false,
+      error: null
+    };
+  }
 
   public static getDerivedStateFromError(error: Error): State {
     // Update state so the next render will show the fallback UI.
@@ -60,6 +64,7 @@ export class ErrorBoundary extends Component<Props, State> {
       );
     }
 
+    // Now correctly recognized by the compiler after constructor addition
     return this.props.children;
   }
 }

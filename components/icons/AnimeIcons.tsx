@@ -206,5 +206,113 @@ export const AnimeIcons = {
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 20l2-2" />
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 20l-2-2" />
     </svg>
+  ),
+  AcrylicDiorama: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="6" width="16" height="12" rx="1" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6 10h4M14 10h4M8 14h8" opacity="0.3"/>
+      <ellipse cx="12" cy="20" rx="8" ry="2" strokeWidth={1.5} />
+      <path d="M7 10v4M17 10v4" strokeWidth={1.5} opacity="0.5"/>
+    </svg>
+  ),
+  BoosterBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M4 8l8-4 8 4-8 4-8-4z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M4 8v8l8 4 8-4V8" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M12 4v8" strokeWidth={1.5} opacity="0.3" />
+      <path d="M8 2h8" strokeWidth={1.5} opacity="0.5"/>
+    </svg>
+  ),
+  Noren: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 3h18" />
+      <rect x="4" y="3" width="16" height="16" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 3v16" />
+    </svg>
+  ),
+  CharacterHanger: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 2c0 2 2 3 2 3M12 5a4 4 0 014 4v1a1 1 0 01-1 1H9a1 1 0 01-1-1V9a4 4 0 014-4z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 14c0 0 2-2 7-2s7 2 7 2v2H5v-2z" />
+    </svg>
+  ),
+  WaferCard: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="4" width="10" height="14" rx="1" strokeWidth={1.5} />
+      <rect x="16" y="8" width="4" height="6" rx="1" strokeWidth={1.5} opacity="0.5"/>
+      <path d="M4 6h10M4 10h10" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  BlindBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="5" y="4" width="14" height="16" rx="1" strokeWidth={1.5} />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 10c0-1 1-2 2-2s2 1 2 2-1 2-2 2v2M12 16h.01" />
+    </svg>
+  ),
+  AcrylicFrame: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="4" width="16" height="16" rx="1" strokeWidth={1.5} />
+      <circle cx="6" cy="6" r="0.5" fill="currentColor" />
+      <circle cx="18" cy="6" r="0.5" fill="currentColor" />
+      <circle cx="6" cy="18" r="0.5" fill="currentColor" />
+      <circle cx="18" cy="18" r="0.5" fill="currentColor" />
+      <rect x="7" y="7" width="10" height="10" strokeWidth={1} opacity="0.2" />
+    </svg>
+  ),
+  ClearPoster: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="3" width="16" height="18" rx="0.5" strokeWidth={1.5} />
+      <path d="M4 3l16 18" strokeWidth={1} opacity="0.1" />
+      <path d="M20 3L4 18" strokeWidth={1} opacity="0.1" />
+    </svg>
+  ),
+  StandeeBase: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <ellipse cx="12" cy="16" rx="9" ry="4" strokeWidth={1.5} />
+      <rect x="10" y="14" width="4" height="1" strokeWidth={1.5} opacity="0.5" />
+    </svg>
+  ),
+  MemorialTicket: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 12a2 2 0 012-2V7a2 2 0 012-2h10a2 2 0 012 2v3a2 2 0 012 2 2 2 0 01-2 2v3a2 2 0 01-2 2H7a2 2 0 01-2-2v-3a2 2 0 01-2-2z" />
+       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 5v14" strokeDasharray="1 2" />
+       <path d="M7 8h6M7 11h4" strokeWidth={1} opacity="0.4" />
+    </svg>
+  ),
+  MicrofiberTowel: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="6" width="16" height="12" rx="1" strokeWidth={1.5} transform="rotate(-15 12 12)" />
+       <path d="M6 10h12" strokeWidth={1.5} opacity="0.3" transform="rotate(-15 12 12)" />
+    </svg>
+  ),
+  WashiTapeTower: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <ellipse cx="12" cy="6" rx="4" ry="2" strokeWidth={1.5} />
+       <path d="M8 6v12c0 1.1 1.79 2 4 2s4-.9 4-2V6" strokeWidth={1.5} />
+       <path d="M8 10c0 1.1 1.79 2 4 2s4-.9 4-2M8 14c0 1.1 1.79 2 4 2s4-.9 4-2" strokeWidth={1.5} />
+    </svg>
+  ),
+  Pegboard: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <rect x="4" y="4" width="16" height="16" rx="1" strokeWidth={1.5} />
+       <circle cx="7" cy="7" r="0.5" fill="currentColor" />
+       <circle cx="12" cy="7" r="0.5" fill="currentColor" />
+       <circle cx="17" cy="7" r="0.5" fill="currentColor" />
+       <circle cx="7" cy="12" r="0.5" fill="currentColor" />
+       <circle cx="12" cy="12" r="0.5" fill="currentColor" />
+       <circle cx="17" cy="12" r="0.5" fill="currentColor" />
+       <circle cx="7" cy="17" r="0.5" fill="currentColor" />
+       <circle cx="12" cy="17" r="0.5" fill="currentColor" />
+       <circle cx="17" cy="17" r="0.5" fill="currentColor" />
+       <path d="M12 12l2 2" strokeWidth={1.5} opacity="0.6"/>
+    </svg>
+  ),
+  GachaCapsule: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <circle cx="12" cy="12" r="9" strokeWidth={1.5} />
+       <path d="M3 12h18" strokeWidth={1.5} />
+       <path d="M3 12c0 5 4 9 9 9 5 0 9-4 9-9" strokeWidth={1.5} opacity="0.3" fill="currentColor" fillOpacity="0.1"/>
+       <circle cx="12" cy="16" r="2" strokeWidth={1.5} opacity="0.5"/>
+    </svg>
   )
 };

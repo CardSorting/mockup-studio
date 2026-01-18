@@ -1,4 +1,3 @@
-
 import { MockupPreset } from '../types';
 
 class PresetFactory {
@@ -45,43 +44,43 @@ class PresetFactory {
       category: 'Studio'
     });
 
-    this.registerPreset({
-      id: 'desk',
-      icon: '💻',
-      label: 'Minimalist Desk',
-      description: 'Clean workspace with modern accessories.',
-      prompt: 'Place the {subject} on a clean white desk setup, next to a silver laptop and a ceramic coffee cup. Soft natural window lighting. Modern productivity vibe.',
-      category: 'Studio'
-    });
-
-    this.registerPreset({
-      id: 'conference',
-      icon: '🏢',
-      label: 'Conference Room',
-      description: 'Professional corporate meeting table.',
-      prompt: 'Place the {subject} on a polished mahogany conference table. Blurred background of a modern glass-walled meeting room. Professional corporate atmosphere.',
-      category: 'Studio'
-    });
-
-    this.registerPreset({
-      id: 'collector_felt',
-      icon: '💎',
-      label: 'Collector Display',
-      description: 'Premium dark felt surface with spotlighting.',
-      prompt: 'Place the {subject} on a dark, premium felt collector\'s surface. Soft, focused spotlighting highlights the item\'s texture and edges. Professional macro photography style.',
-      category: 'Studio'
-    });
-
-    this.registerPreset({
-      id: 'craft_mat',
-      icon: '📏',
-      label: 'Crafting Mat',
-      description: 'Green self-healing mat with tools.',
-      prompt: 'Place the {subject} on a green self-healing cutting mat. Nearby are an X-Acto knife and a metal ruler, implying a crafting process. Bright, functional studio lighting.',
-      category: 'Studio'
-    });
-
     // LIFESTYLE
+    this.registerPreset({
+      id: 'otaku_room',
+      icon: '🏠',
+      label: 'The Shrine',
+      description: 'A cozy otaku room filled with anime collections and warm lighting.',
+      prompt: 'Place the {subject} in the center of a cluttered, cozy otaku bedroom desk. Surrounded by other anime figurines, manga volumes, and warm string fairy lights. Bokeh background of glowing PC monitors and posters. Intimate and authentic fan atmosphere.',
+      category: 'Lifestyle'
+    });
+
+    this.registerPreset({
+      id: 'school_desk',
+      icon: '🎒',
+      label: 'Classroom',
+      description: 'A classic Japanese high school desk in the afternoon sun.',
+      prompt: 'Place the {subject} on a weathered wooden Japanese high school student desk. Intense golden hour sunlight filters through a nearby window, casting long, warm shadows. A blue school bag is leaning against the desk leg in the blurred background. Nostalgic "slice of life" anime aesthetic.',
+      category: 'Lifestyle'
+    });
+
+    this.registerPreset({
+      id: 'tatami',
+      icon: '🎍',
+      label: 'Tatami Room',
+      description: 'A traditional Japanese room with straw mats and sliding doors.',
+      prompt: 'Place the {subject} on a traditional Japanese tatami straw mat floor. Soft, diffused daylight coming through a translucent shoji paper sliding door. Minimalist Zen aesthetic with a small bonsai plant blurred in the corner.',
+      category: 'Lifestyle'
+    });
+
+    this.registerPreset({
+      id: 'akiba_night',
+      icon: '🌃',
+      label: 'Akiba Night',
+      description: 'Vibrant neon street vibes from Akihabara at night.',
+      prompt: 'Place the {subject} on a dark, wet urban pavement in Akihabara at night. Vibrant neon signs in Japanese kanji are reflected in the puddles. High contrast, cinematic cyberpunk lighting with pink and cyan color grading.',
+      category: 'Urban'
+    });
+
     this.registerPreset({
       id: 'wood',
       icon: '🪵',
@@ -101,56 +100,11 @@ class PresetFactory {
     });
 
     this.registerPreset({
-      id: 'fingertip_hold',
-      icon: '🤏',
-      label: 'Fingertip Grip',
-      description: 'Close-up of fingertips holding the edge.',
-      prompt: 'A realistic close-up shot of fingertips holding the {subject} against a blurred, neutral background. Show the thickness of the material. Natural lighting.',
-      category: 'Lifestyle'
-    });
-
-    this.registerPreset({
       id: 'cafe',
       icon: '☕',
       label: 'Cafe Vibe',
       description: 'Warm cafe setting with ambient lighting.',
       prompt: 'Place the {subject} on a wooden cafe table next to a steaming latte. Warm, cozy coffee shop lighting with a blurred background of the shop interior.',
-      category: 'Lifestyle'
-    });
-
-    this.registerPreset({
-      id: 'linen',
-      icon: '🛏️',
-      label: 'Soft Linen',
-      description: 'Cozy morning vibe on textured fabric.',
-      prompt: 'Place the {subject} on soft, rumpled white linen bed sheets. Bright morning light entering from a nearby window. Cozy, clean, and intimate atmosphere.',
-      category: 'Lifestyle'
-    });
-
-    this.registerPreset({
-      id: 'bookshelf',
-      icon: '📚',
-      label: 'Reading Nook',
-      description: 'Nestled among vintage books.',
-      prompt: 'Place the {subject} on a dark wood bookshelf, leaning casually against a stack of vintage hardcover books. Soft, warm light from a nearby reading lamp creates a cozy, intellectual atmosphere. A pair of reading glasses is blurred in the foreground.',
-      category: 'Lifestyle'
-    });
-
-    this.registerPreset({
-      id: 'rainy',
-      icon: '🌧️',
-      label: 'Rainy Window',
-      description: 'Cozy indoors with rain outside.',
-      prompt: 'Place the {subject} on a white windowsill. The window glass behind it is covered in fresh raindrops, with a blurred, cool-toned view of the outside. Soft, diffused lighting. A cozy, safe, and introspective mood.',
-      category: 'Lifestyle'
-    });
-
-    this.registerPreset({
-      id: 'artist_studio',
-      icon: '🎨',
-      label: 'Artist Atelier',
-      description: 'Creative workspace with paints and brushes.',
-      prompt: 'Place the {subject} on a splatter-painted wooden worktable in an artist\'s bright studio. Surrounded by oil paint tubes, brushes in a jar, and a palette. The atmosphere is creative, authentic, and bespoke.',
       category: 'Lifestyle'
     });
 
@@ -170,24 +124,6 @@ class PresetFactory {
       label: 'Beach Scene',
       description: 'Sunny sandy beach with ocean vibes.',
       prompt: 'Place the {subject} on golden sand at the beach. Bright natural sunlight, with a blurred turquoise ocean and blue sky in the background. Summer vacation atmosphere.',
-      category: 'Nature'
-    });
-
-    this.registerPreset({
-      id: 'golden_hour',
-      icon: '🌅',
-      label: 'Golden Hour',
-      description: 'Warm sunset glow in a natural field.',
-      prompt: 'Place the {subject} resting gently on tall, dry grass in a meadow during golden hour. Intense, warm backlighting from the setting sun creates a magical glow and subtle lens flare. The atmosphere is dreamy, nostalgic, and deeply comforting.',
-      category: 'Nature'
-    });
-
-    this.registerPreset({
-      id: 'forest_moss',
-      icon: '🍄',
-      label: 'Enchanted Forest',
-      description: 'Magical mossy floor with ethereal light.',
-      prompt: 'Place the {subject} resting on a bed of vibrant green moss on the forest floor. Soft, ethereal beams of light filtering through ancient trees. Tiny ferns nearby. Magical, fairytale, and immersive atmosphere.',
       category: 'Nature'
     });
 
