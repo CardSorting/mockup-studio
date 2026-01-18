@@ -103,7 +103,6 @@ export const packagingMiscItems: MockupItem[] = [
     icon: <Icons.CupSleeve />,
     category: 'Packaging'
   },
-  // New Items
   {
     id: 'caulk_tube',
     label: 'Caulk Tube',
@@ -129,6 +128,52 @@ export const packagingMiscItems: MockupItem[] = [
     formatSpec: 'metal artist oil paint tube',
     subjectNoun: 'paint tube',
     icon: <Icons.PaintTube />,
+    category: 'Packaging'
+  },
+  // New Items
+  {
+    id: 'beer_keg',
+    label: 'Beer Keg',
+    description: 'Stainless steel beer keg.',
+    formatSpec: 'stainless steel beer keg',
+    subjectNoun: 'beer keg',
+    icon: <Icons.Keg />,
+    category: 'Packaging'
+  },
+  {
+    id: 'shipping_pallet',
+    label: 'Wood Pallet',
+    description: 'Standard wooden shipping pallet.',
+    formatSpec: 'standard wooden shipping pallet',
+    subjectNoun: 'wooden pallet',
+    icon: <Icons.Pallet />,
+    category: 'Packaging'
+  },
+  {
+    id: 'packing_tape',
+    label: 'Tape Roll',
+    description: 'Roll of clear packing tape.',
+    formatSpec: 'roll of clear packing tape',
+    subjectNoun: 'tape roll',
+    icon: <Icons.TapeRoll />,
+    category: 'Packaging'
+  },
+  {
+    id: 'shrink_wrap',
+    label: 'Shrink Pack',
+    description: 'Shrink wrapped bottle case.',
+    formatSpec: 'case of bottles wrapped in shrink wrap plastic',
+    subjectNoun: 'shrink wrap pack',
+    icon: <Icons.ShrinkWrap />,
+    category: 'Packaging'
+  },
+  {
+    id: 'zip_tie',
+    label: 'Zip Tie Tag',
+    description: 'Security seal tag.',
+    formatSpec: 'plastic security zip tie tag',
+    subjectNoun: 'zip tie tag',
+    icon: <Icons.ZipTie />,
     category: 'Packaging'
   }
 ];

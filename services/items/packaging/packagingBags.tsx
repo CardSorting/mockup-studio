@@ -103,7 +103,6 @@ export const packagingBagItems: MockupItem[] = [
     icon: <Icons.StickPack />,
     category: 'Bags'
   },
-  // New Items
   {
     id: 'ziplock_bag',
     label: 'Ziplock Bag',
@@ -147,6 +146,52 @@ export const packagingBagItems: MockupItem[] = [
     formatSpec: 'waterproof roll-top dry bag',
     subjectNoun: 'dry bag',
     icon: <Icons.DryBag />,
+    category: 'Bags'
+  },
+  // New Items
+  {
+    id: 'sandwich_bag',
+    label: 'Sandwich Bag',
+    description: 'Clear plastic zip sandwich bag.',
+    formatSpec: 'clear plastic sandwich bag with zip seal',
+    subjectNoun: 'sandwich bag',
+    icon: <Icons.SandwichBag />,
+    category: 'Bags'
+  },
+  {
+    id: 'garment_bag',
+    label: 'Garment Bag',
+    description: 'Plastic dry cleaning cover.',
+    formatSpec: 'clear plastic garment bag covering clothes on a hanger',
+    subjectNoun: 'garment bag',
+    icon: <Icons.GarmentBag />,
+    category: 'Bags'
+  },
+  {
+    id: 'ice_bag',
+    label: 'Ice Bag',
+    description: 'Heavy duty drawstring ice bag.',
+    formatSpec: 'clear plastic drawstring ice bag filled with cubes',
+    subjectNoun: 'ice bag',
+    icon: <Icons.IceBag />,
+    category: 'Bags'
+  },
+  {
+    id: 'mylar_bag',
+    label: 'Mylar Bag',
+    description: 'Foil barrier packaging pouch.',
+    formatSpec: 'matte black mylar barrier packaging bag',
+    subjectNoun: 'mylar bag',
+    icon: <Icons.MylarBag />,
+    category: 'Bags'
+  },
+  {
+    id: 'bread_loaf_bag',
+    label: 'Bread Loaf Bag',
+    description: 'Plastic bread bag with twist tie.',
+    formatSpec: 'plastic bread bag with twist tie',
+    subjectNoun: 'bread bag',
+    icon: <Icons.BreadLoafBag />,
     category: 'Bags'
   }
 ];

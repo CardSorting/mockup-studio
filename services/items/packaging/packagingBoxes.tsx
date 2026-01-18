@@ -166,7 +166,6 @@ export const packagingBoxItems: MockupItem[] = [
     icon: <Icons.WoodenCrate />,
     category: 'Boxes'
   },
-  // New Items
   {
     id: 'hat_box',
     label: 'Hat Box',
@@ -219,6 +218,52 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'small square two-piece jewelry gift box',
     subjectNoun: 'jewelry box',
     icon: <Icons.GiftBoxRibbon />,
+    category: 'Boxes'
+  },
+  // New Items
+  {
+    id: 'playing_card_box',
+    label: 'Card Tuck Box',
+    description: 'Poker playing card box.',
+    formatSpec: 'standard tuck box for poker playing cards',
+    subjectNoun: 'card box',
+    icon: <Icons.TuckBox />,
+    category: 'Boxes'
+  },
+  {
+    id: 'big_box_software',
+    label: 'Software Box',
+    description: 'Vintage big box PC game packaging.',
+    formatSpec: 'vintage big box PC game software packaging',
+    subjectNoun: 'software box',
+    icon: <Icons.BigSoftwareBox />,
+    category: 'Boxes'
+  },
+  {
+    id: 'tea_bag_box',
+    label: 'Tea Box',
+    description: 'Small square tea box.',
+    formatSpec: 'small square cardboard tea bag box',
+    subjectNoun: 'tea box',
+    icon: <Icons.TeaBox />,
+    category: 'Boxes'
+  },
+  {
+    id: 'storage_bin_box',
+    label: 'Storage Bin',
+    description: 'Plastic storage tote with lid.',
+    formatSpec: 'heavy duty plastic storage bin with lid',
+    subjectNoun: 'storage bin',
+    icon: <Icons.StorageBin />,
+    category: 'Boxes'
+  },
+  {
+    id: 'french_fry_box',
+    label: 'Fry Box',
+    description: 'Paperboard scoop fry container.',
+    formatSpec: 'red paperboard french fry scoop box',
+    subjectNoun: 'fry box',
+    icon: <Icons.FryBox />,
     category: 'Boxes'
   }
 ];

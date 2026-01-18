@@ -185,5 +185,40 @@ export const PackagingBoxIcons = {
       <path d="M4 8l2-4h12l2 4" strokeWidth={1.5} />
       <rect x="8" y="4" width="8" height="8" rx="1" fill="white" strokeWidth={1.5} />
     </svg>
+  ),
+  TuckBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="6" y="6" width="12" height="16" rx="1" strokeWidth={1.5} />
+      <path d="M6 10h12" strokeWidth={1.5} />
+      <path d="M10 6V3h4v3" strokeWidth={1.5} />
+    </svg>
+  ),
+  BigSoftwareBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="4" width="14" height="18" strokeWidth={1.5} />
+      <path d="M4 4l2-2h14v18l-2 2" strokeWidth={1.5} />
+      <path d="M18 4v18" strokeWidth={1.5} />
+    </svg>
+  ),
+  TeaBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="7" y="9" width="10" height="10" rx="1" strokeWidth={1.5} />
+      <path d="M7 9l5-4 5 4" strokeWidth={1.5} />
+      <path d="M12 9v10" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  StorageBin: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M4 8l2 12h12l2-12H4z" strokeWidth={1.5} />
+      <path d="M2 8h20" strokeWidth={1.5} />
+      <rect x="8" y="6" width="8" height="2" rx="1" strokeWidth={1.5} />
+    </svg>
+  ),
+  FryBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M6 20l2-10 2-4h4l2 4 2 10H6z" strokeWidth={1.5} />
+      <path d="M10 6v4" strokeWidth={1.5} opacity="0.3"/>
+      <path d="M14 6v4" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
   )
 };

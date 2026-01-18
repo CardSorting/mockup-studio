@@ -140,5 +140,43 @@ export const PackagingMiscIcons = {
       <path d="M7 22h10V8L12 2 7 8v14z" strokeWidth={1.5} />
       <rect x="9" y="8" width="6" height="8" strokeWidth={1.5} opacity="0.3"/>
     </svg>
+  ),
+  Keg: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M5 6v12c0 1.66 3.13 3 7 3s7-1.34 7-3V6" strokeWidth={1.5} />
+      <ellipse cx="12" cy="6" rx="7" ry="3" strokeWidth={1.5} />
+      <path d="M5 10c0 1.66 3.13 3 7 3s7-1.34 7-3" strokeWidth={1.5} opacity="0.3"/>
+      <path d="M5 14c0 1.66 3.13 3 7 3s7-1.34 7-3" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  Pallet: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="2" y="16" width="20" height="4" strokeWidth={1.5} />
+      <path d="M4 16V10h16v6" strokeWidth={1.5} />
+      <rect x="4" y="8" width="16" height="2" strokeWidth={1.5} />
+      <path d="M12 10v6" strokeWidth={1.5} />
+    </svg>
+  ),
+  TapeRoll: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="12" cy="12" r="8" strokeWidth={1.5} />
+      <circle cx="12" cy="12" r="4" strokeWidth={1.5} />
+      <path d="M12 4l3 3" strokeWidth={1.5} />
+    </svg>
+  ),
+  ShrinkWrap: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="6" width="6" height="12" rx="1" strokeWidth={1.5} />
+      <rect x="14" y="6" width="6" height="12" rx="1" strokeWidth={1.5} />
+      <path d="M4 12h16" strokeWidth={1.5} opacity="0.3" strokeDasharray="2 2"/>
+      <rect x="2" y="8" width="20" height="8" rx="2" strokeWidth={1.5} fill="currentColor" fillOpacity="0.1" />
+    </svg>
+  ),
+  ZipTie: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M12 4v16" strokeWidth={1.5} />
+      <circle cx="12" cy="8" r="3" strokeWidth={1.5} />
+      <rect x="10" y="3" width="4" height="2" strokeWidth={1.5} fill="currentColor"/>
+    </svg>
   )
 };

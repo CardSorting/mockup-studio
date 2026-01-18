@@ -157,7 +157,6 @@ export const packagingBottleItems: MockupItem[] = [
     icon: <Icons.PlasticBucket />,
     category: 'Bottles'
   },
-  // New Items
   {
     id: 'growler',
     label: 'Growler Jug',
@@ -210,6 +209,52 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'small 50ml plastic liquor nip bottle',
     subjectNoun: 'mini bottle',
     icon: <Icons.LiquorBottle />,
+    category: 'Bottles'
+  },
+  // New Items
+  {
+    id: 'test_tube',
+    label: 'Test Tube',
+    description: 'Glass test tube with cork.',
+    formatSpec: 'glass test tube with cork stopper',
+    subjectNoun: 'test tube',
+    icon: <Icons.TestTube />,
+    category: 'Bottles'
+  },
+  {
+    id: 'maple_leaf_bottle',
+    label: 'Leaf Bottle',
+    description: 'Maple leaf shaped glass bottle.',
+    formatSpec: 'glass maple syrup bottle shaped like a maple leaf',
+    subjectNoun: 'leaf bottle',
+    icon: <Icons.LeafBottle />,
+    category: 'Bottles'
+  },
+  {
+    id: 'potion_bottle',
+    label: 'Potion Bottle',
+    description: 'Round bottom potion flask.',
+    formatSpec: 'round bottom glass potion flask bottle with cork',
+    subjectNoun: 'potion bottle',
+    icon: <Icons.PotionBottle />,
+    category: 'Bottles'
+  },
+  {
+    id: 'honey_bear',
+    label: 'Honey Bear',
+    description: 'Plastic bear shaped honey bottle.',
+    formatSpec: 'plastic honey bear squeeze bottle',
+    subjectNoun: 'honey bear',
+    icon: <Icons.HoneyBear />,
+    category: 'Bottles'
+  },
+  {
+    id: 'roll_on_bottle',
+    label: 'Roll-on Bottle',
+    description: 'Glass roll-on applicator bottle.',
+    formatSpec: 'glass essential oil roll-on bottle',
+    subjectNoun: 'roll-on bottle',
+    icon: <Icons.RollOnBottle />,
     category: 'Bottles'
   }
 ];

@@ -173,5 +173,39 @@ export const PackagingBottleIcons = {
       <path d="M7 9v11a2 2 0 002 2h6a2 2 0 002-2V9c0-3-3-4-5-4s-5 1-5 4z" strokeWidth={1.5} />
       <rect x="9" y="2" width="6" height="3" rx="1" strokeWidth={1.5} />
     </svg>
+  ),
+  TestTube: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M9 2v18a3 3 0 006 0V2" strokeWidth={1.5} />
+      <path d="M9 6h6" strokeWidth={1.5} opacity="0.3"/>
+      <path d="M9 14h6" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  LeafBottle: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M12 2v4c-4 2-6 6-6 10a2 2 0 002 2h8a2 2 0 002-2c0-4-2-8-6-10" strokeWidth={1.5} />
+      <circle cx="14" cy="6" r="1" strokeWidth={1.5} />
+    </svg>
+  ),
+  PotionBottle: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <circle cx="12" cy="14" r="7" strokeWidth={1.5} />
+      <path d="M12 7V3" strokeWidth={1.5} />
+      <rect x="10" y="3" width="4" height="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  HoneyBear: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M12 5c-2 0-3 2-3 4s1 3 3 3 3-1 3-3-1-4-3-4z" strokeWidth={1.5} />
+      <path d="M9 12c-2 0-3 3-3 6s3 4 6 4 6-1 6-4-1-6-3-6" strokeWidth={1.5} />
+      <circle cx="8" cy="4" r="1.5" strokeWidth={1.5} />
+      <circle cx="16" cy="4" r="1.5" strokeWidth={1.5} />
+    </svg>
+  ),
+  RollOnBottle: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="9" y="8" width="6" height="14" rx="2" strokeWidth={1.5} />
+      <circle cx="12" cy="5" r="3" strokeWidth={1.5} />
+    </svg>
   )
 };

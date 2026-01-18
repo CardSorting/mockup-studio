@@ -119,5 +119,40 @@ export const PackagingBagIcons = {
       <rect x="5" y="4" width="14" height="4" rx="2" strokeWidth={1.5} />
       <path d="M8 6h8" strokeWidth={1.5} opacity="0.5"/>
     </svg>
+  ),
+  SandwichBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="6" width="16" height="14" rx="1" strokeWidth={1.5} />
+      <path d="M4 9h16" strokeWidth={1.5} strokeDasharray="2 2" />
+      <path d="M8 12l4 4 4-4" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  GarmentBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M12 2v2" strokeWidth={1.5} />
+      <path d="M6 4h12l2 18H4L6 4z" strokeWidth={1.5} />
+      <path d="M12 4v18" strokeWidth={1.5} strokeDasharray="1 1" />
+    </svg>
+  ),
+  IceBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M6 8l1 13h10l1-13H6z" strokeWidth={1.5} />
+      <path d="M8 8V5a1 1 0 011-1h6a1 1 0 011 1v3" strokeWidth={1.5} />
+      <path d="M9 13h6M10 16h4" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  MylarBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="5" y="4" width="14" height="16" rx="1" strokeWidth={1.5} />
+      <path d="M5 8h14" strokeWidth={1.5} />
+      <path d="M19 8L5 20" strokeWidth={1.5} opacity="0.2"/>
+    </svg>
+  ),
+  BreadLoafBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="6" width="16" height="12" rx="4" strokeWidth={1.5} />
+      <path d="M4 12h16" strokeWidth={1.5} opacity="0.3"/>
+      <rect x="8" y="5" width="4" height="2" strokeWidth={1.5} fill="currentColor"/>
+    </svg>
   )
 };
