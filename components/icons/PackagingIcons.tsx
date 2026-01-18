@@ -1,3 +1,4 @@
+
 import React from 'react';
 
 export const PackagingIcons = {
@@ -214,6 +215,153 @@ export const PackagingIcons = {
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 8l7-5 7 5" />
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 3v5" opacity="0.5" />
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 8h14" opacity="0.5" />
+    </svg>
+  ),
+  // NEW ICONS START HERE
+  BubbleMailer: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="4" width="16" height="16" rx="2" strokeWidth={1.5} />
+      <path d="M4 14l8-4 8 4" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M4 8l8 4 8-4" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx="8" cy="16" r="1" strokeWidth={1.5} opacity="0.3" />
+      <circle cx="16" cy="16" r="1" strokeWidth={1.5} opacity="0.3" />
+      <circle cx="12" cy="18" r="1" strokeWidth={1.5} opacity="0.3" />
+    </svg>
+  ),
+  ShoeBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M4 8h16v10a2 2 0 01-2 2H6a2 2 0 01-2-2V8z" strokeWidth={1.5} />
+      <path d="M2 5h20v3H2z" strokeWidth={1.5} />
+    </svg>
+  ),
+  TissueBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M20 9l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 9m8 4v10M4 9v10l8 4" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <ellipse cx="12" cy="9" rx="3" ry="1.5" strokeWidth={1.5} />
+    </svg>
+  ),
+  Matchbox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="6" width="12" height="12" rx="1" strokeWidth={1.5} />
+      <path d="M16 6v12h4V6h-4z" strokeWidth={1.5} />
+      <path d="M16 8h-2" strokeWidth={1.5} strokeLinecap="round" />
+    </svg>
+  ),
+  RoundTin: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M4 14v4a4 4 0 0016 0v-4" strokeWidth={1.5} />
+      <ellipse cx="12" cy="14" rx="8" ry="4" strokeWidth={1.5} />
+      <ellipse cx="12" cy="6" rx="8" ry="4" strokeWidth={1.5} />
+      <path d="M4 6v8" strokeWidth={1.5} />
+      <path d="M20 6v8" strokeWidth={1.5} />
+    </svg>
+  ),
+  Deodorant: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="7" y="8" width="10" height="12" rx="2" strokeWidth={1.5} />
+      <path d="M7 8c0-3 2.5-5 5-5s5 2 5 5" strokeWidth={1.5} />
+      <path d="M7 16h10" strokeWidth={1.5} opacity="0.3" />
+    </svg>
+  ),
+  Lipstick: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="9" y="10" width="6" height="10" rx="1" strokeWidth={1.5} />
+      <path d="M9 10V6l6-2v6" strokeWidth={1.5} />
+      <path d="M9 14h6" strokeWidth={1.5} opacity="0.3" />
+    </svg>
+  ),
+  Mascara: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="10" y="8" width="4" height="14" rx="1" strokeWidth={1.5} />
+      <rect x="10" y="2" width="4" height="6" rx="1" strokeWidth={1.5} />
+      <path d="M10 8h4" strokeWidth={1.5} />
+    </svg>
+  ),
+  Compact: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="6" y="14" width="12" height="4" rx="2" strokeWidth={1.5} />
+      <path d="M6 14c0-4 2.5-8 6-8s6 4 6 8" strokeWidth={1.5} />
+      <circle cx="12" cy="10" r="2" strokeWidth={1.5} opacity="0.5" />
+    </svg>
+  ),
+  Perfume: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="6" y="9" width="12" height="12" rx="2" strokeWidth={1.5} />
+      <rect x="10" y="3" width="4" height="4" rx="1" strokeWidth={1.5} />
+      <path d="M12 7v2" strokeWidth={1.5} />
+      <circle cx="12" cy="15" r="3" strokeWidth={1.5} opacity="0.3" />
+    </svg>
+  ),
+  Shampoo: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M7 8c0-2 2-4 5-4s5 2 5 4v12a2 2 0 01-2 2H9a2 2 0 01-2-2V8z" strokeWidth={1.5} />
+      <path d="M10 4V2h4v2" strokeWidth={1.5} />
+      <path d="M7 12h10" strokeWidth={1.5} opacity="0.3" />
+    </svg>
+  ),
+  TriggerSpray: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M8 12l2 10h6l-1-10" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M10 12V9h4l4 2" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M14 9V6h-2" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M12 9l-2 2" strokeWidth={1.5} />
+    </svg>
+  ),
+  CoffeeCarrier: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M4 12h16v8a2 2 0 01-2 2H6a2 2 0 01-2-2v-8z" strokeWidth={1.5} />
+      <path d="M12 12V4" strokeWidth={1.5} />
+      <rect x="10" y="4" width="4" height="3" rx="1" strokeWidth={1.5} />
+      <circle cx="8" cy="12" r="3" strokeWidth={1.5} />
+      <circle cx="16" cy="12" r="3" strokeWidth={1.5} />
+    </svg>
+  ),
+  KraftPouch: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path d="M6 6h12l1 14a2 2 0 01-2 2H7a2 2 0 01-2-2L6 6z" strokeWidth={1.5} />
+      <path d="M6 10h12" strokeWidth={1.5} opacity="0.3" />
+      <circle cx="12" cy="16" r="3" strokeWidth={1.5} opacity="0.3" />
+    </svg>
+  ),
+  WineBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="8" y="2" width="8" height="20" rx="1" strokeWidth={1.5} />
+      <path d="M8 8h8" strokeWidth={1.5} />
+      <circle cx="12" cy="14" r="2" strokeWidth={1.5} opacity="0.3" />
+    </svg>
+  ),
+  HangTabBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="6" y="8" width="12" height="12" rx="1" strokeWidth={1.5} />
+      <path d="M6 8V4h12v4" strokeWidth={1.5} />
+      <circle cx="12" cy="6" r="1" strokeWidth={1.5} />
+    </svg>
+  ),
+  PillowBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="6" width="16" height="12" rx="1" strokeWidth={1.5} />
+      <path d="M4 6c2 6 2 6 0 12" strokeWidth={1.5} />
+      <path d="M20 6c-2 6-2 6 0 12" strokeWidth={1.5} />
+    </svg>
+  ),
+  GableBox: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="4" y="10" width="16" height="10" rx="1" strokeWidth={1.5} />
+      <path d="M4 10L8 4h8l4 6" strokeWidth={1.5} />
+      <rect x="10" y="4" width="4" height="2" strokeWidth={1.5} />
+    </svg>
+  ),
+  DieCutBag: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="5" y="4" width="14" height="18" rx="1" strokeWidth={1.5} />
+      <ellipse cx="12" cy="8" rx="3" ry="1" strokeWidth={1.5} />
+    </svg>
+  ),
+  RetailBlister: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <rect x="6" y="3" width="12" height="18" rx="2" strokeWidth={1.5} />
+      <circle cx="12" cy="5" r="1" strokeWidth={1.5} />
+      <rect x="8" y="9" width="8" height="8" rx="1" strokeWidth={1.5} />
     </svg>
   )
 };
