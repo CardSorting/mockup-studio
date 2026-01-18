@@ -40,7 +40,7 @@ function App() {
   const presetCategories: (PresetCategory | 'All')[] = ['All', 'Studio', 'Lifestyle', 'Nature', 'Urban', 'Vintage'];
   const productCategories: (MockupCategory | 'All')[] = [
     'All', 
-    'FastFood', 'Vehicles', 'Electronics', 'Anime',
+    'Beauty', 'FastFood', 'Vehicles', 'Electronics', 'Anime',
     'Home', 'Bedroom', 'Bathroom', 'Pets', 'Tools',
     'Bakery', 'Kitchen', 'Dining', 
     'Candy', 'Snacks', 'Drinks', 'Bottled', 'Canned', 'Freezer', 
@@ -52,6 +52,13 @@ function App() {
     All: (
       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+      </svg>
+    ),
+    Beauty: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 11v8a1 1 0 001 1h4a1 1 0 001-1v-8M9 11h6" />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4l3 7H9l3-7z" />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4c-1 0-2 1-2 2v5h4V6c0-1-1-2-2-2z" />
       </svg>
     ),
     FastFood: (
