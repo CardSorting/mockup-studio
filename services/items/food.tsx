@@ -3,7 +3,7 @@ import { MockupItem } from '../../types';
 import { Icons } from '../../components/MockupIcons';
 
 export const foodItems: MockupItem[] = [
-  // --- BAKERY (New) ---
+  // --- BAKERY ---
   {
     id: 'macaron_box',
     label: 'Macaron Box',
@@ -77,7 +77,7 @@ export const foodItems: MockupItem[] = [
     category: 'Bakery'
   },
 
-  // --- KITCHEN (New) ---
+  // --- KITCHEN ---
   {
     id: 'chef_hat',
     label: 'Chef Hat',
@@ -93,7 +93,7 @@ export const foodItems: MockupItem[] = [
     description: 'Full bib kitchen apron.',
     formatSpec: 'full bib fabric kitchen chef apron',
     subjectNoun: 'apron',
-    icon: <Icons.Apron />, // Reusing generic apron
+    icon: <Icons.Apron />, 
     category: 'Kitchen'
   },
   {
@@ -120,7 +120,7 @@ export const foodItems: MockupItem[] = [
     description: 'Printed cotton kitchen towel.',
     formatSpec: 'folded cotton kitchen tea towel',
     subjectNoun: 'tea towel',
-    icon: <Icons.SportsTowel />, // Reusing towel
+    icon: <Icons.SportsTowel />, 
     category: 'Kitchen'
   },
   {
@@ -169,7 +169,7 @@ export const foodItems: MockupItem[] = [
     category: 'Kitchen'
   },
 
-  // --- DINING (New) ---
+  // --- DINING ---
   {
     id: 'dinner_plate',
     label: 'Dinner Plate',
@@ -194,7 +194,7 @@ export const foodItems: MockupItem[] = [
     description: 'Rectangular table placemat.',
     formatSpec: 'rectangular fabric table placemat',
     subjectNoun: 'placemat',
-    icon: <Icons.Mousepad />, // Similar shape
+    icon: <Icons.Mousepad />, 
     category: 'Dining'
   },
   {
@@ -234,6 +234,24 @@ export const foodItems: MockupItem[] = [
     category: 'Dining'
   },
   {
+    id: 'martini_glass',
+    label: 'Martini Glass',
+    description: 'Classic triangular cocktail glass.',
+    formatSpec: 'classic triangular martini cocktail glass with a green olive',
+    subjectNoun: 'martini glass',
+    icon: <Icons.MartiniGlass />,
+    category: 'Dining'
+  },
+  {
+    id: 'rocks_glass',
+    label: 'Whiskey Glass',
+    description: 'Heavy base rocks glass.',
+    formatSpec: 'heavy-bottom glass whiskey rocks glass with ice cubes',
+    subjectNoun: 'whiskey glass',
+    icon: <Icons.WhiskeyGlass />,
+    category: 'Dining'
+  },
+  {
     id: 'table_tent',
     label: 'Table Tent',
     description: 'Paper table menu tent.',
@@ -261,7 +279,7 @@ export const foodItems: MockupItem[] = [
     category: 'Dining'
   },
 
-  // --- PANTRY / CULINARY (Extended) ---
+  // --- PANTRY / CULINARY ---
   {
     id: 'spice_jar',
     label: 'Spice Jar',
@@ -342,7 +360,7 @@ export const foodItems: MockupItem[] = [
     description: 'Rectangular chewing gum pack.',
     formatSpec: 'rectangular pack of chewing gum',
     subjectNoun: 'gum pack',
-    icon: <Icons.Candy />, // Reusing generic candy
+    icon: <Icons.Candy />, 
     category: 'Candy'
   },
   {
@@ -360,7 +378,7 @@ export const foodItems: MockupItem[] = [
     description: 'Fancy chocolate truffle box.',
     formatSpec: 'luxury square chocolate truffle box packaging',
     subjectNoun: 'truffle box',
-    icon: <Icons.MacaronBox />, // Similar shape
+    icon: <Icons.MacaronBox />, 
     category: 'Candy'
   },
   {
@@ -416,7 +434,7 @@ export const foodItems: MockupItem[] = [
     description: 'Bag of frozen vegetables.',
     formatSpec: 'plastic bag of frozen vegetables',
     subjectNoun: 'frozen veggie bag',
-    icon: <Icons.ChipsBag />, // Similar form factor
+    icon: <Icons.ChipsBag />, 
     category: 'Freezer'
   },
   {
@@ -537,7 +555,7 @@ export const foodItems: MockupItem[] = [
     description: 'Resealable jerky bag.',
     formatSpec: 'plastic resealable beef jerky bag',
     subjectNoun: 'jerky bag',
-    icon: <Icons.CoffeeBag />, // Similar pouch style
+    icon: <Icons.CoffeeBag />, 
     category: 'Snacks'
   },
   {
@@ -615,12 +633,39 @@ export const foodItems: MockupItem[] = [
     category: 'Bottled'
   },
   {
+    id: 'champagne_bottle',
+    label: 'Champagne',
+    description: 'Luxury champagne bottle.',
+    formatSpec: 'luxury dark glass champagne bottle with gold foil top wrap',
+    subjectNoun: 'champagne bottle',
+    icon: <Icons.ChampagneBottle />,
+    category: 'Bottled'
+  },
+  {
+    id: 'flask_bottle',
+    label: 'Hydro Flask',
+    description: 'Trendy insulated water bottle.',
+    formatSpec: 'matte finish insulated stainless steel water bottle with a screw cap',
+    subjectNoun: 'insulated bottle',
+    icon: <Icons.FlaskBottle />,
+    category: 'Bottled'
+  },
+  {
+    id: 'juice_jug',
+    label: 'Juice Jug',
+    description: 'Large handled plastic juice jug.',
+    formatSpec: 'large transparent plastic juice jug with side handle',
+    subjectNoun: 'juice jug',
+    icon: <Icons.JuiceJug />,
+    category: 'Bottled'
+  },
+  {
     id: 'maple_syrup',
     label: 'Maple Syrup',
     description: 'Glass syrup bottle with handle.',
     formatSpec: 'glass maple syrup bottle with small handle',
     subjectNoun: 'syrup bottle',
-    icon: <Icons.OliveOil />, // Reusing bottle shape
+    icon: <Icons.OliveOil />, 
     category: 'Bottled'
   },
   {
@@ -629,7 +674,7 @@ export const foodItems: MockupItem[] = [
     description: 'Plastic dressing bottle.',
     formatSpec: 'plastic salad dressing bottle',
     subjectNoun: 'dressing bottle',
-    icon: <Icons.PumpBottle />, // Close enough shape without pump
+    icon: <Icons.PumpBottle />, 
     category: 'Bottled'
   },
   {
@@ -638,7 +683,7 @@ export const foodItems: MockupItem[] = [
     description: 'Glass barbecue sauce bottle.',
     formatSpec: 'glass barbecue sauce bottle',
     subjectNoun: 'BBQ sauce bottle',
-    icon: <Icons.VitaminBottle />, // Reusing wide bottle
+    icon: <Icons.VitaminBottle />, 
     category: 'Bottled'
   },
 
@@ -713,6 +758,15 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'paper takeaway coffee cup with lid and sleeve',
     subjectNoun: 'coffee cup',
     icon: <Icons.CoffeePaperCup />,
+    category: 'Drinks'
+  },
+  {
+    id: 'coffee_carafe',
+    label: 'Coffee Carafe',
+    description: 'Glass diner style coffee pot.',
+    formatSpec: 'glass diner coffee carafe with black handle filled with coffee',
+    subjectNoun: 'coffee carafe',
+    icon: <Icons.Carafe />,
     category: 'Drinks'
   },
   {

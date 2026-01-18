@@ -370,5 +370,49 @@ export const FoodIcons = {
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 4c-2 2-2 5 0 7" />
        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M18 6l2 2" />
     </svg>
+  ),
+  ChampagneBottle: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M10 10v-6h4v6" strokeWidth={1.5} strokeLinecap="round"/>
+       <path d="M9 10c0-3 6-3 6 0v10a2 2 0 01-2 2h-2a2 2 0 01-2-2V10z" strokeWidth={1.5} strokeLinecap="round"/>
+       <path d="M10 5h4" strokeWidth={1.5} strokeLinecap="round" opacity="0.5"/>
+       <rect x="10.5" y="12" width="3" height="4" rx="0.5" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  MartiniGlass: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M5 5l7 7 7-7H5z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M12 12v7" strokeWidth={1.5} strokeLinecap="round"/>
+       <path d="M8 19h8" strokeWidth={1.5} strokeLinecap="round"/>
+       <circle cx="12" cy="8" r="1" fill="currentColor" opacity="0.5"/>
+    </svg>
+  ),
+  WhiskeyGlass: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M6 4l1 15a2 2 0 002 2h6a2 2 0 002-2l1-15H6z" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"/>
+       <path d="M6 16h12" strokeWidth={1.5} opacity="0.2"/>
+       <rect x="9" y="10" width="3" height="3" transform="rotate(15 10.5 11.5)" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  FlaskBottle: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M8 6h8v14a2 2 0 01-2 2h-4a2 2 0 01-2-2V6z" strokeWidth={1.5} strokeLinecap="round"/>
+       <rect x="9" y="2" width="6" height="4" rx="1" strokeWidth={1.5}/>
+       <path d="M8 10h8" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
+  ),
+  JuiceJug: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M7 8l1-3h8l1 3v12a2 2 0 01-2 2H9a2 2 0 01-2-2V8z" strokeWidth={1.5} strokeLinecap="round"/>
+       <path d="M17 10h2v4h-2" strokeWidth={1.5} strokeLinecap="round"/>
+       <path d="M10 5V3h4v2" strokeWidth={1.5} strokeLinecap="round"/>
+    </svg>
+  ),
+  Carafe: () => (
+    <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+       <path d="M12 4c-3 0-5 2-5 5v2c-2 1-3 3-3 6 0 3 2 5 5 5h6c3 0 5-2 5-5 0-3-1-5-3-6V9c0-3-2-5-5-5z" strokeWidth={1.5} strokeLinecap="round"/>
+       <path d="M7 11h10" strokeWidth={1.5} opacity="0.3"/>
+       <path d="M4 15c2 0 3-1 4-2" strokeWidth={1.5} opacity="0.3"/>
+    </svg>
   )
 };

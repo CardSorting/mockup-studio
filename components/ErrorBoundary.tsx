@@ -1,3 +1,4 @@
+
 import React, { Component, ErrorInfo, ReactNode } from 'react';
 
 interface Props {
@@ -9,14 +10,16 @@ interface State {
   error: Error | null;
 }
 
-export class ErrorBoundary extends Component<Props, State> {
-  // Added explicit constructor to fix inheritance-related type recognition issues for 'this.props'
+// Fix: Use React.Component explicitly to ensure inheritance of props and state is correctly recognized by TypeScript
+export class ErrorBoundary extends React.Component<Props, State> {
+  // Fix: Initialize state as a class property to ensure the 'state' property is explicitly defined on the class
+  public state: State = {
+    hasError: false,
+    error: null
+  };
+
   constructor(props: Props) {
     super(props);
-    this.state = {
-      hasError: false,
-      error: null
-    };
   }
 
   public static getDerivedStateFromError(error: Error): State {
@@ -33,6 +36,7 @@ export class ErrorBoundary extends Component<Props, State> {
   };
 
   public render() {
+    // Fix: Access state through 'this.state' which is now correctly recognized
     if (this.state.hasError) {
       return (
         <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4 font-sans">
@@ -48,8 +52,10 @@ export class ErrorBoundary extends Component<Props, State> {
             <p className="text-slate-500 mb-6 text-sm">
               We encountered an unexpected error. Please try reloading the page.
             </p>
+            {/* Fix: Accessing error property from explicitly typed state */}
             {this.state.error && (
                <div className="mb-6 p-3 bg-slate-100 rounded text-xs text-left overflow-auto max-h-32 text-slate-600 font-mono border border-slate-200">
+                 {/* Fix: Ensuring state error is treated as a valid object */}
                  {this.state.error.toString()}
                </div>
             )}
@@ -64,7 +70,7 @@ export class ErrorBoundary extends Component<Props, State> {
       );
     }
 
-    // Now correctly recognized by the compiler after constructor addition
+    // Fix: Access props through 'this.props' which is now correctly recognized via React.Component inheritance
     return this.props.children;
   }
 }
