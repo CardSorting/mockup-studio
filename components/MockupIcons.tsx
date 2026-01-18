@@ -15,6 +15,7 @@ import { KitchenIcons } from './icons/KitchenIcons';
 import { DiningIcons } from './icons/DiningIcons';
 import { DrinkIcons } from './icons/DrinkIcons';
 import { FoodIcons } from './icons/FoodIcons';
+import { SnackIcons } from './icons/SnackIcons';
 import { MedicalIcons } from './icons/MedicalIcons';
 import { SignIcons } from './icons/SignIcons';
 import { StickerIcons } from './icons/StickerIcons';
@@ -42,6 +43,7 @@ export const Icons = {
   ...DiningIcons,
   ...DrinkIcons,
   ...FoodIcons,
+  ...SnackIcons,
   ...MedicalIcons,
   ...SignIcons,
   ...StickerIcons,
