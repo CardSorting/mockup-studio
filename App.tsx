@@ -1,3 +1,4 @@
+
 import React, { useState, useRef, useMemo, useEffect } from 'react';
 import { Header } from './components/Header';
 import { Button } from './components/Button';
@@ -40,10 +41,10 @@ function App() {
   const productCategories: (MockupCategory | 'All')[] = [
     'All', 
     'Vehicles', 'Electronics', 'Anime',
-    'Home', 'Bedroom', 'Bathroom', 'Pets', 'Tools', // Added Tools here
+    'Home', 'Bedroom', 'Bathroom', 'Pets', 'Tools',
     'Bakery', 'Kitchen', 'Dining', 
     'Candy', 'Snacks', 'Drinks', 'Bottled', 'Canned', 'Freezer', 
-    'Stickers', 'Packaging', 'Medical', 'Signs', 'Print', 'Apparel', 'Accessories', 'Media', 'Toys', 'Sports', 'Jewelry', 'Acrylic'
+    'Stickers', 'Boxes', 'Bags', 'Bottles', 'Packaging', 'Medical', 'Signs', 'Print', 'Apparel', 'Accessories', 'Media', 'Toys', 'Sports', 'Jewelry', 'Acrylic'
   ];
 
   // Icons for Categories
@@ -150,6 +151,23 @@ function App() {
     Packaging: (
       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+      </svg>
+    ),
+    Boxes: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+      </svg>
+    ),
+    Bags: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+      </svg>
+    ),
+    Bottles: (
+      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 10v10a2 2 0 002 2h4a2 2 0 002-2V10" />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 7h10" />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 7V4h3" />
       </svg>
     ),
     Medical: (

@@ -1,3 +1,4 @@
+
 import React from 'react';
 
 export interface GeneratedImageResult {
@@ -21,7 +22,7 @@ export interface ImageDimension {
 }
 
 export type PresetCategory = 'Studio' | 'Lifestyle' | 'Nature' | 'Urban' | 'Vintage';
-export type MockupCategory = 'Apparel' | 'Print' | 'Home' | 'Accessories' | 'Packaging' | 'Media' | 'Toys' | 'Sports' | 'Jewelry' | 'Acrylic' | 'Medical' | 'Signs' | 'Stickers' | 'Candy' | 'Freezer' | 'Canned' | 'Snacks' | 'Bottled' | 'Drinks' | 'Vehicles' | 'Bakery' | 'Kitchen' | 'Dining' | 'Bathroom' | 'Bedroom' | 'Electronics' | 'Anime' | 'Pets' | 'Tools';
+export type MockupCategory = 'Apparel' | 'Print' | 'Home' | 'Accessories' | 'Packaging' | 'Boxes' | 'Bags' | 'Bottles' | 'Media' | 'Toys' | 'Sports' | 'Jewelry' | 'Acrylic' | 'Medical' | 'Signs' | 'Stickers' | 'Candy' | 'Freezer' | 'Canned' | 'Snacks' | 'Bottled' | 'Drinks' | 'Vehicles' | 'Bakery' | 'Kitchen' | 'Dining' | 'Bathroom' | 'Bedroom' | 'Electronics' | 'Anime' | 'Pets' | 'Tools';
 
 export interface MockupPreset {
   id: string;

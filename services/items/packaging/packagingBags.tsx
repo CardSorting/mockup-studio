@@ -11,7 +11,7 @@ export const packagingBagItems: MockupItem[] = [
     formatSpec: 'matte stand-up resealable packaging pouch',
     subjectNoun: 'packaging pouch',
     icon: <Icons.CoffeeBag />, 
-    category: 'Packaging'
+    category: 'Bags'
   },
   {
     id: 'spout_pouch',
@@ -20,7 +20,7 @@ export const packagingBagItems: MockupItem[] = [
     formatSpec: 'plastic spout squeeze pouch packaging',
     subjectNoun: 'spout pouch',
     icon: <Icons.SpoutPouch />,
-    category: 'Packaging'
+    category: 'Bags'
   },
   {
     id: 'shopping_bag',
@@ -29,7 +29,7 @@ export const packagingBagItems: MockupItem[] = [
     formatSpec: 'paper retail shopping bag with handles',
     subjectNoun: 'shopping bag',
     icon: <Icons.ShopBag />,
-    category: 'Packaging'
+    category: 'Bags'
   },
   {
     id: 'kraft_pouch',
@@ -38,7 +38,7 @@ export const packagingBagItems: MockupItem[] = [
     formatSpec: 'brown kraft paper stand-up pouch',
     subjectNoun: 'kraft pouch',
     icon: <Icons.KraftPouch />,
-    category: 'Packaging'
+    category: 'Bags'
   },
   {
     id: 'diecut_bag',
@@ -47,7 +47,7 @@ export const packagingBagItems: MockupItem[] = [
     formatSpec: 'plastic shopping bag with die-cut handle',
     subjectNoun: 'merchandise bag',
     icon: <Icons.DieCutBag />,
-    category: 'Packaging'
+    category: 'Bags'
   },
   {
     id: 'bubble_mailer',
@@ -56,7 +56,7 @@ export const packagingBagItems: MockupItem[] = [
     formatSpec: 'padded bubble mailer shipping envelope',
     subjectNoun: 'bubble mailer',
     icon: <Icons.BubbleMailer />,
-    category: 'Packaging'
+    category: 'Bags'
   },
   {
     id: 'poly_mailer',
@@ -65,7 +65,7 @@ export const packagingBagItems: MockupItem[] = [
     formatSpec: 'grey plastic poly mailer shipping bag',
     subjectNoun: 'poly mailer',
     icon: <Icons.PolyMailerBag />,
-    category: 'Packaging'
+    category: 'Bags'
   },
   {
     id: 'woven_sack',
@@ -74,7 +74,7 @@ export const packagingBagItems: MockupItem[] = [
     formatSpec: 'large woven polypropylene sack',
     subjectNoun: 'woven sack',
     icon: <Icons.WovenSack />,
-    category: 'Packaging'
+    category: 'Bags'
   },
   {
     id: 'burlap_sack',
@@ -83,7 +83,7 @@ export const packagingBagItems: MockupItem[] = [
     formatSpec: 'rustic burlap jute sack tied at the top',
     subjectNoun: 'burlap sack',
     icon: <Icons.BurlapSack />,
-    category: 'Packaging'
+    category: 'Bags'
   },
   {
     id: 'popcorn_bag_paper',
@@ -92,7 +92,7 @@ export const packagingBagItems: MockupItem[] = [
     formatSpec: 'classic striped paper popcorn bag',
     subjectNoun: 'popcorn bag',
     icon: <Icons.PopcornBag />,
-    category: 'Packaging'
+    category: 'Bags'
   },
   {
     id: 'stick_pack',
@@ -101,6 +101,6 @@ export const packagingBagItems: MockupItem[] = [
     formatSpec: 'long thin stick pack sachet',
     subjectNoun: 'stick pack',
     icon: <Icons.StickPack />,
-    category: 'Packaging'
+    category: 'Bags'
   }
 ];

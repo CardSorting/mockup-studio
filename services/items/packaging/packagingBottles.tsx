@@ -11,7 +11,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'large black plastic protein powder supplement tub',
     subjectNoun: 'supplement tub',
     icon: <Icons.ProteinTub />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'detergent_bottle',
@@ -20,7 +20,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'opaque plastic liquid laundry detergent jug',
     subjectNoun: 'detergent bottle',
     icon: <Icons.DetergentBottle />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'cream_jar',
@@ -29,7 +29,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'luxury glass cosmetic cream jar packaging',
     subjectNoun: 'cream jar',
     icon: <Icons.CreamJar />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'pump_bottle',
@@ -38,7 +38,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'plastic lotion bottle with pump dispenser',
     subjectNoun: 'pump bottle',
     icon: <Icons.PumpBottle />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'spray_bottle',
@@ -47,7 +47,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'plastic spray bottle packaging',
     subjectNoun: 'spray bottle',
     icon: <Icons.SprayBottle />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'vitamin_bottle',
@@ -56,7 +56,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'plastic supplement vitamin bottle packaging',
     subjectNoun: 'vitamin bottle',
     icon: <Icons.VitaminBottle />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'dropper_bottle',
@@ -65,7 +65,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'glass cosmetic dropper bottle packaging',
     subjectNoun: 'dropper bottle',
     icon: <Icons.Dropper />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'cosmetic_tube',
@@ -74,7 +74,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'soft plastic cosmetic squeeze tube',
     subjectNoun: 'cosmetic tube',
     icon: <Icons.CosmeticTube />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'deodorant_stick',
@@ -83,7 +83,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'plastic oval deodorant stick container',
     subjectNoun: 'deodorant stick',
     icon: <Icons.Deodorant />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'lipstick',
@@ -92,7 +92,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'luxury cosmetic lipstick tube container',
     subjectNoun: 'lipstick',
     icon: <Icons.Lipstick />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'mascara',
@@ -101,7 +101,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'cosmetic mascara tube',
     subjectNoun: 'mascara tube',
     icon: <Icons.Mascara />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'perfume_bottle',
@@ -110,7 +110,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'elegant glass perfume bottle',
     subjectNoun: 'perfume bottle',
     icon: <Icons.Perfume />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'shampoo_bottle',
@@ -119,7 +119,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'tall plastic shampoo or conditioner bottle',
     subjectNoun: 'shampoo bottle',
     icon: <Icons.Shampoo />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'cleaner_spray',
@@ -128,7 +128,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'plastic household cleaner spray bottle with trigger',
     subjectNoun: 'spray bottle',
     icon: <Icons.TriggerSpray />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'paint_can',
@@ -137,7 +137,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'metal gallon paint can with wire handle',
     subjectNoun: 'paint can',
     icon: <Icons.PaintCan />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'jerry_can_plastic',
@@ -146,7 +146,7 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: 'heavy duty plastic industrial jerry can',
     subjectNoun: 'jerry can',
     icon: <Icons.JerryCanPlastic />,
-    category: 'Packaging'
+    category: 'Bottles'
   },
   {
     id: 'plastic_bucket',
@@ -155,6 +155,6 @@ export const packagingBottleItems: MockupItem[] = [
     formatSpec: '5-gallon plastic utility bucket with handle',
     subjectNoun: 'plastic bucket',
     icon: <Icons.PlasticBucket />,
-    category: 'Packaging'
+    category: 'Bottles'
   }
 ];

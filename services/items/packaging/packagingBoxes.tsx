@@ -11,7 +11,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'long rectangular paperboard toothpaste box',
     subjectNoun: 'toothpaste box',
     icon: <Icons.TubeBox />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'mailer_box',
@@ -20,7 +20,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'open cardboard subscription mailer box',
     subjectNoun: 'mailer box',
     icon: <Icons.MailerBox />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'soap_box',
@@ -29,7 +29,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'small rectangular paperboard soap bar box',
     subjectNoun: 'soap box',
     icon: <Icons.SoapBox />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'shipping_box',
@@ -38,7 +38,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'corrugated cardboard delivery shipping box',
     subjectNoun: 'shipping box',
     icon: <Icons.ShipBox />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'retail_box',
@@ -47,7 +47,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'square paperboard retail product box',
     subjectNoun: 'product box',
     icon: <Icons.Box />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'shoe_box',
@@ -56,7 +56,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'rectangular cardboard shoe box with lid',
     subjectNoun: 'shoe box',
     icon: <Icons.ShoeBox />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'tissue_box',
@@ -65,7 +65,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'square facial tissue box',
     subjectNoun: 'tissue box',
     icon: <Icons.TissueBox />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'matchbox',
@@ -74,7 +74,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'small rectangular matchbox with slide drawer',
     subjectNoun: 'matchbox',
     icon: <Icons.Matchbox />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'wine_box',
@@ -83,7 +83,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'tall rectangular single bottle wine box',
     subjectNoun: 'wine box',
     icon: <Icons.WineBox />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'hanging_box',
@@ -92,7 +92,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'small retail box with hanging tab',
     subjectNoun: 'hanging box',
     icon: <Icons.HangTabBox />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'pillow_box',
@@ -101,7 +101,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'cardboard pillow box packaging',
     subjectNoun: 'pillow box',
     icon: <Icons.PillowBox />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'gable_box',
@@ -110,7 +110,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'cardboard gable box with handle',
     subjectNoun: 'gable box',
     icon: <Icons.GableBox />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'gift_box_ribbon',
@@ -119,7 +119,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'luxury square gift box with a satin ribbon bow',
     subjectNoun: 'gift box',
     icon: <Icons.GiftBoxRibbon />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'magnetic_box',
@@ -128,7 +128,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'open premium magnetic closure box',
     subjectNoun: 'magnetic box',
     icon: <Icons.MagneticBox />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'pizza_slice_box',
@@ -137,7 +137,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'triangular cardboard pizza slice box',
     subjectNoun: 'slice box',
     icon: <Icons.PizzaSliceBox />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'book_mailer',
@@ -146,7 +146,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'cardboard cross-wrap book mailer',
     subjectNoun: 'book mailer',
     icon: <Icons.BookMailer />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'window_envelope',
@@ -155,7 +155,7 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'standard #10 business envelope with window',
     subjectNoun: 'envelope',
     icon: <Icons.WindowEnvelope />,
-    category: 'Packaging'
+    category: 'Boxes'
   },
   {
     id: 'wooden_crate',
@@ -164,6 +164,6 @@ export const packagingBoxItems: MockupItem[] = [
     formatSpec: 'wooden slatted shipping crate',
     subjectNoun: 'wooden crate',
     icon: <Icons.WoodenCrate />,
-    category: 'Packaging'
+    category: 'Boxes'
   }
 ];
