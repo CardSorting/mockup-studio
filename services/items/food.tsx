@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { MockupItem } from '../../types';
 import { Icons } from '../../components/MockupIcons';
@@ -140,6 +139,123 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'small plastic pouch bag of gummy bear candy',
     subjectNoun: 'gummy bag',
     icon: <Icons.GummyBear />,
+    category: 'Candy'
+  },
+  {
+    id: 'gummy_worms_bag',
+    label: 'Gummy Worms',
+    description: 'Bag of wiggly gummy worms.',
+    formatSpec: 'plastic bag of multi-colored gummy worm candy',
+    subjectNoun: 'gummy worms bag',
+    icon: <Icons.GummyWorm />,
+    category: 'Candy'
+  },
+  {
+    id: 'licorice_box',
+    label: 'Licorice Sticks',
+    description: 'Box of black or red licorice.',
+    formatSpec: 'rectangular paper box for licorice sticks',
+    subjectNoun: 'licorice box',
+    icon: <Icons.Licorice />,
+    category: 'Candy'
+  },
+  {
+    id: 'hard_candy_bag',
+    label: 'Hard Candy Bag',
+    description: 'Bag of assorted hard candies.',
+    formatSpec: 'gusseted plastic candy packaging bag with a clear window',
+    subjectNoun: 'candy bag',
+    icon: <Icons.HardCandyBag />,
+    category: 'Candy'
+  },
+  {
+    id: 'chocolate_box_gift',
+    label: 'Chocolate Box',
+    description: 'Square gift box for chocolates.',
+    formatSpec: 'premium square cardboard chocolate gift box with a satin ribbon',
+    subjectNoun: 'chocolate box',
+    icon: <Icons.ChocolateBox />,
+    category: 'Candy'
+  },
+  {
+    id: 'heart_chocolate_box',
+    label: 'Heart Choco Box',
+    description: 'Heart-shaped chocolate gift box.',
+    formatSpec: 'red heart-shaped cardboard chocolate gift box',
+    subjectNoun: 'heart chocolate box',
+    icon: <Icons.ChocolateBox />,
+    category: 'Candy'
+  },
+  {
+    id: 'jelly_bean_jar',
+    label: 'Jelly Bean Jar',
+    description: 'Glass jar filled with jelly beans.',
+    formatSpec: 'clear glass rounded candy jar filled with colorful jelly beans',
+    subjectNoun: 'jelly bean jar',
+    icon: <Icons.JellyBeanJar />,
+    category: 'Candy'
+  },
+  {
+    id: 'cotton_candy_tub',
+    label: 'Cotton Candy Tub',
+    description: 'Plastic tub of fluffy cotton candy.',
+    formatSpec: 'translucent plastic cotton candy tub with a snap-on lid',
+    subjectNoun: 'cotton candy tub',
+    icon: <Icons.CottonCandyTub />,
+    category: 'Candy'
+  },
+  {
+    id: 'rock_candy_stick',
+    label: 'Rock Candy',
+    description: 'Sugar crystals on a wooden stick.',
+    formatSpec: 'wooden stick with large translucent rock candy sugar crystals',
+    subjectNoun: 'rock candy',
+    icon: <Icons.RockCandy />,
+    category: 'Candy'
+  },
+  {
+    id: 'candy_cane',
+    label: 'Candy Cane',
+    description: 'Classic striped candy cane.',
+    formatSpec: 'classic red and white striped candy cane in a clear plastic wrap',
+    subjectNoun: 'candy cane',
+    icon: <Icons.CandyCane />,
+    category: 'Candy'
+  },
+  {
+    id: 'gumball_machine',
+    label: 'Gumball Machine',
+    description: 'Classic desktop gumball machine.',
+    formatSpec: 'classic red desktop gumball machine with a glass globe full of gumballs',
+    subjectNoun: 'gumball machine',
+    icon: <Icons.Gumball />,
+    category: 'Candy'
+  },
+  {
+    id: 'marshmallow_bag',
+    label: 'Marshmallows',
+    description: 'Bag of fluffy marshmallows.',
+    formatSpec: 'plastic bag of soft white puffy marshmallows',
+    subjectNoun: 'marshmallow bag',
+    icon: <Icons.Marshmallow />,
+    category: 'Candy'
+  },
+  {
+    id: 'sour_belts_pack',
+    label: 'Sour Belts',
+    description: 'Resealable pack of sour candy belts.',
+    formatSpec: 'resealable plastic pouch of multi-colored sour candy belts',
+    subjectNoun: 'sour belt pouch',
+    icon: <Icons.SourBelt />,
+    category: 'Candy'
+  },
+  {
+    id: 'taffy_twist',
+    label: 'Taffy Wrap',
+    description: 'Individual salt water taffy wrap.',
+    formatSpec: 'individual piece of salt water taffy in a wax paper twist wrapper',
+    subjectNoun: 'wrapped taffy',
+    icon: <Icons.TaffyWrap />,
     category: 'Candy'
   },
   {
