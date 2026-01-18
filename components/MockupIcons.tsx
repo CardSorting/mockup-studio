@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { ApparelIcons } from './icons/ApparelIcons';
 import { AccessoryIcons } from './icons/AccessoryIcons';
@@ -9,6 +10,10 @@ import { ToyIcons } from './icons/ToyIcons';
 import { SportsIcons } from './icons/SportsIcons';
 import { JewelryIcons } from './icons/JewelryIcons';
 import { AcrylicIcons } from './icons/AcrylicIcons';
+import { BakeryIcons } from './icons/BakeryIcons';
+import { KitchenIcons } from './icons/KitchenIcons';
+import { DiningIcons } from './icons/DiningIcons';
+import { DrinkIcons } from './icons/DrinkIcons';
 import { FoodIcons } from './icons/FoodIcons';
 import { MedicalIcons } from './icons/MedicalIcons';
 import { SignIcons } from './icons/SignIcons';
@@ -32,6 +37,10 @@ export const Icons = {
   ...SportsIcons,
   ...JewelryIcons,
   ...AcrylicIcons,
+  ...BakeryIcons,
+  ...KitchenIcons,
+  ...DiningIcons,
+  ...DrinkIcons,
   ...FoodIcons,
   ...MedicalIcons,
   ...SignIcons,

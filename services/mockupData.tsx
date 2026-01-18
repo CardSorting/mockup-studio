@@ -1,3 +1,4 @@
+
 import { MockupItem } from '../types';
 import { printItems } from './items/print';
 import { apparelItems } from './items/apparel';
@@ -10,6 +11,10 @@ import { toysItems } from './items/toys';
 import { sportsItems } from './items/sports';
 import { jewelryItems } from './items/jewelry';
 import { acrylicItems } from './items/acrylic';
+import { bakeryItems } from './items/bakery';
+import { kitchenItems } from './items/kitchen';
+import { diningItems } from './items/dining';
+import { drinkItems } from './items/drinks';
 import { foodItems } from './items/food';
 import { medicalItems } from './items/medical';
 import { signItems } from './items/signs';
@@ -38,6 +43,10 @@ export const MOCKUP_ITEMS: MockupItem[] = [
   ...sportsItems,
   ...jewelryItems,
   ...acrylicItems,
+  ...bakeryItems,
+  ...kitchenItems,
+  ...diningItems,
+  ...drinkItems,
   ...foodItems,
   ...medicalItems,
   ...signItems,

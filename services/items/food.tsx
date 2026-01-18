@@ -1,284 +1,9 @@
+
 import React from 'react';
 import { MockupItem } from '../../types';
 import { Icons } from '../../components/MockupIcons';
 
 export const foodItems: MockupItem[] = [
-  // --- BAKERY ---
-  {
-    id: 'macaron_box',
-    label: 'Macaron Box',
-    description: 'Slider box for macarons.',
-    formatSpec: 'paper slider box packaging for macarons',
-    subjectNoun: 'macaron box',
-    icon: <Icons.MacaronBox />,
-    category: 'Bakery'
-  },
-  {
-    id: 'donut_box',
-    label: 'Donut Box',
-    description: 'Flat box for donuts.',
-    formatSpec: 'flat paperboard donut box packaging',
-    subjectNoun: 'donut box',
-    icon: <Icons.DonutBox />,
-    category: 'Bakery'
-  },
-  {
-    id: 'cake_box',
-    label: 'Cake Box',
-    description: 'Square window cake box.',
-    formatSpec: 'white square cardboard cake box with clear plastic window',
-    subjectNoun: 'cake box',
-    icon: <Icons.CakeBox />,
-    category: 'Bakery'
-  },
-  {
-    id: 'cupcake_wrapper',
-    label: 'Cupcake Wrapper',
-    description: 'Patterned cupcake liner.',
-    formatSpec: 'cupcake with a patterned paper liner wrapper',
-    subjectNoun: 'cupcake wrapper',
-    icon: <Icons.Cupcake />,
-    category: 'Bakery'
-  },
-  {
-    id: 'bread_bag',
-    label: 'Bread Bag',
-    description: 'Paper bread loaf bag.',
-    formatSpec: 'kraft paper bread loaf packaging bag with window',
-    subjectNoun: 'bread bag',
-    icon: <Icons.BreadBag />,
-    category: 'Bakery'
-  },
-  {
-    id: 'cookie_pouch',
-    label: 'Cookie Pouch',
-    description: 'Resealable cookie bag.',
-    formatSpec: 'resealable plastic cookie packaging pouch',
-    subjectNoun: 'cookie pouch',
-    icon: <Icons.CoffeeBag />, 
-    category: 'Bakery'
-  },
-  {
-    id: 'pie_box',
-    label: 'Pie Box',
-    description: 'Window pie packaging box.',
-    formatSpec: 'kraft cardboard pie box with window',
-    subjectNoun: 'pie box',
-    icon: <Icons.PieBox />,
-    category: 'Bakery'
-  },
-  {
-    id: 'flour_sack',
-    label: 'Flour Sack',
-    description: 'Paper flour/sugar sack.',
-    formatSpec: 'paper flour sack packaging with crimped top',
-    subjectNoun: 'flour sack',
-    icon: <Icons.FlourBag />,
-    category: 'Bakery'
-  },
-
-  // --- KITCHEN ---
-  {
-    id: 'chef_hat',
-    label: 'Chef Hat',
-    description: 'Professional chef toque.',
-    formatSpec: 'white fabric professional chef hat toque',
-    subjectNoun: 'chef hat',
-    icon: <Icons.ChefHat />,
-    category: 'Kitchen'
-  },
-  {
-    id: 'apron_kitchen',
-    label: 'Chef Apron',
-    description: 'Full bib kitchen apron.',
-    formatSpec: 'full bib fabric kitchen chef apron',
-    subjectNoun: 'apron',
-    icon: <Icons.Apron />, 
-    category: 'Kitchen'
-  },
-  {
-    id: 'oven_mitt',
-    label: 'Oven Mitt',
-    description: 'Quilted heat resistant mitt.',
-    formatSpec: 'quilted fabric heat resistant oven mitt',
-    subjectNoun: 'oven mitt',
-    icon: <Icons.OvenMitt />,
-    category: 'Kitchen'
-  },
-  {
-    id: 'cutting_board',
-    label: 'Cutting Board',
-    description: 'Wooden chopping board.',
-    formatSpec: 'wooden chopping cutting board',
-    subjectNoun: 'cutting board',
-    icon: <Icons.CuttingBoard />,
-    category: 'Kitchen'
-  },
-  {
-    id: 'kitchen_towel',
-    label: 'Tea Towel',
-    description: 'Printed cotton kitchen towel.',
-    formatSpec: 'folded cotton kitchen tea towel',
-    subjectNoun: 'tea towel',
-    icon: <Icons.SportsTowel />, 
-    category: 'Kitchen'
-  },
-  {
-    id: 'frying_pan',
-    label: 'Frying Pan',
-    description: 'Cast iron skillet pan.',
-    formatSpec: 'cast iron skillet frying pan with branding on the handle',
-    subjectNoun: 'frying pan',
-    icon: <Icons.FryingPan />,
-    category: 'Kitchen'
-  },
-  {
-    id: 'cooking_pot',
-    label: 'Cooking Pot',
-    description: 'Stainless steel stock pot.',
-    formatSpec: 'stainless steel cooking stock pot',
-    subjectNoun: 'cooking pot',
-    icon: <Icons.CookingPot />,
-    category: 'Kitchen'
-  },
-  {
-    id: 'rolling_pin',
-    label: 'Rolling Pin',
-    description: 'Wooden baking rolling pin.',
-    formatSpec: 'wooden baking rolling pin',
-    subjectNoun: 'rolling pin',
-    icon: <Icons.RollingPin />,
-    category: 'Kitchen'
-  },
-  {
-    id: 'chef_knife',
-    label: 'Chef Knife',
-    description: 'Professional chef knife.',
-    formatSpec: 'professional chef knife with laser etched blade',
-    subjectNoun: 'chef knife',
-    icon: <Icons.Knife />,
-    category: 'Kitchen'
-  },
-  {
-    id: 'butcher_paper',
-    label: 'Butcher Paper',
-    description: 'Roll of butcher paper.',
-    formatSpec: 'roll of pink butcher paper',
-    subjectNoun: 'butcher paper',
-    icon: <Icons.ButcherPaper />,
-    category: 'Kitchen'
-  },
-
-  // --- DINING ---
-  {
-    id: 'dinner_plate',
-    label: 'Dinner Plate',
-    description: 'Ceramic round dinner plate.',
-    formatSpec: 'white ceramic round dinner plate',
-    subjectNoun: 'dinner plate',
-    icon: <Icons.Plate />,
-    category: 'Dining'
-  },
-  {
-    id: 'cloth_napkin',
-    label: 'Cloth Napkin',
-    description: 'Folded linen dinner napkin.',
-    formatSpec: 'folded linen cloth dinner napkin',
-    subjectNoun: 'napkin',
-    icon: <Icons.Napkin />,
-    category: 'Dining'
-  },
-  {
-    id: 'placemat',
-    label: 'Placemat',
-    description: 'Rectangular table placemat.',
-    formatSpec: 'rectangular fabric table placemat',
-    subjectNoun: 'placemat',
-    icon: <Icons.Mousepad />, 
-    category: 'Dining'
-  },
-  {
-    id: 'coaster_set',
-    label: 'Coaster Set',
-    description: 'Stack of drink coasters.',
-    formatSpec: 'stack of round drink coasters',
-    subjectNoun: 'coasters',
-    icon: <Icons.Coaster />,
-    category: 'Dining'
-  },
-  {
-    id: 'ramen_bowl',
-    label: 'Ramen Bowl',
-    description: 'Ceramic noodle bowl.',
-    formatSpec: 'ceramic ramen noodle bowl',
-    subjectNoun: 'ramen bowl',
-    icon: <Icons.Bowl />,
-    category: 'Dining'
-  },
-  {
-    id: 'serving_platter',
-    label: 'Serving Platter',
-    description: 'Oval ceramic serving platter.',
-    formatSpec: 'white oval ceramic serving platter',
-    subjectNoun: 'serving platter',
-    icon: <Icons.Platter />,
-    category: 'Dining'
-  },
-  {
-    id: 'wine_glass',
-    label: 'Wine Glass',
-    description: 'Stemmed wine glass.',
-    formatSpec: 'elegant stemmed wine glass',
-    subjectNoun: 'wine glass',
-    icon: <Icons.WineGlass />,
-    category: 'Dining'
-  },
-  {
-    id: 'martini_glass',
-    label: 'Martini Glass',
-    description: 'Classic triangular cocktail glass.',
-    formatSpec: 'classic triangular martini cocktail glass with a green olive',
-    subjectNoun: 'martini glass',
-    icon: <Icons.MartiniGlass />,
-    category: 'Dining'
-  },
-  {
-    id: 'rocks_glass',
-    label: 'Whiskey Glass',
-    description: 'Heavy base rocks glass.',
-    formatSpec: 'heavy-bottom glass whiskey rocks glass with ice cubes',
-    subjectNoun: 'whiskey glass',
-    icon: <Icons.WhiskeyGlass />,
-    category: 'Dining'
-  },
-  {
-    id: 'table_tent',
-    label: 'Table Tent',
-    description: 'Paper table menu tent.',
-    formatSpec: 'paper restaurant table tent menu',
-    subjectNoun: 'table tent',
-    icon: <Icons.TableTent />,
-    category: 'Dining'
-  },
-  {
-    id: 'table_runner',
-    label: 'Table Runner',
-    description: 'Fabric table runner.',
-    formatSpec: 'fabric table runner draped on a table',
-    subjectNoun: 'table runner',
-    icon: <Icons.TableRunner />,
-    category: 'Dining'
-  },
-  {
-    id: 'espresso_cup',
-    label: 'Espresso Cup',
-    description: 'Small espresso cup.',
-    formatSpec: 'small ceramic espresso cup on saucer',
-    subjectNoun: 'espresso cup',
-    icon: <Icons.EspressoCup />,
-    category: 'Dining'
-  },
-
   // --- PANTRY / CULINARY ---
   {
     id: 'spice_jar',
@@ -296,6 +21,51 @@ export const foodItems: MockupItem[] = [
     formatSpec: 'hexagonal glass honey jar',
     subjectNoun: 'honey jar',
     icon: <Icons.HoneyJar />,
+    category: 'Bottled'
+  },
+  {
+    id: 'olive_oil',
+    label: 'Olive Oil',
+    description: 'Tall glass olive oil bottle.',
+    formatSpec: 'tall dark glass olive oil bottle',
+    subjectNoun: 'olive oil bottle',
+    icon: <Icons.OliveOil />,
+    category: 'Bottled'
+  },
+  {
+    id: 'hot_sauce',
+    label: 'Hot Sauce',
+    description: 'Glass hot sauce bottle.',
+    formatSpec: 'glass hot sauce bottle with screw cap',
+    subjectNoun: 'hot sauce bottle',
+    icon: <Icons.HotSauce />,
+    category: 'Bottled'
+  },
+  {
+    id: 'maple_syrup',
+    label: 'Maple Syrup',
+    description: 'Glass syrup bottle with handle.',
+    formatSpec: 'glass maple syrup bottle with small handle',
+    subjectNoun: 'syrup bottle',
+    icon: <Icons.OliveOil />, 
+    category: 'Bottled'
+  },
+  {
+    id: 'salad_dressing',
+    label: 'Salad Dressing',
+    description: 'Plastic dressing bottle.',
+    formatSpec: 'plastic salad dressing bottle',
+    subjectNoun: 'dressing bottle',
+    icon: <Icons.PumpBottle />, 
+    category: 'Bottled'
+  },
+  {
+    id: 'bbq_sauce',
+    label: 'BBQ Sauce',
+    description: 'Glass barbecue sauce bottle.',
+    formatSpec: 'glass barbecue sauce bottle',
+    subjectNoun: 'BBQ sauce bottle',
+    icon: <Icons.VitaminBottle />, 
     category: 'Bottled'
   },
   {
@@ -611,234 +381,5 @@ export const foodItems: MockupItem[] = [
     subjectNoun: 'sandwich wrap',
     icon: <Icons.SandwichWrap />,
     category: 'Snacks'
-  },
-
-  // --- BOTTLED AISLE ---
-  {
-    id: 'olive_oil',
-    label: 'Olive Oil',
-    description: 'Tall glass olive oil bottle.',
-    formatSpec: 'tall dark glass olive oil bottle',
-    subjectNoun: 'olive oil bottle',
-    icon: <Icons.OliveOil />,
-    category: 'Bottled'
-  },
-  {
-    id: 'hot_sauce',
-    label: 'Hot Sauce',
-    description: 'Glass hot sauce bottle.',
-    formatSpec: 'glass hot sauce bottle with screw cap',
-    subjectNoun: 'hot sauce bottle',
-    icon: <Icons.HotSauce />,
-    category: 'Bottled'
-  },
-  {
-    id: 'champagne_bottle',
-    label: 'Champagne',
-    description: 'Luxury champagne bottle.',
-    formatSpec: 'luxury dark glass champagne bottle with gold foil top wrap',
-    subjectNoun: 'champagne bottle',
-    icon: <Icons.ChampagneBottle />,
-    category: 'Bottled'
-  },
-  {
-    id: 'flask_bottle',
-    label: 'Hydro Flask',
-    description: 'Trendy insulated water bottle.',
-    formatSpec: 'matte finish insulated stainless steel water bottle with a screw cap',
-    subjectNoun: 'insulated bottle',
-    icon: <Icons.FlaskBottle />,
-    category: 'Bottled'
-  },
-  {
-    id: 'juice_jug',
-    label: 'Juice Jug',
-    description: 'Large handled plastic juice jug.',
-    formatSpec: 'large transparent plastic juice jug with side handle',
-    subjectNoun: 'juice jug',
-    icon: <Icons.JuiceJug />,
-    category: 'Bottled'
-  },
-  {
-    id: 'maple_syrup',
-    label: 'Maple Syrup',
-    description: 'Glass syrup bottle with handle.',
-    formatSpec: 'glass maple syrup bottle with small handle',
-    subjectNoun: 'syrup bottle',
-    icon: <Icons.OliveOil />, 
-    category: 'Bottled'
-  },
-  {
-    id: 'salad_dressing',
-    label: 'Salad Dressing',
-    description: 'Plastic dressing bottle.',
-    formatSpec: 'plastic salad dressing bottle',
-    subjectNoun: 'dressing bottle',
-    icon: <Icons.PumpBottle />, 
-    category: 'Bottled'
-  },
-  {
-    id: 'bbq_sauce',
-    label: 'BBQ Sauce',
-    description: 'Glass barbecue sauce bottle.',
-    formatSpec: 'glass barbecue sauce bottle',
-    subjectNoun: 'BBQ sauce bottle',
-    icon: <Icons.VitaminBottle />, 
-    category: 'Bottled'
-  },
-
-  // --- DRINK AISLE ---
-  {
-    id: 'soda_can',
-    label: 'Soda Can',
-    description: '12oz aluminum beverage can.',
-    formatSpec: '12oz aluminum beverage can with cold condensation drops',
-    subjectNoun: 'soda can',
-    icon: <Icons.SodaCan />,
-    category: 'Drinks'
-  },
-  {
-    id: 'energy_drink',
-    label: 'Energy Drink',
-    description: 'Slim aluminum energy drink can.',
-    formatSpec: 'tall slim aluminum energy drink can',
-    subjectNoun: 'energy drink can',
-    icon: <Icons.EnergyDrink />,
-    category: 'Drinks'
-  },
-  {
-    id: 'glass_soda',
-    label: 'Glass Soda',
-    description: 'Classic glass soda bottle.',
-    formatSpec: 'classic glass soda bottle with metal cap and condensation',
-    subjectNoun: 'soda bottle',
-    icon: <Icons.Beer />, 
-    category: 'Drinks'
-  },
-  {
-    id: 'water_bottle_plastic',
-    label: 'Water Bottle',
-    description: 'Plastic water bottle.',
-    formatSpec: 'clear plastic disposable water bottle',
-    subjectNoun: 'water bottle',
-    icon: <Icons.WaterBottle />,
-    category: 'Drinks'
-  },
-  {
-    id: 'milk_carton',
-    label: 'Milk Carton',
-    description: 'Paperboard milk carton.',
-    formatSpec: 'paperboard milk carton',
-    subjectNoun: 'milk carton',
-    icon: <Icons.MilkCarton />,
-    category: 'Drinks'
-  },
-  {
-    id: 'two_liter',
-    label: '2L Bottle',
-    description: 'Large 2-liter soda bottle.',
-    formatSpec: '2-liter plastic soda bottle',
-    subjectNoun: '2L bottle',
-    icon: <Icons.TwoLiter />,
-    category: 'Drinks'
-  },
-  {
-    id: 'juice_box',
-    label: 'Juice Box',
-    description: 'Tetra Pak juice box.',
-    formatSpec: 'tetra pak juice box beverage packaging',
-    subjectNoun: 'juice box',
-    icon: <Icons.Juice />,
-    category: 'Drinks'
-  },
-  {
-    id: 'coffee_cup',
-    label: 'Coffee Cup',
-    description: 'Paper takeout cup with sleeve.',
-    formatSpec: 'paper takeaway coffee cup with lid and sleeve',
-    subjectNoun: 'coffee cup',
-    icon: <Icons.CoffeePaperCup />,
-    category: 'Drinks'
-  },
-  {
-    id: 'coffee_carafe',
-    label: 'Coffee Carafe',
-    description: 'Glass diner style coffee pot.',
-    formatSpec: 'glass diner coffee carafe with black handle filled with coffee',
-    subjectNoun: 'coffee carafe',
-    icon: <Icons.Carafe />,
-    category: 'Drinks'
-  },
-  {
-    id: 'bubble_tea',
-    label: 'Bubble Tea',
-    description: 'Plastic cup with boba and straw.',
-    formatSpec: 'clear plastic bubble tea cup with boba pearls and wide straw',
-    subjectNoun: 'bubble tea cup',
-    icon: <Icons.BubbleTea />,
-    category: 'Drinks'
-  },
-  {
-    id: 'wine_bottle',
-    label: 'Wine Bottle',
-    description: 'Glass wine bottle with label.',
-    formatSpec: 'green glass wine bottle with paper label',
-    subjectNoun: 'wine bottle',
-    icon: <Icons.WineBottle />,
-    category: 'Drinks'
-  },
-  {
-    id: 'liquor_bottle',
-    label: 'Liquor Bottle',
-    description: 'Square glass liquor bottle.',
-    formatSpec: 'square glass liquor spirit bottle',
-    subjectNoun: 'liquor bottle',
-    icon: <Icons.LiquorBottle />,
-    category: 'Drinks'
-  },
-  {
-    id: 'beer_bottle',
-    label: 'Beer Bottle',
-    description: 'Amber glass beer bottle.',
-    formatSpec: 'amber glass beer bottle with condensation',
-    subjectNoun: 'beer bottle',
-    icon: <Icons.Beer />,
-    category: 'Drinks'
-  },
-  {
-    id: 'tea_bag',
-    label: 'Tea Bag',
-    description: 'Individual tea bag tag.',
-    formatSpec: 'tea bag with paper tag',
-    subjectNoun: 'tea bag tag',
-    icon: <Icons.TeaBag />,
-    category: 'Drinks'
-  },
-  {
-    id: 'juice_pouch',
-    label: 'Juice Pouch',
-    description: 'Foil drink pouch.',
-    formatSpec: 'silver foil drink pouch with straw',
-    subjectNoun: 'juice pouch',
-    icon: <Icons.JuicePouch />,
-    category: 'Drinks'
-  },
-  {
-    id: 'beer_glass',
-    label: 'Pint Glass',
-    description: 'Standard beer pint glass.',
-    formatSpec: 'pint glass with foamy beer',
-    subjectNoun: 'pint glass',
-    icon: <Icons.BeerGlass />,
-    category: 'Drinks'
-  },
-  {
-    id: 'shot_glass',
-    label: 'Shot Glass',
-    description: 'Small glass shot glass.',
-    formatSpec: 'clear glass shot glass',
-    subjectNoun: 'shot glass',
-    icon: <Icons.ShotGlass />,
-    category: 'Drinks'
   }
 ];
