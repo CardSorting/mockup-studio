@@ -41,7 +41,7 @@ function App() {
   const presetCategories: (PresetCategory | 'All')[] = ['All', 'Studio', 'Lifestyle', 'Nature', 'Urban', 'Vintage'];
   const productCategories: (MockupCategory | 'All')[] = [
     'All', 
-    'Novelty',
+    'Adult Gifts', 'Novelty',
     'Cosmetics', 'Beauty Tools', 'Hair', 'Nails', 'Mens Care', 'Wellness',
     'FastFood', 'Vehicles', 'Electronics', 'Anime',
     'Home', 'Bedroom', 'Bathroom', 'Pets', 'Tools',
@@ -54,9 +54,10 @@ function App() {
   const categoryIcons = {
     All: (
       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
       </svg>
     ),
+    'Adult Gifts': <Icons.CocktailGlass />,
     Novelty: <Icons.WhoopeeCushion />,
     Cosmetics: <Icons.Lipstick />,
     'Beauty Tools': <Icons.Brush />,

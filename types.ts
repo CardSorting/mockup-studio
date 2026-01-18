@@ -22,7 +22,7 @@ export interface ImageDimension {
 }
 
 export type PresetCategory = 'Studio' | 'Lifestyle' | 'Nature' | 'Urban' | 'Vintage';
-export type MockupCategory = 'Apparel' | 'Print' | 'Home' | 'Accessories' | 'Packaging' | 'Boxes' | 'Bags' | 'Bottles' | 'FastFood' | 'Cosmetics' | 'Beauty Tools' | 'Hair' | 'Mens Care' | 'Nails' | 'Wellness' | 'Beauty' | 'Media' | 'Toys' | 'Sports' | 'Jewelry' | 'Acrylic' | 'Medical' | 'Signs' | 'Stickers' | 'Candy' | 'Freezer' | 'Canned' | 'Snacks' | 'Bottled' | 'Drinks' | 'Vehicles' | 'Bakery' | 'Kitchen' | 'Dining' | 'Bathroom' | 'Bedroom' | 'Electronics' | 'Anime' | 'Pets' | 'Tools' | 'Novelty';
+export type MockupCategory = 'Apparel' | 'Print' | 'Home' | 'Accessories' | 'Packaging' | 'Boxes' | 'Bags' | 'Bottles' | 'FastFood' | 'Cosmetics' | 'Beauty Tools' | 'Hair' | 'Mens Care' | 'Nails' | 'Wellness' | 'Beauty' | 'Media' | 'Toys' | 'Sports' | 'Jewelry' | 'Acrylic' | 'Medical' | 'Signs' | 'Stickers' | 'Candy' | 'Freezer' | 'Canned' | 'Snacks' | 'Bottled' | 'Drinks' | 'Vehicles' | 'Bakery' | 'Kitchen' | 'Dining' | 'Bathroom' | 'Bedroom' | 'Electronics' | 'Anime' | 'Pets' | 'Tools' | 'Novelty' | 'Adult Gifts';
 
 export interface MockupPreset {
   id: string;

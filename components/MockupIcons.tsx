@@ -30,6 +30,7 @@ import { ToolIcons } from './icons/ToolIcons';
 import { FastFoodIcons } from './icons/FastFoodIcons';
 import { BeautyIcons } from './icons/BeautyIcons';
 import { NoveltyIcons } from './icons/NoveltyIcons';
+import { AdultGiftIcons } from './icons/AdultGiftIcons';
 
 export const Icons = {
   ...ApparelIcons,
@@ -61,5 +62,6 @@ export const Icons = {
   ...ToolIcons,
   ...FastFoodIcons,
   ...BeautyIcons,
-  ...NoveltyIcons
+  ...NoveltyIcons,
+  ...AdultGiftIcons
 };

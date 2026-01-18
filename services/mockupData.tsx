@@ -30,8 +30,10 @@ import { toolItems } from './items/tools';
 import { fastfoodItems } from './items/fastfood';
 import { beautyItems } from './items/beauty';
 import { noveltyItems } from './items/novelty';
+import { adultGiftItems } from './items/adult_gifts';
 
 export const MOCKUP_ITEMS: MockupItem[] = [
+  ...adultGiftItems,
   ...noveltyItems,
   ...beautyItems,
   ...fastfoodItems,
