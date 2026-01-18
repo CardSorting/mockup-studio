@@ -14,7 +14,8 @@ import { BakeryIcons } from './icons/BakeryIcons';
 import { KitchenIcons } from './icons/KitchenIcons';
 import { DiningIcons } from './icons/DiningIcons';
 import { DrinkIcons } from './icons/DrinkIcons';
-import { FoodIcons } from './icons/FoodIcons';
+import { CandyIcons } from './icons/CandyIcons';
+import { GroceryIcons } from './icons/GroceryIcons';
 import { SnackIcons } from './icons/SnackIcons';
 import { MedicalIcons } from './icons/MedicalIcons';
 import { SignIcons } from './icons/SignIcons';
@@ -42,7 +43,8 @@ export const Icons = {
   ...KitchenIcons,
   ...DiningIcons,
   ...DrinkIcons,
-  ...FoodIcons,
+  ...CandyIcons,
+  ...GroceryIcons,
   ...SnackIcons,
   ...MedicalIcons,
   ...SignIcons,
