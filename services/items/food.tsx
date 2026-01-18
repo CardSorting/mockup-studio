@@ -106,84 +106,39 @@ export const foodItems: MockupItem[] = [
 
   // --- CANDY ---
   {
-    id: 'swirl_lollipop',
-    label: 'Giant Swirl Pop',
-    description: 'Large colorful swirl lollipop.',
-    formatSpec: 'giant multi-colored swirl lollipop on a wooden stick with a clear plastic wrap',
-    subjectNoun: 'swirl lollipop',
-    icon: <Icons.SwirlPop />,
-    category: 'Candy'
-  },
-  {
-    id: 'chocolate_coins',
-    label: 'Gold Coins',
-    description: 'Foil-wrapped chocolate coins.',
-    formatSpec: 'stack of embossed gold foil wrapped chocolate coins',
-    subjectNoun: 'chocolate coins',
-    icon: <Icons.ChocolateCoins />,
-    category: 'Candy'
-  },
-  {
-    id: 'candy_necklace',
-    label: 'Candy Necklace',
-    description: 'Wearable bead candy.',
-    formatSpec: 'pastel colored bead candy necklace in a clear bag',
-    subjectNoun: 'candy necklace',
-    icon: <Icons.CandyNecklace />,
-    category: 'Candy'
-  },
-  {
-    id: 'novelty_dispenser',
-    label: 'Candy Dispenser',
-    description: 'Character head Pez-style dispenser.',
-    formatSpec: 'plastic novelty candy dispenser with a character head',
-    subjectNoun: 'candy dispenser',
-    icon: <Icons.PezDispenser />,
-    category: 'Candy'
-  },
-  {
-    id: 'bubble_gum_tape',
-    label: 'Gum Tape',
-    description: 'Rolled bubble gum in a case.',
-    formatSpec: 'circular plastic bubble gum tape dispenser case',
-    subjectNoun: 'gum tape case',
-    icon: <Icons.GumTape />,
-    category: 'Candy'
-  },
-  {
-    id: 'bulk_candy_bin',
-    label: 'Bulk Candy Bin',
-    description: 'Acrylic shop bin with scoop.',
-    formatSpec: 'clear acrylic bulk candy store bin filled with treats and a plastic scoop',
-    subjectNoun: 'candy bin',
-    icon: <Icons.CandyBin />,
-    category: 'Candy'
-  },
-  {
-    id: 'candy_corn_bag',
-    label: 'Candy Corn Bag',
-    description: 'Bag of classic candy corn.',
-    formatSpec: 'clear plastic bag filled with orange white and yellow candy corn',
-    subjectNoun: 'candy corn bag',
-    icon: <Icons.CandyCorn />,
-    category: 'Candy'
-  },
-  {
-    id: 'jawbreaker_giant',
-    label: 'Giant Jawbreaker',
-    description: 'Large Speckled hard candy.',
-    formatSpec: 'large speckled spherical hard jawbreaker candy',
-    subjectNoun: 'jawbreaker',
-    icon: <Icons.Jawbreaker />,
-    category: 'Candy'
-  },
-  {
     id: 'lollipop',
     label: 'Lollipop',
     description: 'Round lollipop with wrapper.',
     formatSpec: 'round lollipop with plastic wrapper packaging',
     subjectNoun: 'lollipop',
     icon: <Icons.Lollipop />,
+    category: 'Candy'
+  },
+  {
+    id: 'swirl_lollipop',
+    label: 'Giant Swirl Pop',
+    description: 'Large colorful swirl lollipop.',
+    formatSpec: 'giant multi-colored swirl lollipop on a wooden stick',
+    subjectNoun: 'swirl lollipop',
+    icon: <Icons.SwirlPop />,
+    category: 'Candy'
+  },
+  {
+    id: 'ring_pop',
+    label: 'Ring Pop',
+    description: 'Jewel candy on plastic ring.',
+    formatSpec: 'plastic ring pop candy with a faceted gem shape',
+    subjectNoun: 'ring pop',
+    icon: <Icons.RingPop />,
+    category: 'Candy'
+  },
+  {
+    id: 'candy_necklace',
+    label: 'Candy Necklace',
+    description: 'Pastel candy bead necklace.',
+    formatSpec: 'pastel candy bead necklace on elastic string',
+    subjectNoun: 'candy necklace',
+    icon: <Icons.Lollipop />, // Fallback if no specific icon
     category: 'Candy'
   },
   {
@@ -196,12 +151,30 @@ export const foodItems: MockupItem[] = [
     category: 'Candy'
   },
   {
+    id: 'chocolate_egg',
+    label: 'Chocolate Egg',
+    description: 'Foil wrapped surprise egg.',
+    formatSpec: 'foil wrapped chocolate surprise egg',
+    subjectNoun: 'chocolate egg',
+    icon: <Icons.ChocoEgg />,
+    category: 'Candy'
+  },
+  {
     id: 'gum_pack',
     label: 'Chewing Gum',
     description: 'Rectangular chewing gum pack.',
     formatSpec: 'rectangular pack of chewing gum',
     subjectNoun: 'gum pack',
     icon: <Icons.Candy />, 
+    category: 'Candy'
+  },
+  {
+    id: 'gum_tape',
+    label: 'Bubble Gum Tape',
+    description: 'Round gum tape dispenser.',
+    formatSpec: 'round plastic bubble gum tape dispenser',
+    subjectNoun: 'gum tape',
+    icon: <Icons.GumTape />,
     category: 'Candy'
   },
   {
@@ -223,6 +196,24 @@ export const foodItems: MockupItem[] = [
     category: 'Candy'
   },
   {
+    id: 'hard_candy_bag',
+    label: 'Hard Candy Bag',
+    description: 'Bag of assorted hard candies.',
+    formatSpec: 'gusseted plastic candy packaging bag with a clear window',
+    subjectNoun: 'candy bag',
+    icon: <Icons.HardCandyBag />,
+    category: 'Candy'
+  },
+  {
+    id: 'sour_belts_pack',
+    label: 'Sour Belts',
+    description: 'Resealable pack of sour belts.',
+    formatSpec: 'resealable plastic pouch of multi-colored sour candy belts',
+    subjectNoun: 'sour belt pouch',
+    icon: <Icons.SourBelt />,
+    category: 'Candy'
+  },
+  {
     id: 'licorice_box',
     label: 'Licorice Sticks',
     description: 'Box of black or red licorice.',
@@ -232,12 +223,12 @@ export const foodItems: MockupItem[] = [
     category: 'Candy'
   },
   {
-    id: 'hard_candy_bag',
-    label: 'Hard Candy Bag',
-    description: 'Bag of assorted hard candies.',
-    formatSpec: 'gusseted plastic candy packaging bag with a clear window',
-    subjectNoun: 'candy bag',
-    icon: <Icons.HardCandyBag />,
+    id: 'movie_candy_box',
+    label: 'Theater Box',
+    description: 'Rectangular theater candy box.',
+    formatSpec: 'rectangular movie theater candy box packaging',
+    subjectNoun: 'candy box',
+    icon: <Icons.MovieBox />,
     category: 'Candy'
   },
   {
@@ -268,6 +259,15 @@ export const foodItems: MockupItem[] = [
     category: 'Candy'
   },
   {
+    id: 'gumball_machine',
+    label: 'Gumball Machine',
+    description: 'Classic desktop gumball machine.',
+    formatSpec: 'classic red desktop gumball machine with a glass globe full of gumballs',
+    subjectNoun: 'gumball machine',
+    icon: <Icons.Gumball />,
+    category: 'Candy'
+  },
+  {
     id: 'cotton_candy_tub',
     label: 'Cotton Candy Tub',
     description: 'Plastic tub of fluffy cotton candy.',
@@ -286,6 +286,15 @@ export const foodItems: MockupItem[] = [
     category: 'Candy'
   },
   {
+    id: 'jawbreaker_giant',
+    label: 'Giant Jawbreaker',
+    description: 'Large speckled hard candy.',
+    formatSpec: 'large speckled spherical hard jawbreaker candy',
+    subjectNoun: 'jawbreaker',
+    icon: <Icons.Jawbreaker />,
+    category: 'Candy'
+  },
+  {
     id: 'candy_cane',
     label: 'Candy Cane',
     description: 'Classic striped candy cane.',
@@ -295,30 +304,12 @@ export const foodItems: MockupItem[] = [
     category: 'Candy'
   },
   {
-    id: 'gumball_machine',
-    label: 'Gumball Machine',
-    description: 'Classic desktop gumball machine.',
-    formatSpec: 'classic red desktop gumball machine with a glass globe full of gumballs',
-    subjectNoun: 'gumball machine',
-    icon: <Icons.Gumball />,
-    category: 'Candy'
-  },
-  {
     id: 'marshmallow_bag',
     label: 'Marshmallows',
     description: 'Bag of fluffy marshmallows.',
     formatSpec: 'plastic bag of soft white puffy marshmallows',
     subjectNoun: 'marshmallow bag',
     icon: <Icons.Marshmallow />,
-    category: 'Candy'
-  },
-  {
-    id: 'sour_belts_pack',
-    label: 'Sour Belts',
-    description: 'Resealable pack of sour candy belts.',
-    formatSpec: 'resealable plastic pouch of multi-colored sour candy belts',
-    subjectNoun: 'sour belt pouch',
-    icon: <Icons.SourBelt />,
     category: 'Candy'
   },
   {
