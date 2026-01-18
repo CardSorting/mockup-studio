@@ -37,7 +37,7 @@ export const fastfoodItems: MockupItem[] = [
     description: 'Rectangular nugget carton.',
     formatSpec: 'open rectangular cardboard chicken nugget box',
     subjectNoun: 'nugget box',
-    icon: <Icons.ChickenBucket />,
+    icon: <Icons.NuggetBox />,
     category: 'FastFood'
   },
   {
@@ -64,7 +64,7 @@ export const fastfoodItems: MockupItem[] = [
     description: 'Small paper fry bag.',
     formatSpec: 'small white paper french fry bag',
     subjectNoun: 'fry bag',
-    icon: <Icons.Fries />,
+    icon: <Icons.FryBag />,
     category: 'FastFood'
   },
   {
@@ -362,6 +362,367 @@ export const fastfoodItems: MockupItem[] = [
     formatSpec: 'small translucent glassine paper bag for a cookie',
     subjectNoun: 'cookie bag',
     icon: <Icons.FryBag />,
+    category: 'FastFood'
+  },
+  // NEW 40 ITEMS
+  {
+    id: 'onion_ring_tower',
+    label: 'Onion Ring Tower',
+    description: 'Vertical stack of onion rings.',
+    formatSpec: 'vertical metal spindle stack of fried onion rings',
+    subjectNoun: 'onion ring tower',
+    icon: <Icons.OnionRings />,
+    category: 'FastFood'
+  },
+  {
+    id: 'mozzarella_sticks',
+    label: 'Mozzarella Sticks',
+    description: 'Box of cheese sticks.',
+    formatSpec: 'cardboard box containing fried mozzarella cheese sticks',
+    subjectNoun: 'cheese sticks',
+    icon: <Icons.MozzarellaSticks />,
+    category: 'FastFood'
+  },
+  {
+    id: 'slider_trio',
+    label: 'Slider Trio',
+    description: 'Three mini burgers.',
+    formatSpec: 'three mini beef slider burgers side by side',
+    subjectNoun: 'sliders',
+    icon: <Icons.Slider />,
+    category: 'FastFood'
+  },
+  {
+    id: 'chicken_sandwich_premium',
+    label: 'Premium Chicken',
+    description: 'Brioche bun chicken sandwich.',
+    formatSpec: 'crispy chicken sandwich on a shiny brioche bun',
+    subjectNoun: 'chicken sandwich',
+    icon: <Icons.Burger />,
+    category: 'FastFood'
+  },
+  {
+    id: 'fish_sandwich',
+    label: 'Fish Sandwich',
+    description: 'Square fish fillet burger.',
+    formatSpec: 'fried fish fillet sandwich with tartar sauce and cheese',
+    subjectNoun: 'fish sandwich',
+    icon: <Icons.Burger />,
+    category: 'FastFood'
+  },
+  {
+    id: 'croissant_sandwich',
+    label: 'Croissant Sandwich',
+    description: 'Breakfast egg croissant.',
+    formatSpec: 'bacon egg and cheese croissant breakfast sandwich',
+    subjectNoun: 'breakfast croissant',
+    icon: <Icons.Burger />,
+    category: 'FastFood'
+  },
+  {
+    id: 'biscuit_sandwich',
+    label: 'Biscuit Sandwich',
+    description: 'Sausage biscuit.',
+    formatSpec: 'buttermilk biscuit breakfast sandwich with sausage patty',
+    subjectNoun: 'biscuit sandwich',
+    icon: <Icons.Biscuit />,
+    category: 'FastFood'
+  },
+  {
+    id: 'hash_brown',
+    label: 'Hash Brown',
+    description: 'Oval hash brown patty.',
+    formatSpec: 'golden brown oval hash brown patty in paper sleeve',
+    subjectNoun: 'hash brown',
+    icon: <Icons.HashBrown />,
+    category: 'FastFood'
+  },
+  {
+    id: 'pancake_platter',
+    label: 'Pancake Platter',
+    description: 'Styrofoam breakfast container.',
+    formatSpec: 'styrofoam takeout container with pancakes and syrup',
+    subjectNoun: 'pancake platter',
+    icon: <Icons.Pancakes />,
+    category: 'FastFood'
+  },
+  {
+    id: 'waffle_fry_box',
+    label: 'Waffle Fries',
+    description: 'Carton of waffle cut fries.',
+    formatSpec: 'red paper carton filled with waffle cut fries',
+    subjectNoun: 'waffle fries',
+    icon: <Icons.WaffleFries />,
+    category: 'FastFood'
+  },
+  {
+    id: 'loaded_fries',
+    label: 'Loaded Fries',
+    description: 'Fries with cheese and bacon.',
+    formatSpec: 'paper boat of french fries topped with liquid cheese and bacon',
+    subjectNoun: 'loaded fries',
+    icon: <Icons.LoadedFries />,
+    category: 'FastFood'
+  },
+  {
+    id: 'chili_dog',
+    label: 'Chili Dog',
+    description: 'Hot dog with chili topping.',
+    formatSpec: 'hot dog bun with chili and cheese topping in a tray',
+    subjectNoun: 'chili dog',
+    icon: <Icons.ChiliDog />,
+    category: 'FastFood'
+  },
+  {
+    id: 'quesadilla_folded',
+    label: 'Quesadilla',
+    description: 'Grilled folded tortilla.',
+    formatSpec: 'toasted folded flour tortilla quesadilla',
+    subjectNoun: 'quesadilla',
+    icon: <Icons.PizzaBox />, // Folded shape
+    category: 'FastFood'
+  },
+  {
+    id: 'nachos_box_grande',
+    label: 'Grande Nachos',
+    description: 'Large box of nachos.',
+    formatSpec: 'cardboard box filled with tortilla chips and toppings',
+    subjectNoun: 'nachos box',
+    icon: <Icons.ChickenBucket />,
+    category: 'FastFood'
+  },
+  {
+    id: 'taco_salad',
+    label: 'Taco Salad',
+    description: 'Crispy tortilla bowl salad.',
+    formatSpec: 'crispy fried tortilla shell bowl filled with taco salad',
+    subjectNoun: 'taco salad',
+    icon: <Icons.TacoSalad />,
+    category: 'FastFood'
+  },
+  {
+    id: 'churro_bag',
+    label: 'Churros',
+    description: 'Paper bag of mini churros.',
+    formatSpec: 'small paper bag filled with mini churro bites',
+    subjectNoun: 'churros',
+    icon: <Icons.FryBag />,
+    category: 'FastFood'
+  },
+  {
+    id: 'dipped_cone',
+    label: 'Dipped Cone',
+    description: 'Chocolate dipped soft serve.',
+    formatSpec: 'soft serve ice cream cone dipped in hard chocolate shell',
+    subjectNoun: 'dipped cone',
+    icon: <Icons.DippedCone />,
+    category: 'FastFood'
+  },
+  {
+    id: 'fancy_shake',
+    label: 'Mason Jar Shake',
+    description: 'Over-the-top milkshake.',
+    formatSpec: 'mason jar milkshake with extravagant toppings and donut',
+    subjectNoun: 'crazy milkshake',
+    icon: <Icons.FancyShake />,
+    category: 'FastFood'
+  },
+  {
+    id: 'smoothie_cup',
+    label: 'Smoothie',
+    description: 'Clear plastic smoothie cup.',
+    formatSpec: 'colorful fruit smoothie in a clear plastic cup with dome lid',
+    subjectNoun: 'smoothie',
+    icon: <Icons.DrinkCup />,
+    category: 'FastFood'
+  },
+  {
+    id: 'iced_coffee',
+    label: 'Iced Coffee',
+    description: 'Plastic cup with ice coffee.',
+    formatSpec: 'clear plastic cup with iced coffee and cream',
+    subjectNoun: 'iced coffee',
+    icon: <Icons.DrinkCup />,
+    category: 'FastFood'
+  },
+  {
+    id: 'hot_coffee_paper',
+    label: 'Hot Coffee',
+    description: 'Paper coffee cup with lid.',
+    formatSpec: 'standard paper hot coffee cup with travel lid',
+    subjectNoun: 'coffee cup',
+    icon: <Icons.DrinkCup />,
+    category: 'FastFood'
+  },
+  {
+    id: 'kids_meal_box',
+    label: 'Kids Meal',
+    description: 'Cardboard box with handles.',
+    formatSpec: 'colorful cardboard kids meal box with handle',
+    subjectNoun: 'kids meal box',
+    icon: <Icons.KidsMealBox />,
+    category: 'FastFood'
+  },
+  {
+    id: 'apple_pie_sleeve',
+    label: 'Apple Pie',
+    description: 'Rectangular pie sleeve.',
+    formatSpec: 'cardboard sleeve containing a hot apple pie turnover',
+    subjectNoun: 'apple pie',
+    icon: <Icons.ApplePie />,
+    category: 'FastFood'
+  },
+  {
+    id: 'cinnamon_stix',
+    label: 'Cinnamon Stix',
+    description: 'Box of breadsticks.',
+    formatSpec: 'small pizza box with cinnamon breadsticks',
+    subjectNoun: 'breadsticks',
+    icon: <Icons.PizzaBox />,
+    category: 'FastFood'
+  },
+  {
+    id: 'chicken_wings_box',
+    label: 'Wings Box',
+    description: 'Styrofoam wing container.',
+    formatSpec: 'styrofoam container with buffalo chicken wings',
+    subjectNoun: 'wings box',
+    icon: <Icons.WingBox />,
+    category: 'FastFood'
+  },
+  {
+    id: 'boneless_wings',
+    label: 'Boneless Wings',
+    description: 'Plastic container of wings.',
+    formatSpec: 'black plastic container with boneless wings and ranch',
+    subjectNoun: 'boneless wings',
+    icon: <Icons.NuggetBox />,
+    category: 'FastFood'
+  },
+  {
+    id: 'teriyaki_bowl',
+    label: 'Teriyaki Bowl',
+    description: 'Bowl with rice and chicken.',
+    formatSpec: 'black plastic bowl with white rice and teriyaki chicken',
+    subjectNoun: 'rice bowl',
+    icon: <Icons.RiceBowl />,
+    category: 'FastFood'
+  },
+  {
+    id: 'egg_tart',
+    label: 'Egg Tart',
+    description: 'Portuguese egg tart.',
+    formatSpec: 'golden portuguese egg tart pastry',
+    subjectNoun: 'egg tart',
+    icon: <Icons.Donut />, // Round pastry
+    category: 'FastFood'
+  },
+  {
+    id: 'bao_bun',
+    label: 'Bao Bun',
+    description: 'Steamed pork bun.',
+    formatSpec: 'white fluffy steamed bbq pork bun',
+    subjectNoun: 'bao bun',
+    icon: <Icons.BaoBun />,
+    category: 'FastFood'
+  },
+  {
+    id: 'dim_sum_box',
+    label: 'Dim Sum Box',
+    description: 'Small takeout box.',
+    formatSpec: 'small paper takeout box for dim sum',
+    subjectNoun: 'dim sum box',
+    icon: <Icons.NuggetBox />,
+    category: 'FastFood'
+  },
+  {
+    id: 'spring_rolls',
+    label: 'Spring Rolls',
+    description: 'Fried spring rolls.',
+    formatSpec: 'crispy fried spring rolls on a plate',
+    subjectNoun: 'spring rolls',
+    icon: <Icons.SpringRoll />,
+    category: 'FastFood'
+  },
+  {
+    id: 'curry_bowl',
+    label: 'Curry Bowl',
+    description: 'Bowl of curry and rice.',
+    formatSpec: 'bowl of japanese curry rice',
+    subjectNoun: 'curry bowl',
+    icon: <Icons.RiceBowl />,
+    category: 'FastFood'
+  },
+  {
+    id: 'gyro_platter',
+    label: 'Gyro Platter',
+    description: 'Plate with gyro meat and pita.',
+    formatSpec: 'styrofoam platter with gyro meat, fries and pita',
+    subjectNoun: 'gyro platter',
+    icon: <Icons.GyroPlatter />,
+    category: 'FastFood'
+  },
+  {
+    id: 'falafel_wrap',
+    label: 'Falafel Wrap',
+    description: 'Pita wrap with falafel.',
+    formatSpec: 'paper wrapped falafel pita sandwich',
+    subjectNoun: 'falafel wrap',
+    icon: <Icons.Wrap />,
+    category: 'FastFood'
+  },
+  {
+    id: 'poutine',
+    label: 'Poutine',
+    description: 'Fries with gravy and curds.',
+    formatSpec: 'cardboard bowl of poutine fries with gravy',
+    subjectNoun: 'poutine',
+    icon: <Icons.Poutine />,
+    category: 'FastFood'
+  },
+  {
+    id: 'corn_cob',
+    label: 'Corn on Cob',
+    description: 'Foil wrapped corn.',
+    formatSpec: 'corn on the cob wrapped in foil',
+    subjectNoun: 'corn cob',
+    icon: <Icons.Burrito />, // Similar shape
+    category: 'FastFood'
+  },
+  {
+    id: 'baked_potato',
+    label: 'Baked Potato',
+    description: 'Loaded baked potato container.',
+    formatSpec: 'plastic container with a loaded baked potato',
+    subjectNoun: 'baked potato',
+    icon: <Icons.BakedPotato />,
+    category: 'FastFood'
+  },
+  {
+    id: 'bread_bowl',
+    label: 'Bread Bowl',
+    description: 'Soup in sourdough bowl.',
+    formatSpec: 'clam chowder soup inside a sourdough bread bowl',
+    subjectNoun: 'bread bowl',
+    icon: <Icons.BreadBowl />,
+    category: 'FastFood'
+  },
+  {
+    id: 'salad_shaker',
+    label: 'Salad Shaker',
+    description: 'Tall plastic salad cup.',
+    formatSpec: 'tall clear plastic cup filled with salad greens',
+    subjectNoun: 'salad cup',
+    icon: <Icons.DrinkCup />,
+    category: 'FastFood'
+  },
+  {
+    id: 'parfait_cup',
+    label: 'Yogurt Parfait',
+    description: 'Yogurt with granola.',
+    formatSpec: 'clear plastic cup with yogurt and granola parfait',
+    subjectNoun: 'parfait',
+    icon: <Icons.Parfait />,
     category: 'FastFood'
   }
 ];
